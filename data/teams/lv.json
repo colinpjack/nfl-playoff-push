@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:26:03.151307-05:00",
+  "generatedAt": "2026-11-28T18:58:37.026276-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LV",
@@ -1837,12 +1837,6 @@
       "detail": ""
     },
     {
-      "name": "Jackson Powers-Johnson",
-      "position": "G",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Adam Butler",
       "position": "DT",
       "status": "Out",
@@ -1855,15 +1849,15 @@
       "detail": ""
     },
     {
-      "name": "Tim Keenan III",
-      "position": "DT",
-      "status": "Out",
+      "name": "Patrick Johnson",
+      "position": "DE",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Darrell Luter Jr.",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1891,13 +1885,19 @@
       "detail": ""
     },
     {
-      "name": "Patrick Johnson",
-      "position": "DE",
+      "name": "Tim Keenan III",
+      "position": "DT",
       "status": "Injured Reserve",
       "detail": ""
     },
     {
       "name": "Justin Pickett",
+      "position": "G",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Jackson Powers-Johnson",
       "position": "G",
       "status": "Injured Reserve",
       "detail": ""
@@ -1990,10 +1990,10 @@
       },
       {
         "id": "4241983",
-        "name": "Cody White",
-        "position": "WR",
-        "jersey": "82",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241983.png",
+        "name": "Player",
+        "position": "",
+        "jersey": "",
+        "headshot": "",
         "line": "9 REC, 134 YDS, 3 TD",
         "value": "134",
         "statLabel": "YDS"

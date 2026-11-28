@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:26:03.151307-05:00",
+  "generatedAt": "2026-11-28T18:58:37.026276-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1855,6 +1855,12 @@
       "detail": ""
     },
     {
+      "name": "Cam Taylor-Britt",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jerry Tillery",
       "position": "DT",
       "status": "Out",
@@ -1912,12 +1918,6 @@
       "name": "Alec Pierce",
       "position": "WR",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Cam Taylor-Britt",
-      "position": "CB",
-      "status": "Questionable",
       "detail": ""
     },
     {

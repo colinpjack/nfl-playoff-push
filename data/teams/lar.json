@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:26:03.151307-05:00",
+  "generatedAt": "2026-11-28T18:58:37.026276-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAR",
@@ -1819,12 +1819,6 @@
   },
   "injuries": [
     {
-      "name": "Davis Allen",
-      "position": "TE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Steve Avila",
       "position": "G",
       "status": "Out",
@@ -1834,12 +1828,6 @@
       "name": "Tyler Higbee",
       "position": "TE",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Bill Murray",
-      "position": "G",
-      "status": "Out",
       "detail": ""
     },
     {
@@ -1875,6 +1863,12 @@
     {
       "name": "Davante Adams",
       "position": "WR",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Davis Allen",
+      "position": "TE",
       "status": "Injured Reserve",
       "detail": ""
     },
@@ -1918,6 +1912,12 @@
       "name": "Zech McPhearson",
       "position": "CB",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Bill Murray",
+      "position": "G",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {

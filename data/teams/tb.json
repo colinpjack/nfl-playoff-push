@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:26:03.151307-05:00",
+  "generatedAt": "2026-11-28T18:58:37.026276-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -1830,12 +1830,6 @@
       "detail": ""
     },
     {
-      "name": "Benjamin Morrison",
-      "position": "CB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Elijah Simmons",
       "position": "DT",
       "status": "Questionable",
@@ -1862,6 +1856,12 @@
     {
       "name": "Jalen McMillan",
       "position": "WR",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Benjamin Morrison",
+      "position": "CB",
       "status": "Injured Reserve",
       "detail": ""
     },

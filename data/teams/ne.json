@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:26:03.151307-05:00",
+  "generatedAt": "2026-11-28T18:58:37.026276-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -1818,12 +1818,6 @@
   },
   "injuries": [
     {
-      "name": "A.J. Brown",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Reggie Gilliam",
       "position": "FB",
       "status": "Questionable",
@@ -1838,6 +1832,12 @@
     {
       "name": "Walter Rouse",
       "position": "OL",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Alijah Vera-Tucker",
+      "position": "G",
       "status": "Questionable",
       "detail": ""
     },
@@ -1857,6 +1857,12 @@
       "name": "Dre'Mont Jones",
       "position": "DE",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "A.J. Brown",
+      "position": "WR",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
@@ -1910,12 +1916,6 @@
     {
       "name": "Dell Pettus",
       "position": "S",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Alijah Vera-Tucker",
-      "position": "G",
       "status": "Injured Reserve",
       "detail": ""
     }
