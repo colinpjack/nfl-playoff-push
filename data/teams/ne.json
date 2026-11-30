@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:52:07.129221-05:00",
+  "generatedAt": "2026-11-29T23:08:47.024652-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -39,26 +39,26 @@
     "rootingBlurb": "Who needs to lose for the division or the cut line to get closer. Not a betting line, and not a live in-game number."
   },
   "ticker": [
-    "NE 5-5",
+    "NE 6-5",
     "AFC NO. 8",
-    "POWER NO. 25",
-    "L2",
-    "POINT DIFF -21",
-    "4.5 GB OF BUF IN THE EAST",
-    "1 GB OF THE CUT LINE",
-    "NEXT SUN @ LAC",
+    "POWER NO. 19",
+    "W1",
+    "POINT DIFF +4",
+    "4 GB OF BUF IN THE EAST",
+    "0.5 GB OF THE CUT LINE",
+    "NEXT SUN VS BUF",
     "BYE WEEK 11",
     "PASSER RATING 93.2"
   ],
   "narrative": {
     "kicker": "AFC playoff race",
-    "headline": "One game off the cut line",
-    "blurb": "The Patriots are 5-5 with a -21 point differential, one game behind the last AFC playoff spot, and 4.5 games back of the Bills in the East. 7 games left, starting Sunday at the Chargers."
+    "headline": "A half-game off the cut line",
+    "blurb": "The Patriots are 6-5 with a +4 point differential, a half-game behind the last AFC playoff spot, and four games back of the Bills in the East. 6 games left, starting Sunday at home against the Bills."
   },
   "chips": [
     {
       "label": "Record",
-      "value": "5-5"
+      "value": "6-5"
     },
     {
       "label": "AFC seed",
@@ -66,59 +66,59 @@
     },
     {
       "label": "Power rank",
-      "value": "No. 25"
+      "value": "No. 19"
     },
     {
       "label": "Streak",
-      "value": "L2"
+      "value": "W1"
     },
     {
       "label": "Next",
-      "value": "Sun @ LAC"
+      "value": "Sun vs BUF"
     },
     {
       "label": "Point diff",
-      "value": "-21"
+      "value": "+4"
     },
     {
       "label": "Projected wins",
-      "value": "8.2"
+      "value": "9.0"
     }
   ],
   "meters": {
     "primary": {
       "label": "Games back of the cut line",
-      "value": "1",
+      "value": "0.5",
       "sub": "of the No. 7 seed \u00b7 CLE 6-4",
       "heatLabel": "Season left",
-      "heat": 41,
-      "heatText": "7 left"
+      "heat": 35,
+      "heatText": "6 left"
     },
     "third": {
       "label": "Magic number to win the East",
-      "value": "12",
+      "value": "11",
       "sub": "NE wins + BUF losses",
       "note": "The Bills are the team to catch. Elimination number vs the Bills is 3."
     }
   },
   "playoffOdds": {
-    "percent": 36.62,
+    "percent": 54.06,
     "sims": 5000,
-    "note": "Division title in 0.2% of sims, wild card in 36.4%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 0.2,
-    "wildcardPercent": 36.42
+    "note": "Division title in 0.5% of sims, wild card in 53.6%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "divisionPercent": 0.5,
+    "wildcardPercent": 53.56
   },
   "kpis": [
     {
       "stat": "W-L",
       "label": "Record",
-      "value": "5-5",
-      "hint": "L2"
+      "value": "6-5",
+      "hint": "W1"
     },
     {
       "stat": "DIFF",
       "label": "Point diff",
-      "value": "-21",
+      "value": "+4",
       "hint": "Points scored minus points allowed"
     },
     {
@@ -178,7 +178,7 @@
     {
       "stat": "CONF",
       "label": "Conference",
-      "value": "5-1",
+      "value": "6-1",
       "hint": "AFC record. Matters once division record is tied"
     }
   ],
@@ -186,9 +186,9 @@
     {
       "stat": "DIFF",
       "label": "Point differential",
-      "value": "-21",
+      "value": "+4",
       "detail": "The cleanest 'are they actually this good?' check.",
-      "direction": "down"
+      "direction": "up"
     },
     {
       "stat": "PPG",
@@ -229,13 +229,13 @@
   "paths": {
     "division": {
       "title": "AFC East",
-      "value": "4.5 GB",
+      "value": "4 GB",
       "detail": "The Bills lead at 10-1. The Patriots are 3-0 inside the division. Win the East and the seed is automatic.",
       "in": false
     },
     "wildcard": {
       "title": "Wild card",
-      "value": "1 GB",
+      "value": "0.5 GB",
       "detail": "The Browns hold the last berth at 6-4. Three wild cards get in after the four division winners.",
       "in": false
     }
@@ -274,7 +274,7 @@
       "yapg": 327.1,
       "to": -3,
       "playoffPct": 99.98,
-      "powerRank": 4,
+      "powerRank": 3,
       "gb": "+3.5",
       "gbValue": -3.5,
       "path": "East champ",
@@ -309,8 +309,8 @@
       "ypg": 373.0,
       "yapg": 320.7,
       "to": 8,
-      "playoffPct": 99.16,
-      "powerRank": 5,
+      "playoffPct": 99.14,
+      "powerRank": 4,
       "gb": "+1.5",
       "gbValue": -1.5,
       "path": "South champ",
@@ -345,7 +345,7 @@
       "ypg": 388.9,
       "yapg": 368.8,
       "to": 2,
-      "playoffPct": 98.38,
+      "playoffPct": 97.26,
       "powerRank": 6,
       "gb": "+1.5",
       "gbValue": -1.5,
@@ -381,8 +381,8 @@
       "ypg": 286.6,
       "yapg": 367.0,
       "to": 3,
-      "playoffPct": 95.44,
-      "powerRank": 16,
+      "playoffPct": 95.02,
+      "powerRank": 17,
       "gb": "+1.5",
       "gbValue": -1.5,
       "path": "West champ",
@@ -417,8 +417,8 @@
       "ypg": 390.8,
       "yapg": 309.7,
       "to": 8,
-      "playoffPct": 98.82,
-      "powerRank": 2,
+      "playoffPct": 98.5,
+      "powerRank": 1,
       "gb": "+1.5",
       "gbValue": -1.5,
       "path": "Wild card",
@@ -453,8 +453,8 @@
       "ypg": 329.1,
       "yapg": 324.4,
       "to": 8,
-      "playoffPct": 83.36,
-      "powerRank": 14,
+      "playoffPct": 79.9,
+      "powerRank": 15,
       "gb": "+0.5",
       "gbValue": -0.5,
       "path": "Wild card",
@@ -489,8 +489,8 @@
       "ypg": 339.2,
       "yapg": 345.6,
       "to": 1,
-      "playoffPct": 48.18,
-      "powerRank": 23,
+      "playoffPct": 43.4,
+      "powerRank": 24,
       "gb": "\u2014",
       "gbValue": 0.0,
       "path": "Wild card",
@@ -506,29 +506,29 @@
       "conference": "AFC",
       "division": "AFC East",
       "seed": 8,
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0,
-      "record": "5-5",
-      "pct": 0.5,
-      "pf": 221,
-      "pa": 242,
-      "diff": -21,
-      "ppg": 22.1,
-      "papg": 24.2,
-      "streak": "L2",
+      "record": "6-5",
+      "pct": 0.545,
+      "pf": 256,
+      "pa": 252,
+      "diff": 4,
+      "ppg": 23.3,
+      "papg": 22.9,
+      "streak": "W1",
       "divisionRecord": "3-0",
-      "conferenceRecord": "5-1",
+      "conferenceRecord": "6-1",
       "home": "3-1",
-      "road": "2-4",
-      "gr": 7,
+      "road": "3-4",
+      "gr": 6,
       "ypg": 361.8,
       "yapg": 362.7,
       "to": -10,
-      "playoffPct": 36.62,
-      "powerRank": 25,
-      "gb": "1",
-      "gbValue": 1.0,
+      "playoffPct": 54.06,
+      "powerRank": 19,
+      "gb": "0.5",
+      "gbValue": 0.5,
       "path": "Outside",
       "inField": false,
       "isFocus": true,
@@ -561,7 +561,7 @@
       "ypg": 361.5,
       "yapg": 347.3,
       "to": 4,
-      "playoffPct": 33.78,
+      "playoffPct": 28.8,
       "powerRank": 8,
       "gb": "1.5",
       "gbValue": 1.5,
@@ -597,8 +597,8 @@
       "ypg": 332.8,
       "yapg": 395.2,
       "to": 3,
-      "playoffPct": 4.84,
-      "powerRank": 28,
+      "playoffPct": 3.2,
+      "powerRank": 27,
       "gb": "2.5",
       "gbValue": 2.5,
       "path": "Outside",
@@ -633,8 +633,8 @@
       "ypg": 341.8,
       "yapg": 340.6,
       "to": 3,
-      "playoffPct": 0.72,
-      "powerRank": 19,
+      "playoffPct": 0.4,
+      "powerRank": 20,
       "gb": "3",
       "gbValue": 3.0,
       "path": "Outside",
@@ -669,8 +669,8 @@
       "ypg": 351.9,
       "yapg": 342.4,
       "to": -7,
-      "playoffPct": 0.72,
-      "powerRank": 21,
+      "playoffPct": 0.34,
+      "powerRank": 22,
       "gb": "3",
       "gbValue": 3.0,
       "path": "Outside",
@@ -715,49 +715,13 @@
       "isCut": false
     },
     {
-      "abbr": "LAC",
-      "name": "Los Angeles Chargers",
-      "nickname": "Chargers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-      "conference": "AFC",
-      "division": "AFC West",
-      "seed": 14,
-      "wins": 1,
-      "losses": 9,
-      "ties": 0,
-      "record": "1-9",
-      "pct": 0.1,
-      "pf": 168,
-      "pa": 266,
-      "diff": -98,
-      "ppg": 16.8,
-      "papg": 26.6,
-      "streak": "L1",
-      "divisionRecord": "0-3",
-      "conferenceRecord": "1-6",
-      "home": "0-5",
-      "road": "1-4",
-      "gr": 7,
-      "ypg": 310.9,
-      "yapg": 351.8,
-      "to": -5,
-      "playoffPct": 0.0,
-      "powerRank": 27,
-      "gb": "5",
-      "gbValue": 5.0,
-      "path": "Outside",
-      "inField": false,
-      "isFocus": false,
-      "isCut": false
-    },
-    {
       "abbr": "MIA",
       "name": "Miami Dolphins",
       "nickname": "Dolphins",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
       "conference": "AFC",
       "division": "AFC East",
-      "seed": 15,
+      "seed": 14,
       "wins": 1,
       "losses": 10,
       "ties": 0,
@@ -779,6 +743,42 @@
       "to": -1,
       "playoffPct": 0.0,
       "powerRank": 29,
+      "gb": "5.5",
+      "gbValue": 5.5,
+      "path": "Outside",
+      "inField": false,
+      "isFocus": false,
+      "isCut": false
+    },
+    {
+      "abbr": "LAC",
+      "name": "Los Angeles Chargers",
+      "nickname": "Chargers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "conference": "AFC",
+      "division": "AFC West",
+      "seed": 15,
+      "wins": 1,
+      "losses": 10,
+      "ties": 0,
+      "record": "1-10",
+      "pct": 0.091,
+      "pf": 178,
+      "pa": 301,
+      "diff": -123,
+      "ppg": 16.2,
+      "papg": 27.4,
+      "streak": "L2",
+      "divisionRecord": "0-3",
+      "conferenceRecord": "1-7",
+      "home": "0-6",
+      "road": "1-4",
+      "gr": 6,
+      "ypg": 310.9,
+      "yapg": 351.8,
+      "to": -5,
+      "playoffPct": 0.0,
+      "powerRank": 28,
       "gb": "5.5",
       "gbValue": 5.5,
       "path": "Outside",
@@ -852,7 +852,7 @@
       "yapg": 327.1,
       "to": -3,
       "playoffPct": 99.98,
-      "powerRank": 4,
+      "powerRank": 3,
       "gb": "\u2014",
       "gbValue": 0.0,
       "path": "East champ",
@@ -869,29 +869,29 @@
       "conference": "AFC",
       "division": "AFC East",
       "seed": 8,
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0,
-      "record": "5-5",
-      "pct": 0.5,
-      "pf": 221,
-      "pa": 242,
-      "diff": -21,
-      "ppg": 22.1,
-      "papg": 24.2,
-      "streak": "L2",
+      "record": "6-5",
+      "pct": 0.545,
+      "pf": 256,
+      "pa": 252,
+      "diff": 4,
+      "ppg": 23.3,
+      "papg": 22.9,
+      "streak": "W1",
       "divisionRecord": "3-0",
-      "conferenceRecord": "5-1",
+      "conferenceRecord": "6-1",
       "home": "3-1",
-      "road": "2-4",
-      "gr": 7,
+      "road": "3-4",
+      "gr": 6,
       "ypg": 361.8,
       "yapg": 362.7,
       "to": -10,
-      "playoffPct": 36.62,
-      "powerRank": 25,
-      "gb": "4.5",
-      "gbValue": 4.5,
+      "playoffPct": 54.06,
+      "powerRank": 19,
+      "gb": "4",
+      "gbValue": 4.0,
       "path": "Outside",
       "inField": false,
       "isFocus": true,
@@ -925,8 +925,8 @@
       "ypg": 341.8,
       "yapg": 340.6,
       "to": 3,
-      "playoffPct": 0.72,
-      "powerRank": 19,
+      "playoffPct": 0.4,
+      "powerRank": 20,
       "gb": "6.5",
       "gbValue": 6.5,
       "path": "Outside",
@@ -942,7 +942,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
       "conference": "AFC",
       "division": "AFC East",
-      "seed": 15,
+      "seed": 14,
       "wins": 1,
       "losses": 10,
       "ties": 0,
@@ -1002,7 +1002,7 @@
       "yapg": 327.1,
       "to": -3,
       "playoffPct": 99.98,
-      "powerRank": 4
+      "powerRank": 3
     },
     {
       "abbr": "CIN",
@@ -1031,7 +1031,7 @@
       "ypg": 388.9,
       "yapg": 368.8,
       "to": 2,
-      "playoffPct": 98.38,
+      "playoffPct": 97.26,
       "powerRank": 6
     },
     {
@@ -1061,8 +1061,8 @@
       "ypg": 373.0,
       "yapg": 320.7,
       "to": 8,
-      "playoffPct": 99.16,
-      "powerRank": 5
+      "playoffPct": 99.14,
+      "powerRank": 4
     },
     {
       "abbr": "DEN",
@@ -1091,8 +1091,8 @@
       "ypg": 286.6,
       "yapg": 367.0,
       "to": 3,
-      "playoffPct": 95.44,
-      "powerRank": 16
+      "playoffPct": 95.02,
+      "powerRank": 17
     }
   ],
   "compareTitle": "AFC East",
@@ -1125,7 +1125,7 @@
       "yapg": 327.1,
       "to": -3,
       "playoffPct": 99.98,
-      "powerRank": 4
+      "powerRank": 3
     },
     {
       "abbr": "NE",
@@ -1135,27 +1135,27 @@
       "conference": "AFC",
       "division": "AFC East",
       "seed": 8,
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0,
-      "record": "5-5",
-      "pct": 0.5,
-      "pf": 221,
-      "pa": 242,
-      "diff": -21,
-      "ppg": 22.1,
-      "papg": 24.2,
-      "streak": "L2",
+      "record": "6-5",
+      "pct": 0.545,
+      "pf": 256,
+      "pa": 252,
+      "diff": 4,
+      "ppg": 23.3,
+      "papg": 22.9,
+      "streak": "W1",
       "divisionRecord": "3-0",
-      "conferenceRecord": "5-1",
+      "conferenceRecord": "6-1",
       "home": "3-1",
-      "road": "2-4",
-      "gr": 7,
+      "road": "3-4",
+      "gr": 6,
       "ypg": 361.8,
       "yapg": 362.7,
       "to": -10,
-      "playoffPct": 36.62,
-      "powerRank": 25
+      "playoffPct": 54.06,
+      "powerRank": 19
     },
     {
       "abbr": "NYJ",
@@ -1184,8 +1184,8 @@
       "ypg": 341.8,
       "yapg": 340.6,
       "to": 3,
-      "playoffPct": 0.72,
-      "powerRank": 19
+      "playoffPct": 0.4,
+      "powerRank": 20
     },
     {
       "abbr": "MIA",
@@ -1194,7 +1194,7 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
       "conference": "AFC",
       "division": "AFC East",
-      "seed": 15,
+      "seed": 14,
       "wins": 1,
       "losses": 10,
       "ties": 0,
@@ -1219,42 +1219,14 @@
     }
   ],
   "remaining": {
-    "games": 7,
+    "games": 6,
     "home": 4,
-    "away": 3,
+    "away": 2,
     "division": 3,
     "bye": 11,
-    "sos": 0.516
+    "sos": 0.586
   },
   "schedule": [
-    {
-      "id": "401873093",
-      "date": "2026-11-29T21:05Z",
-      "week": 12,
-      "isHome": false,
-      "opponent": {
-        "abbr": "LAC",
-        "name": "Los Angeles Chargers",
-        "nickname": "Chargers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-        "record": "1-9",
-        "pct": 0.1
-      },
-      "divisionGame": false,
-      "conferenceGame": true,
-      "venue": "SoFi Stadium",
-      "broadcast": "CBS",
-      "detail": "14:54 - 3rd",
-      "live": true,
-      "final": false,
-      "winPct": 60,
-      "homeAbbr": "LAC",
-      "awayAbbr": "NE",
-      "homeScore": null,
-      "awayScore": null,
-      "usScore": null,
-      "themScore": null
-    },
     {
       "id": "401873105",
       "date": "2026-12-06T21:25Z",
@@ -1275,7 +1247,7 @@
       "detail": "12/6 - 4:25 PM EST",
       "live": false,
       "final": false,
-      "winPct": 34,
+      "winPct": 38,
       "homeAbbr": "NE",
       "awayAbbr": "BUF",
       "homeScore": null,
@@ -1303,7 +1275,7 @@
       "detail": "12/10 - 8:15 PM EST",
       "live": false,
       "final": false,
-      "winPct": 42,
+      "winPct": 46,
       "homeAbbr": "NE",
       "awayAbbr": "MIN",
       "homeScore": null,
@@ -1331,7 +1303,7 @@
       "detail": "12/21 - 8:15 PM EST",
       "live": false,
       "final": false,
-      "winPct": 27,
+      "winPct": 31,
       "homeAbbr": "KC",
       "awayAbbr": "NE",
       "homeScore": null,
@@ -1359,7 +1331,7 @@
       "detail": "12/27 - 1:00 PM EST",
       "live": false,
       "final": false,
-      "winPct": 50,
+      "winPct": 54,
       "homeAbbr": "NYJ",
       "awayAbbr": "NE",
       "homeScore": null,
@@ -1387,7 +1359,7 @@
       "detail": "TBD",
       "live": false,
       "final": false,
-      "winPct": 49,
+      "winPct": 53,
       "homeAbbr": "NE",
       "awayAbbr": "DEN",
       "homeScore": null,
@@ -1415,7 +1387,7 @@
       "detail": "TBD",
       "live": false,
       "final": false,
-      "winPct": 67,
+      "winPct": 71,
       "homeAbbr": "NE",
       "awayAbbr": "MIA",
       "homeScore": null,
@@ -1426,17 +1398,6 @@
   ],
   "rooting": [
     {
-      "date": "2026-11-29T21:05Z",
-      "homeAbbr": "LAC",
-      "awayAbbr": "NE",
-      "homeWinPct": 40,
-      "awayWinPct": 60,
-      "interest": "Patriots game",
-      "tagClass": "jays",
-      "note": "The Patriots are on the road against the Chargers.",
-      "live": true
-    },
-    {
       "date": "2026-11-30T01:20Z",
       "homeAbbr": "CLE",
       "awayAbbr": "LV",
@@ -1445,7 +1406,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Browns hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-04T01:15Z",
@@ -1495,8 +1456,8 @@
       "date": "2026-12-06T21:25Z",
       "homeAbbr": "NE",
       "awayAbbr": "BUF",
-      "homeWinPct": 34,
-      "awayWinPct": 66,
+      "homeWinPct": 38,
+      "awayWinPct": 62,
       "interest": "Patriots game",
       "tagClass": "jays",
       "note": "The Patriots are at home against the Bills.",
@@ -1512,6 +1473,17 @@
       "tagClass": "need",
       "note": "The Steelers hold the No. 6 seed. A loss helps the cut line.",
       "live": false
+    },
+    {
+      "date": "2026-12-11T01:15Z",
+      "homeAbbr": "NE",
+      "awayAbbr": "MIN",
+      "homeWinPct": 46,
+      "awayWinPct": 54,
+      "interest": "Patriots game",
+      "tagClass": "jays",
+      "note": "The Patriots are at home against the Vikings.",
+      "live": false
     }
   ],
   "recent": [
@@ -1525,8 +1497,8 @@
         "name": "Seattle Seahawks",
         "nickname": "Seahawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-        "record": "6-4",
-        "pct": 0.6
+        "record": "6-5",
+        "pct": 0.5454545454545454
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1804,13 +1776,42 @@
       "usScore": "10",
       "themScore": "35",
       "result": "L"
+    },
+    {
+      "id": "401873093",
+      "date": "2026-11-29T21:05Z",
+      "week": 12,
+      "isHome": false,
+      "opponent": {
+        "abbr": "LAC",
+        "name": "Los Angeles Chargers",
+        "nickname": "Chargers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+        "record": "1-10",
+        "pct": 0.09090909090909091
+      },
+      "divisionGame": false,
+      "conferenceGame": true,
+      "venue": "SoFi Stadium",
+      "broadcast": "CBS",
+      "detail": "Final",
+      "live": false,
+      "final": true,
+      "winPct": null,
+      "homeAbbr": "LAC",
+      "awayAbbr": "NE",
+      "homeScore": "10",
+      "awayScore": "35",
+      "usScore": "35",
+      "themScore": "10",
+      "result": "W"
     }
   ],
   "recentBlurb": "The games already in the book.",
   "tiebreak": {
     "division": "3-0",
-    "conference": "5-1",
-    "diff": "-21",
+    "conference": "6-1",
+    "diff": "+4",
     "headToHead": "Head-to-head inside the East: W 29\u201326 @ BUF; W 26\u201319 vs NYJ; W 24\u201319 @ MIA.",
     "detail": "If the East finishes level, the NFL starts with head-to-head, then division record, then common games, then conference record. Point differential is the eye test. It is not the first tiebreaker.",
     "elimination": 3,
@@ -1827,6 +1828,12 @@
       "name": "Dametrious Crownover",
       "position": "OT",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Mack Hollins",
+      "position": "WR",
+      "status": "Questionable",
       "detail": ""
     },
     {
