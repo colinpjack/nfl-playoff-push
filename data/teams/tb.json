@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:07:25.236933-05:00",
+  "generatedAt": "2026-12-01T02:14:29.249096-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -39,26 +39,26 @@
     "rootingBlurb": "Who needs to lose for the division or the cut line to get closer. Not a betting line, and not a live in-game number."
   },
   "ticker": [
-    "TB 3-7",
+    "TB 3-8",
     "NFC NO. 13",
-    "POWER NO. 16",
-    "L2",
-    "POINT DIFF +14",
-    "2 GB OF CAR IN THE SOUTH",
-    "3.5 GB OF THE CUT LINE",
-    "NEXT MON VS CAR",
+    "POWER NO. 25",
+    "L3",
+    "POINT DIFF -4",
+    "3 GB OF CAR IN THE SOUTH",
+    "4 GB OF THE CUT LINE",
+    "NEXT SUN VS LAC",
     "BYE WEEK 10",
-    "PASSER RATING 73.4"
+    "PASSER RATING 73.8"
   ],
   "narrative": {
     "kicker": "NFC playoff race",
-    "headline": "Two games back of the South",
-    "blurb": "The Buccaneers are 3-7 with a +14 point differential, two games behind the Panthers in the NFC South, and 3.5 games off the last wild-card berth. 7 games left, starting Monday at home against the Panthers."
+    "headline": "Three games back of the South",
+    "blurb": "The Buccaneers are 3-8 with a -4 point differential, three games behind the Panthers in the NFC South, and four games off the last wild-card berth. 6 games left, starting Sunday at home against the Chargers."
   },
   "chips": [
     {
       "label": "Record",
-      "value": "3-7"
+      "value": "3-8"
     },
     {
       "label": "NFC seed",
@@ -66,119 +66,119 @@
     },
     {
       "label": "Power rank",
-      "value": "No. 16"
+      "value": "No. 25"
     },
     {
       "label": "Streak",
-      "value": "L2"
+      "value": "L3"
     },
     {
       "label": "Next",
-      "value": "Mon vs CAR"
+      "value": "Sun vs LAC"
     },
     {
       "label": "Point diff",
-      "value": "+14"
+      "value": "-4"
     },
     {
       "label": "Projected wins",
-      "value": "6.7"
+      "value": "6.0"
     }
   ],
   "meters": {
     "primary": {
       "label": "Games back of the cut line",
-      "value": "3.5",
+      "value": "4",
       "sub": "of the No. 7 seed \u00b7 LAR 7-4",
       "heatLabel": "Season left",
-      "heat": 41,
-      "heatText": "7 left"
+      "heat": 35,
+      "heatText": "6 left"
     },
     "third": {
       "label": "Magic number to win the South",
       "value": "10",
       "sub": "TB wins + CAR losses",
-      "note": "The Panthers are the team to catch. Elimination number vs the Panthers is 6."
+      "note": "The Panthers are the team to catch. Elimination number vs the Panthers is 4."
     }
   },
   "playoffOdds": {
-    "percent": 34.84,
+    "percent": 7.88,
     "sims": 5000,
-    "note": "Division title in 34.5% of sims, wild card in 0.3%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 34.52,
-    "wildcardPercent": 0.32
+    "note": "Division title in 7.6% of sims, wild card in 0.3%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "divisionPercent": 7.58,
+    "wildcardPercent": 0.3
   },
   "kpis": [
     {
       "stat": "W-L",
       "label": "Record",
-      "value": "3-7",
-      "hint": "L2"
+      "value": "3-8",
+      "hint": "L3"
     },
     {
       "stat": "DIFF",
       "label": "Point diff",
-      "value": "+14",
+      "value": "-4",
       "hint": "Points scored minus points allowed"
     },
     {
       "stat": "PPG",
       "label": "Points / game",
-      "value": "22.3",
+      "value": "22.1",
       "hint": "League average sits near 22"
     },
     {
       "stat": "PA",
       "label": "Points allowed",
-      "value": "20.9",
+      "value": "22.5",
       "hint": "Per game. Lower is the whole defense"
     },
     {
       "stat": "YPG",
       "label": "Yards / game",
-      "value": "320.5",
+      "value": "335.6",
       "hint": "Total offense, pass plus rush"
     },
     {
       "stat": "YPG",
       "label": "Yards allowed",
-      "value": "314.0",
+      "value": "330.8",
       "hint": "What the defense is giving up"
     },
     {
       "stat": "TO",
       "label": "Turnover margin",
-      "value": "+7",
+      "value": "+6",
       "hint": "Takeaways minus giveaways"
     },
     {
       "stat": "3rd",
       "label": "Third down",
-      "value": "38%",
-      "hint": "53-138 \u00b7 around 40% is average"
+      "value": "39%",
+      "hint": "60-153 \u00b7 around 40% is average"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "50%",
+      "value": "51%",
       "hint": "Trips inside the 20 that become touchdowns"
     },
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "-13",
+      "value": "-17",
       "hint": "Sacks recorded minus sacks allowed"
     },
     {
       "stat": "DIV",
       "label": "Division",
-      "value": "2-0",
+      "value": "2-1",
       "hint": "NFC South record. First tiebreaker after head-to-head"
     },
     {
       "stat": "CONF",
       "label": "Conference",
-      "value": "3-4",
+      "value": "3-5",
       "hint": "NFC record. Matters once division record is tied"
     }
   ],
@@ -186,42 +186,42 @@
     {
       "stat": "DIFF",
       "label": "Point differential",
-      "value": "+14",
+      "value": "-4",
       "detail": "The cleanest 'are they actually this good?' check.",
-      "direction": "up"
+      "direction": "down"
     },
     {
       "stat": "PPG",
       "label": "Scoring margin / game",
-      "value": "+1.4",
-      "detail": "22.3 scored, 20.9 allowed.",
-      "direction": "up"
+      "value": "-0.4",
+      "detail": "22.1 scored, 22.5 allowed.",
+      "direction": "down"
     },
     {
       "stat": "3rd",
       "label": "Third down",
-      "value": "38%",
-      "detail": "53-138",
+      "value": "39%",
+      "detail": "60-153",
       "direction": "flat"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "50%",
+      "value": "51%",
       "detail": "Touchdown rate inside the opponent 20.",
       "direction": "flat"
     },
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "-13",
+      "value": "-17",
       "detail": "Pass rush minus pass protection.",
       "direction": "down"
     },
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "32:35",
+      "value": "32:06",
       "detail": "Per game. Thirty minutes is a split clock.",
       "direction": "up"
     }
@@ -229,13 +229,13 @@
   "paths": {
     "division": {
       "title": "NFC South",
-      "value": "2 GB",
-      "detail": "The Panthers lead at 5-5. The Buccaneers are 2-0 inside the division. Win the South and the seed is automatic.",
+      "value": "3 GB",
+      "detail": "The Panthers lead at 6-5. The Buccaneers are 2-1 inside the division. Win the South and the seed is automatic.",
       "in": false
     },
     "wildcard": {
       "title": "Wild card",
-      "value": "3.5 GB",
+      "value": "4 GB",
       "detail": "The Rams hold the last berth at 7-4. Three wild cards get in after the four division winners.",
       "in": false
     }
@@ -309,7 +309,7 @@
       "ypg": 400.5,
       "yapg": 349.2,
       "to": -4,
-      "playoffPct": 96.48,
+      "playoffPct": 96.26,
       "powerRank": 9,
       "gb": "+2",
       "gbValue": -2.0,
@@ -345,8 +345,8 @@
       "ypg": 350.9,
       "yapg": 329.2,
       "to": -1,
-      "playoffPct": 81.5,
-      "powerRank": 14,
+      "playoffPct": 79.98,
+      "powerRank": 15,
       "gb": "+0.5",
       "gbValue": -0.5,
       "path": "East champ",
@@ -362,29 +362,29 @@
       "conference": "NFC",
       "division": "NFC South",
       "seed": 4,
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0,
-      "record": "5-5",
-      "pct": 0.5,
-      "pf": 254,
-      "pa": 269,
-      "diff": -15,
-      "ppg": 25.4,
-      "papg": 26.9,
-      "streak": "W2",
-      "divisionRecord": "2-1",
-      "conferenceRecord": "4-3",
+      "record": "6-5",
+      "pct": 0.545,
+      "pf": 292,
+      "pa": 289,
+      "diff": 3,
+      "ppg": 26.5,
+      "papg": 26.3,
+      "streak": "W3",
+      "divisionRecord": "3-1",
+      "conferenceRecord": "5-3",
       "home": "2-3",
-      "road": "3-2",
-      "gr": 7,
-      "ypg": 375.2,
-      "yapg": 351.0,
-      "to": 3,
-      "playoffPct": 57.7,
-      "powerRank": 18,
-      "gb": "1.5",
-      "gbValue": 1.5,
+      "road": "4-2",
+      "gr": 6,
+      "ypg": 386.5,
+      "yapg": 363.4,
+      "to": 4,
+      "playoffPct": 87.5,
+      "powerRank": 11,
+      "gb": "1",
+      "gbValue": 1.0,
       "path": "South champ",
       "inField": true,
       "isFocus": false,
@@ -417,7 +417,7 @@
       "ypg": 419.5,
       "yapg": 364.2,
       "to": 2,
-      "playoffPct": 92.38,
+      "playoffPct": 93.26,
       "powerRank": 7,
       "gb": "+1",
       "gbValue": -1.0,
@@ -453,8 +453,8 @@
       "ypg": 295.2,
       "yapg": 313.4,
       "to": 9,
-      "playoffPct": 95.32,
-      "powerRank": 11,
+      "playoffPct": 94.72,
+      "powerRank": 12,
       "gb": "+1",
       "gbValue": -1.0,
       "path": "Wild card",
@@ -489,7 +489,7 @@
       "ypg": 395.2,
       "yapg": 291.9,
       "to": -1,
-      "playoffPct": 63.04,
+      "playoffPct": 62.32,
       "powerRank": 2,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,8 +525,8 @@
       "ypg": 342.2,
       "yapg": 344.1,
       "to": 3,
-      "playoffPct": 12.54,
-      "powerRank": 22,
+      "playoffPct": 13.02,
+      "powerRank": 21,
       "gb": "1",
       "gbValue": 1.0,
       "path": "Outside",
@@ -561,7 +561,7 @@
       "ypg": 345.3,
       "yapg": 259.5,
       "to": -4,
-      "playoffPct": 35.36,
+      "playoffPct": 35.26,
       "powerRank": 10,
       "gb": "1",
       "gbValue": 1.0,
@@ -597,8 +597,8 @@
       "ypg": 341.4,
       "yapg": 356.5,
       "to": 12,
-      "playoffPct": 11.84,
-      "powerRank": 13,
+      "playoffPct": 13.8,
+      "powerRank": 14,
       "gb": "1.5",
       "gbValue": 1.5,
       "path": "Outside",
@@ -633,8 +633,8 @@
       "ypg": 389.5,
       "yapg": 403.0,
       "to": -2,
-      "playoffPct": 9.22,
-      "powerRank": 12,
+      "playoffPct": 9.52,
+      "powerRank": 13,
       "gb": "2.5",
       "gbValue": 2.5,
       "path": "Outside",
@@ -669,8 +669,8 @@
       "ypg": 288.0,
       "yapg": 366.1,
       "to": -5,
-      "playoffPct": 1.46,
-      "powerRank": 24,
+      "playoffPct": 1.26,
+      "powerRank": 23,
       "gb": "3",
       "gbValue": 3.0,
       "path": "Outside",
@@ -687,28 +687,28 @@
       "division": "NFC South",
       "seed": 13,
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "record": "3-7",
-      "pct": 0.3,
-      "pf": 223,
-      "pa": 209,
-      "diff": 14,
-      "ppg": 22.3,
-      "papg": 20.9,
-      "streak": "L2",
-      "divisionRecord": "2-0",
-      "conferenceRecord": "3-4",
-      "home": "1-4",
+      "record": "3-8",
+      "pct": 0.273,
+      "pf": 243,
+      "pa": 247,
+      "diff": -4,
+      "ppg": 22.1,
+      "papg": 22.5,
+      "streak": "L3",
+      "divisionRecord": "2-1",
+      "conferenceRecord": "3-5",
+      "home": "1-5",
       "road": "2-3",
-      "gr": 7,
-      "ypg": 320.5,
-      "yapg": 314.0,
-      "to": 7,
-      "playoffPct": 34.84,
-      "powerRank": 16,
-      "gb": "3.5",
-      "gbValue": 3.5,
+      "gr": 6,
+      "ypg": 335.6,
+      "yapg": 330.8,
+      "to": 6,
+      "playoffPct": 7.88,
+      "powerRank": 25,
+      "gb": "4",
+      "gbValue": 4.0,
       "path": "Outside",
       "inField": false,
       "isFocus": true,
@@ -741,7 +741,7 @@
       "ypg": 341.7,
       "yapg": 363.9,
       "to": -13,
-      "playoffPct": 3.68,
+      "playoffPct": 2.66,
       "powerRank": 30,
       "gb": "4",
       "gbValue": 4.0,
@@ -777,7 +777,7 @@
       "ypg": 331.9,
       "yapg": 364.3,
       "to": -9,
-      "playoffPct": 4.64,
+      "playoffPct": 2.56,
       "powerRank": 26,
       "gb": "4",
       "gbValue": 4.0,
@@ -832,27 +832,27 @@
       "conference": "NFC",
       "division": "NFC South",
       "seed": 4,
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0,
-      "record": "5-5",
-      "pct": 0.5,
-      "pf": 254,
-      "pa": 269,
-      "diff": -15,
-      "ppg": 25.4,
-      "papg": 26.9,
-      "streak": "W2",
-      "divisionRecord": "2-1",
-      "conferenceRecord": "4-3",
+      "record": "6-5",
+      "pct": 0.545,
+      "pf": 292,
+      "pa": 289,
+      "diff": 3,
+      "ppg": 26.5,
+      "papg": 26.3,
+      "streak": "W3",
+      "divisionRecord": "3-1",
+      "conferenceRecord": "5-3",
       "home": "2-3",
-      "road": "3-2",
-      "gr": 7,
-      "ypg": 375.2,
-      "yapg": 351.0,
-      "to": 3,
-      "playoffPct": 57.7,
-      "powerRank": 18,
+      "road": "4-2",
+      "gr": 6,
+      "ypg": 386.5,
+      "yapg": 363.4,
+      "to": 4,
+      "playoffPct": 87.5,
+      "powerRank": 11,
       "gb": "\u2014",
       "gbValue": 0.0,
       "path": "South champ",
@@ -870,28 +870,28 @@
       "division": "NFC South",
       "seed": 13,
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "record": "3-7",
-      "pct": 0.3,
-      "pf": 223,
-      "pa": 209,
-      "diff": 14,
-      "ppg": 22.3,
-      "papg": 20.9,
-      "streak": "L2",
-      "divisionRecord": "2-0",
-      "conferenceRecord": "3-4",
-      "home": "1-4",
+      "record": "3-8",
+      "pct": 0.273,
+      "pf": 243,
+      "pa": 247,
+      "diff": -4,
+      "ppg": 22.1,
+      "papg": 22.5,
+      "streak": "L3",
+      "divisionRecord": "2-1",
+      "conferenceRecord": "3-5",
+      "home": "1-5",
       "road": "2-3",
-      "gr": 7,
-      "ypg": 320.5,
-      "yapg": 314.0,
-      "to": 7,
-      "playoffPct": 34.84,
-      "powerRank": 16,
-      "gb": "2",
-      "gbValue": 2.0,
+      "gr": 6,
+      "ypg": 335.6,
+      "yapg": 330.8,
+      "to": 6,
+      "playoffPct": 7.88,
+      "powerRank": 25,
+      "gb": "3",
+      "gbValue": 3.0,
       "path": "Outside",
       "inField": false,
       "isFocus": true,
@@ -925,10 +925,10 @@
       "ypg": 341.7,
       "yapg": 363.9,
       "to": -13,
-      "playoffPct": 3.68,
+      "playoffPct": 2.66,
       "powerRank": 30,
-      "gb": "2.5",
-      "gbValue": 2.5,
+      "gb": "3",
+      "gbValue": 3.0,
       "path": "Outside",
       "inField": false,
       "isFocus": false,
@@ -962,10 +962,10 @@
       "ypg": 331.9,
       "yapg": 364.3,
       "to": -9,
-      "playoffPct": 4.64,
+      "playoffPct": 2.56,
       "powerRank": 26,
-      "gb": "2.5",
-      "gbValue": 2.5,
+      "gb": "3",
+      "gbValue": 3.0,
       "path": "Outside",
       "inField": false,
       "isFocus": false,
@@ -1001,8 +1001,8 @@
       "ypg": 350.9,
       "yapg": 329.2,
       "to": -1,
-      "playoffPct": 81.5,
-      "powerRank": 14
+      "playoffPct": 79.98,
+      "powerRank": 15
     },
     {
       "abbr": "CHI",
@@ -1031,7 +1031,7 @@
       "ypg": 400.5,
       "yapg": 349.2,
       "to": -4,
-      "playoffPct": 96.48,
+      "playoffPct": 96.26,
       "powerRank": 9
     },
     {
@@ -1042,27 +1042,27 @@
       "conference": "NFC",
       "division": "NFC South",
       "seed": 4,
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0,
-      "record": "5-5",
-      "pct": 0.5,
-      "pf": 254,
-      "pa": 269,
-      "diff": -15,
-      "ppg": 25.4,
-      "papg": 26.9,
-      "streak": "W2",
-      "divisionRecord": "2-1",
-      "conferenceRecord": "4-3",
+      "record": "6-5",
+      "pct": 0.545,
+      "pf": 292,
+      "pa": 289,
+      "diff": 3,
+      "ppg": 26.5,
+      "papg": 26.3,
+      "streak": "W3",
+      "divisionRecord": "3-1",
+      "conferenceRecord": "5-3",
       "home": "2-3",
-      "road": "3-2",
-      "gr": 7,
-      "ypg": 375.2,
-      "yapg": 351.0,
-      "to": 3,
-      "playoffPct": 57.7,
-      "powerRank": 18
+      "road": "4-2",
+      "gr": 6,
+      "ypg": 386.5,
+      "yapg": 363.4,
+      "to": 4,
+      "playoffPct": 87.5,
+      "powerRank": 11
     },
     {
       "abbr": "SF",
@@ -1105,27 +1105,27 @@
       "conference": "NFC",
       "division": "NFC South",
       "seed": 4,
-      "wins": 5,
+      "wins": 6,
       "losses": 5,
       "ties": 0,
-      "record": "5-5",
-      "pct": 0.5,
-      "pf": 254,
-      "pa": 269,
-      "diff": -15,
-      "ppg": 25.4,
-      "papg": 26.9,
-      "streak": "W2",
-      "divisionRecord": "2-1",
-      "conferenceRecord": "4-3",
+      "record": "6-5",
+      "pct": 0.545,
+      "pf": 292,
+      "pa": 289,
+      "diff": 3,
+      "ppg": 26.5,
+      "papg": 26.3,
+      "streak": "W3",
+      "divisionRecord": "3-1",
+      "conferenceRecord": "5-3",
       "home": "2-3",
-      "road": "3-2",
-      "gr": 7,
-      "ypg": 375.2,
-      "yapg": 351.0,
-      "to": 3,
-      "playoffPct": 57.7,
-      "powerRank": 18
+      "road": "4-2",
+      "gr": 6,
+      "ypg": 386.5,
+      "yapg": 363.4,
+      "to": 4,
+      "playoffPct": 87.5,
+      "powerRank": 11
     },
     {
       "abbr": "TB",
@@ -1136,26 +1136,26 @@
       "division": "NFC South",
       "seed": 13,
       "wins": 3,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "record": "3-7",
-      "pct": 0.3,
-      "pf": 223,
-      "pa": 209,
-      "diff": 14,
-      "ppg": 22.3,
-      "papg": 20.9,
-      "streak": "L2",
-      "divisionRecord": "2-0",
-      "conferenceRecord": "3-4",
-      "home": "1-4",
+      "record": "3-8",
+      "pct": 0.273,
+      "pf": 243,
+      "pa": 247,
+      "diff": -4,
+      "ppg": 22.1,
+      "papg": 22.5,
+      "streak": "L3",
+      "divisionRecord": "2-1",
+      "conferenceRecord": "3-5",
+      "home": "1-5",
       "road": "2-3",
-      "gr": 7,
-      "ypg": 320.5,
-      "yapg": 314.0,
-      "to": 7,
-      "playoffPct": 34.84,
-      "powerRank": 16
+      "gr": 6,
+      "ypg": 335.6,
+      "yapg": 330.8,
+      "to": 6,
+      "playoffPct": 7.88,
+      "powerRank": 25
     },
     {
       "abbr": "ATL",
@@ -1184,7 +1184,7 @@
       "ypg": 341.7,
       "yapg": 363.9,
       "to": -13,
-      "playoffPct": 3.68,
+      "playoffPct": 2.66,
       "powerRank": 30
     },
     {
@@ -1214,47 +1214,19 @@
       "ypg": 331.9,
       "yapg": 364.3,
       "to": -9,
-      "playoffPct": 4.64,
+      "playoffPct": 2.56,
       "powerRank": 26
     }
   ],
   "remaining": {
-    "games": 7,
-    "home": 4,
+    "games": 6,
+    "home": 3,
     "away": 3,
-    "division": 4,
+    "division": 3,
     "bye": 10,
-    "sos": 0.34
+    "sos": 0.313
   },
   "schedule": [
-    {
-      "id": "401873094",
-      "date": "2026-12-01T01:15Z",
-      "week": 12,
-      "isHome": true,
-      "opponent": {
-        "abbr": "CAR",
-        "name": "Carolina Panthers",
-        "nickname": "Panthers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-        "record": "5-5",
-        "pct": 0.5
-      },
-      "divisionGame": true,
-      "conferenceGame": true,
-      "venue": "Raymond James Stadium",
-      "broadcast": "ESPN",
-      "detail": "11/30 - 8:15 PM EST",
-      "live": false,
-      "final": false,
-      "winPct": 58,
-      "homeAbbr": "TB",
-      "awayAbbr": "CAR",
-      "homeScore": null,
-      "awayScore": null,
-      "usScore": null,
-      "themScore": null
-    },
     {
       "id": "401873101",
       "date": "2026-12-06T18:00Z",
@@ -1275,7 +1247,7 @@
       "detail": "12/6 - 1:00 PM EST",
       "live": false,
       "final": false,
-      "winPct": 74,
+      "winPct": 71,
       "homeAbbr": "TB",
       "awayAbbr": "LAC",
       "homeScore": null,
@@ -1303,7 +1275,7 @@
       "detail": "12/13 - 1:00 PM EST",
       "live": false,
       "final": false,
-      "winPct": 57,
+      "winPct": 54,
       "homeAbbr": "BAL",
       "awayAbbr": "TB",
       "homeScore": null,
@@ -1331,7 +1303,7 @@
       "detail": "12/20 - 1:00 PM EST",
       "live": false,
       "final": false,
-      "winPct": 64,
+      "winPct": 60,
       "homeAbbr": "TB",
       "awayAbbr": "NO",
       "homeScore": null,
@@ -1359,7 +1331,7 @@
       "detail": "TBD",
       "live": false,
       "final": false,
-      "winPct": 60,
+      "winPct": 57,
       "homeAbbr": "ATL",
       "awayAbbr": "TB",
       "homeScore": null,
@@ -1387,7 +1359,7 @@
       "detail": "TBD",
       "live": false,
       "final": false,
-      "winPct": 44,
+      "winPct": 40,
       "homeAbbr": "TB",
       "awayAbbr": "LAR",
       "homeScore": null,
@@ -1415,7 +1387,7 @@
       "detail": "TBD",
       "live": false,
       "final": false,
-      "winPct": 58,
+      "winPct": 54,
       "homeAbbr": "NO",
       "awayAbbr": "TB",
       "homeScore": null,
@@ -1425,17 +1397,6 @@
     }
   ],
   "rooting": [
-    {
-      "date": "2026-12-01T01:15Z",
-      "homeAbbr": "TB",
-      "awayAbbr": "CAR",
-      "homeWinPct": 58,
-      "awayWinPct": 42,
-      "interest": "Buccaneers game",
-      "tagClass": "jays",
-      "note": "The Buccaneers are at home against the Panthers.",
-      "live": false
-    },
     {
       "date": "2026-12-04T01:15Z",
       "homeAbbr": "LAR",
@@ -1451,8 +1412,8 @@
       "date": "2026-12-06T18:00Z",
       "homeAbbr": "TB",
       "awayAbbr": "LAC",
-      "homeWinPct": 74,
-      "awayWinPct": 26,
+      "homeWinPct": 71,
+      "awayWinPct": 29,
       "interest": "Buccaneers game",
       "tagClass": "jays",
       "note": "The Buccaneers are at home against the Chargers.",
@@ -1511,6 +1472,17 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
+      "live": false
+    },
+    {
+      "date": "2026-12-06T21:25Z",
+      "homeAbbr": "MIN",
+      "awayAbbr": "CAR",
+      "homeWinPct": 60,
+      "awayWinPct": 40,
+      "interest": "Need a loss",
+      "tagClass": "need",
+      "note": "A Panthers loss helps the South race. The Vikings hold the No. 6 seed. A loss helps the cut line.",
       "live": false
     }
   ],
@@ -1699,8 +1671,8 @@
         "name": "Carolina Panthers",
         "nickname": "Panthers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-        "record": "5-5",
-        "pct": 0.5
+        "record": "6-5",
+        "pct": 0.5454545454545454
       },
       "divisionGame": true,
       "conferenceGame": true,
@@ -1804,35 +1776,82 @@
       "usScore": "21",
       "themScore": "31",
       "result": "L"
+    },
+    {
+      "id": "401873094",
+      "date": "2026-12-01T01:15Z",
+      "week": 12,
+      "isHome": true,
+      "opponent": {
+        "abbr": "CAR",
+        "name": "Carolina Panthers",
+        "nickname": "Panthers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+        "record": "6-5",
+        "pct": 0.5454545454545454
+      },
+      "divisionGame": true,
+      "conferenceGame": true,
+      "venue": "Raymond James Stadium",
+      "broadcast": "ESPN",
+      "detail": "Final",
+      "live": false,
+      "final": true,
+      "winPct": null,
+      "homeAbbr": "TB",
+      "awayAbbr": "CAR",
+      "homeScore": "20",
+      "awayScore": "38",
+      "usScore": "20",
+      "themScore": "38",
+      "result": "L"
     }
   ],
   "recentBlurb": "The games already in the book.",
   "tiebreak": {
-    "division": "2-0",
-    "conference": "3-4",
-    "diff": "+14",
-    "headToHead": "Head-to-head inside the South: W 43\u201313 @ CAR; W 16\u20130 vs ATL.",
+    "division": "2-1",
+    "conference": "3-5",
+    "diff": "-4",
+    "headToHead": "Head-to-head inside the South: W 43\u201313 @ CAR; W 16\u20130 vs ATL; L 20\u201338 vs CAR.",
     "detail": "If the South finishes level, the NFL starts with head-to-head, then division record, then common games, then conference record. Point differential is the eye test. It is not the first tiebreaker.",
-    "elimination": 6,
+    "elimination": 4,
     "elimRival": "CAR"
   },
   "injuries": [
     {
-      "name": "Tez Johnson",
-      "position": "WR",
+      "name": "Kenny Gainwell",
+      "position": "RB",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Trevor Keegan",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Billy Schrauth",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Easton Stick",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "DeMonte Capehart",
+      "position": "DT",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "SirVocea Dennis",
       "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Elijah Simmons",
-      "position": "DT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1864,12 +1883,6 @@
       "position": "CB",
       "status": "Injured Reserve",
       "detail": ""
-    },
-    {
-      "name": "Christian Rozeboom",
-      "position": "LB",
-      "status": "Injured Reserve",
-      "detail": ""
     }
   ],
   "players": {
@@ -1881,8 +1894,8 @@
         "position": "QB",
         "jersey": "6",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3052587.png",
-        "line": "106/175, 1109 YDS, 5 TD, 4 INT",
-        "value": "79.0",
+        "line": "137/221, 1432 YDS, 6 TD, 6 INT",
+        "value": "78.5",
         "statLabel": "RTG"
       }
     ],
@@ -1893,8 +1906,18 @@
         "position": "RB",
         "jersey": "7",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4596448.png",
-        "line": "185 CAR, 893 YDS, 8 TD",
-        "value": "893",
+        "line": "200 CAR, 1037 YDS, 10 TD",
+        "value": "1037",
+        "statLabel": "YDS"
+      },
+      {
+        "id": "4567750",
+        "name": "Emeka Egbuka",
+        "position": "WR",
+        "jersey": "2",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567750.png",
+        "line": "40 REC, 370 YDS, 3 TD",
+        "value": "370",
         "statLabel": "YDS"
       },
       {
@@ -1908,23 +1931,13 @@
         "statLabel": "YDS"
       },
       {
-        "id": "4567750",
-        "name": "Emeka Egbuka",
-        "position": "WR",
-        "jersey": "2",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567750.png",
-        "line": "33 REC, 296 YDS, 2 TD",
-        "value": "296",
-        "statLabel": "YDS"
-      },
-      {
         "id": "3116165",
         "name": "Chris Godwin Jr.",
         "position": "WR",
         "jersey": "14",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3116165.png",
-        "line": "32 REC, 272 YDS",
-        "value": "272",
+        "line": "37 REC, 311 YDS",
+        "value": "311",
         "statLabel": "YDS"
       },
       {
@@ -1933,18 +1946,8 @@
         "position": "WR",
         "jersey": "15",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4608810.png",
-        "line": "13 REC, 271 YDS, 1 TD",
-        "value": "271",
-        "statLabel": "YDS"
-      },
-      {
-        "id": "5220680",
-        "name": "Ted Hurst III",
-        "position": "WR",
-        "jersey": "17",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5220680.png",
-        "line": "16 REC, 224 YDS, 3 TD",
-        "value": "224",
+        "line": "14 REC, 294 YDS, 1 TD",
+        "value": "294",
         "statLabel": "YDS"
       },
       {
@@ -1953,8 +1956,18 @@
         "position": "TE",
         "jersey": "88",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243331.png",
-        "line": "24 REC, 219 YDS",
-        "value": "219",
+        "line": "29 REC, 279 YDS",
+        "value": "279",
+        "statLabel": "YDS"
+      },
+      {
+        "id": "5220680",
+        "name": "Ted Hurst III",
+        "position": "WR",
+        "jersey": "17",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5220680.png",
+        "line": "19 REC, 270 YDS, 3 TD",
+        "value": "270",
         "statLabel": "YDS"
       },
       {
@@ -1975,8 +1988,8 @@
         "position": "LB",
         "jersey": "45",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870998.png",
-        "line": "90",
-        "value": "90",
+        "line": "100",
+        "value": "100",
         "statLabel": "TKL"
       },
       {
@@ -1985,8 +1998,8 @@
         "position": "S",
         "jersey": "23",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428522.png",
-        "line": "59 \u00b7 2 INT",
-        "value": "59",
+        "line": "65 \u00b7 2 INT",
+        "value": "65",
         "statLabel": "TKL"
       },
       {
@@ -1995,8 +2008,8 @@
         "position": "LB",
         "jersey": "34",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3043107.png",
-        "line": "51 \u00b7 4 INT",
-        "value": "51",
+        "line": "55 \u00b7 4 INT",
+        "value": "55",
         "statLabel": "TKL"
       },
       {
@@ -2005,8 +2018,8 @@
         "position": "CB",
         "jersey": "22",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5093694.png",
-        "line": "45",
-        "value": "45",
+        "line": "48",
+        "value": "48",
         "statLabel": "TKL"
       },
       {
@@ -2015,8 +2028,8 @@
         "position": "CB",
         "jersey": "25",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912847.png",
-        "line": "40",
-        "value": "40",
+        "line": "47",
+        "value": "47",
         "statLabel": "TKL"
       },
       {
@@ -2025,8 +2038,8 @@
         "position": "CB",
         "jersey": "27",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4250392.png",
-        "line": "38 \u00b7 4 INT",
-        "value": "38",
+        "line": "43 \u00b7 4 INT",
+        "value": "43",
         "statLabel": "TKL"
       },
       {
@@ -2045,11 +2058,11 @@
         "position": "LB",
         "jersey": "0",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686334.png",
-        "line": "3",
-        "value": "3",
+        "line": "4",
+        "value": "4",
         "statLabel": "SACK"
       }
     ]
   },
-  "qbRating": 73.4
+  "qbRating": 73.8
 }
