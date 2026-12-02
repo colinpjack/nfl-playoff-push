@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:14:29.249096-05:00",
+  "generatedAt": "2026-12-01T23:56:35.911916-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DAL",
@@ -1840,25 +1840,25 @@
     {
       "name": "Tyler Booker",
       "position": "G",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Jake Ferguson",
       "position": "TE",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Jonathan Mingo",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "P.J. Locke",
       "position": "S",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1906,12 +1906,6 @@
     {
       "name": "Malachi Lawrence",
       "position": "LB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Devin Moore",
-      "position": "CB",
       "status": "Injured Reserve",
       "detail": ""
     }
