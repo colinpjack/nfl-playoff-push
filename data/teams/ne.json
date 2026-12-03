@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:56:35.911916-05:00",
+  "generatedAt": "2026-12-02T23:51:11.390197-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -1819,6 +1819,18 @@
   },
   "injuries": [
     {
+      "name": "Will Campbell",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Reggie Gilliam",
+      "position": "FB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Mack Hollins",
       "position": "WR",
       "status": "Questionable",
@@ -1831,14 +1843,32 @@
       "detail": ""
     },
     {
-      "name": "Walter Rouse",
-      "position": "OL",
+      "name": "Morgan Moses",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Alijah Vera-Tucker",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Christian Barmore",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Carlton Davis III",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Christian Elliss",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

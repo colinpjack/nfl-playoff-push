@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:56:35.911916-05:00",
+  "generatedAt": "2026-12-02T23:51:11.390197-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1825,6 +1825,12 @@
       "detail": ""
     },
     {
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Ed Ingram",
       "position": "G",
       "status": "Questionable",
@@ -1843,9 +1849,21 @@
       "detail": ""
     },
     {
+      "name": "David Montgomery",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jaylin Noel",
       "position": "WR",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Nikko Remigio",
+      "position": "WR",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1867,9 +1885,15 @@
       "detail": ""
     },
     {
+      "name": "Jake Hummel",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Danielle Hunter",
       "position": "DE",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {

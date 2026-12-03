@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:56:35.911916-05:00",
+  "generatedAt": "2026-12-02T23:51:11.390197-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAC",
@@ -1825,7 +1825,19 @@
       "detail": ""
     },
     {
+      "name": "Travis Burke",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Derius Davis",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Tre' Harris",
       "position": "WR",
       "status": "Questionable",
       "detail": ""
@@ -1839,6 +1851,12 @@
     {
       "name": "Keaton Mitchell",
       "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "David Njoku",
+      "position": "TE",
       "status": "Questionable",
       "detail": ""
     },
@@ -1858,6 +1876,12 @@
       "name": "Kimani Vidal",
       "position": "RB",
       "status": "Doubtful",
+      "detail": ""
+    },
+    {
+      "name": "Bud Dupree",
+      "position": "LB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1881,6 +1905,18 @@
     {
       "name": "Tarheeb Still",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Dalvin Tomlinson",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Tuli Tuipulotu",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

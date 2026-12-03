@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:56:35.911916-05:00",
+  "generatedAt": "2026-12-02T23:51:11.390197-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CAR",
@@ -1819,13 +1819,19 @@
   },
   "injuries": [
     {
-      "name": "Patrick Jones II",
-      "position": "LB",
+      "name": "Monroe Freeling",
+      "position": "OT",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Bobby Okereke",
+      "name": "Darren Waller",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Patrick Jones II",
       "position": "LB",
       "status": "Questionable",
       "detail": ""
@@ -1833,12 +1839,6 @@
     {
       "name": "Chris Brazzell II",
       "position": "WR",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Jonathon Brooks",
-      "position": "RB",
       "status": "Injured Reserve",
       "detail": ""
     },
@@ -1869,6 +1869,12 @@
     {
       "name": "Cam Jackson",
       "position": "DT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Xavier Legette",
+      "position": "WR",
       "status": "Injured Reserve",
       "detail": ""
     },

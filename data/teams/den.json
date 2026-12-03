@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:56:35.911916-05:00",
+  "generatedAt": "2026-12-02T23:51:11.390197-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DEN",
@@ -1819,12 +1819,6 @@
   },
   "injuries": [
     {
-      "name": "Taylor Rapp",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Levelle Bailey",
       "position": "LB",
       "status": "Injured Reserve",
@@ -1928,10 +1922,10 @@
       },
       {
         "id": "4241985",
-        "name": "J.K. Dobbins",
-        "position": "RB",
-        "jersey": "27",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241985.png",
+        "name": "Player",
+        "position": "",
+        "jersey": "",
+        "headshot": "",
         "line": "99 CAR, 324 YDS, 3 TD",
         "value": "324",
         "statLabel": "YDS"

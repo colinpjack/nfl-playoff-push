@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:56:35.911916-05:00",
+  "generatedAt": "2026-12-02T23:51:11.390197-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NO",
@@ -1818,6 +1818,18 @@
     "elimRival": "CAR"
   },
   "injuries": [
+    {
+      "name": "David Edwards",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Noah Fant",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
     {
       "name": "Taliese Fuaga",
       "position": "OT",

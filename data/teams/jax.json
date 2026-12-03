@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:56:35.911916-05:00",
+  "generatedAt": "2026-12-02T23:51:11.390197-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1825,8 +1825,20 @@
       "detail": ""
     },
     {
+      "name": "Jakobi Meyers",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Wyatt Milum",
       "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Quintin Morris",
+      "position": "TE",
       "status": "Questionable",
       "detail": ""
     },
@@ -1849,6 +1861,12 @@
       "detail": ""
     },
     {
+      "name": "Dennis Gardeck",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jarrian Jones",
       "position": "CB",
       "status": "Out",
@@ -1858,6 +1876,12 @@
       "name": "Kaevon Merriweather",
       "position": "S",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Caleb Ransaw",
+      "position": "S",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
@@ -1923,12 +1947,6 @@
     {
       "name": "Sam Mustipher",
       "position": "C",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Caleb Ransaw",
-      "position": "S",
       "status": "Injured Reserve",
       "detail": ""
     }

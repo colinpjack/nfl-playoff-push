@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:56:35.911916-05:00",
+  "generatedAt": "2026-12-02T23:51:11.390197-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1819,15 +1819,27 @@
   },
   "injuries": [
     {
+      "name": "Malik Nabers",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Cam Skattebo",
       "position": "RB",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Tyrone Tracy Jr.",
-      "position": "RB",
-      "status": "Injured Reserve",
+      "name": "Jameis Winston",
+      "position": "QB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Deonte Banks",
+      "position": "CB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1837,19 +1849,13 @@
       "detail": ""
     },
     {
-      "name": "Shelby Harris",
-      "position": "DT",
+      "name": "Abdul Carter",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Colton Hood",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Tyler Nubin",
+      "name": "Jevon Holland",
       "position": "S",
       "status": "Questionable",
       "detail": ""
@@ -1857,6 +1863,12 @@
     {
       "name": "Dru Phillips",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DJ Reader",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
@@ -1953,6 +1965,18 @@
     {
       "name": "Roy Robertson-Harris",
       "position": "DT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Tavierre Thomas",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
       "status": "Injured Reserve",
       "detail": ""
     }

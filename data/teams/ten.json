@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:56:35.911916-05:00",
+  "generatedAt": "2026-12-02T23:51:11.390197-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TEN",
@@ -1819,6 +1819,24 @@
   },
   "injuries": [
     {
+      "name": "Chimere Dike",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Dan Moore Jr.",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Carnell Tate",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Chandler Zavala",
       "position": "G",
       "status": "Questionable",
@@ -1831,8 +1849,8 @@
       "detail": ""
     },
     {
-      "name": "Cor'Dale Flott",
-      "position": "CB",
+      "name": "John Franklin-Myers",
+      "position": "DE",
       "status": "Questionable",
       "detail": ""
     },
