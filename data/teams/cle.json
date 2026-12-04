@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CLE",
@@ -1831,15 +1831,9 @@
       "detail": ""
     },
     {
-      "name": "KC Concepcion",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Malachi Corley",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1855,15 +1849,9 @@
       "detail": ""
     },
     {
-      "name": "Jerry Jeudy",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Derek Barnett",
       "position": "DE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

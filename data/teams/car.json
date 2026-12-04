@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CAR",
@@ -1819,14 +1819,14 @@
   },
   "injuries": [
     {
-      "name": "Monroe Freeling",
-      "position": "OT",
+      "name": "Feleipe Franks",
+      "position": "TE",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Tommy Tremble",
-      "position": "TE",
+      "name": "Monroe Freeling",
+      "position": "OT",
       "status": "Questionable",
       "detail": ""
     },
@@ -1837,19 +1837,7 @@
       "detail": ""
     },
     {
-      "name": "Darren Waller",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Bobby Okereke",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jaelan Phillips",
       "position": "LB",
       "status": "Questionable",
       "detail": ""

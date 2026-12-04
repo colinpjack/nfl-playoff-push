@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "WSH",
@@ -1825,18 +1825,6 @@
       "detail": ""
     },
     {
-      "name": "Treylon Burks",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Austin Ekeler",
-      "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Jaylin Lane",
       "position": "WR",
       "status": "Injured Reserve",
@@ -1845,7 +1833,7 @@
     {
       "name": "Luke McCaffrey",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1869,13 +1857,13 @@
     {
       "name": "Ale Kaho",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Amik Robertson",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

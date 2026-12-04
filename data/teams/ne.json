@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -1825,27 +1825,9 @@
       "detail": ""
     },
     {
-      "name": "Reggie Gilliam",
-      "position": "FB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Mack Hollins",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Drake Maye",
       "position": "QB",
       "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Morgan Moses",
-      "position": "OT",
-      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1863,18 +1845,24 @@
     {
       "name": "Christian Barmore",
       "position": "DT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Carlton Davis III",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Christian Elliss",
       "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Charles Woods",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },

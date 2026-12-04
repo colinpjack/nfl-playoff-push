@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TEN",
@@ -1821,13 +1821,13 @@
     {
       "name": "Chimere Dike",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Dan Moore Jr.",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1839,7 +1839,7 @@
     {
       "name": "Chandler Zavala",
       "position": "G",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1851,6 +1851,12 @@
     {
       "name": "John Franklin-Myers",
       "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Alontae Taylor",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },

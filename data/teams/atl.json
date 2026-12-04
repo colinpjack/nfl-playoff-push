@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1833,30 +1833,30 @@
     {
       "name": "Jahan Dotson",
       "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Michael Penix Jr.",
+      "position": "QB",
       "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Billy Bowman Jr.",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Kendal Daniels",
+      "name": "Divine Deablo",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {
       "name": "DeMarcco Hellams",
       "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "James Pearce Jr.",
-      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

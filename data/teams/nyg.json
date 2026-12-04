@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1827,13 +1827,7 @@
     {
       "name": "Cam Skattebo",
       "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jameis Winston",
-      "position": "QB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1843,20 +1837,8 @@
       "detail": ""
     },
     {
-      "name": "Elijah Campbell",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Abdul Carter",
       "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jordan Stout",
-      "position": "P",
       "status": "Questionable",
       "detail": ""
     },
@@ -1959,7 +1941,7 @@
     {
       "name": "Tavierre Thomas",
       "position": "S",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

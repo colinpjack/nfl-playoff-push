@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ARI",
@@ -1834,7 +1834,7 @@
     {
       "name": "Carson Beck",
       "position": "QB",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1852,13 +1852,7 @@
     {
       "name": "Bam Knight",
       "position": "RB",
-      "status": "Doubtful",
-      "detail": ""
-    },
-    {
-      "name": "Harrison Wallace III",
-      "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

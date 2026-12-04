@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -1818,12 +1818,6 @@
     "elimRival": "NE"
   },
   "injuries": [
-    {
-      "name": "James Cook III",
-      "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
     {
       "name": "Christian Benford",
       "position": "CB",

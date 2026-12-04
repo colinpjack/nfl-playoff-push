@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1819,63 +1819,33 @@
   },
   "injuries": [
     {
-      "name": "Walker Little",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jakobi Meyers",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Wyatt Milum",
       "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Quintin Morris",
-      "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Brenton Strange",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Bhayshul Tuten",
       "position": "RB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Parker Washington",
       "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jarrian Jones",
-      "position": "CB",
       "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Kaevon Merriweather",
-      "position": "S",
-      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Caleb Ransaw",
       "position": "S",
-      "status": "Injured Reserve",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1921,6 +1891,18 @@
       "detail": ""
     },
     {
+      "name": "Jarrian Jones",
+      "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Walker Little",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Devon Marshall",
       "position": "CB",
       "status": "Questionable",
@@ -1929,7 +1911,7 @@
     {
       "name": "Patrick Mekari",
       "position": "G",
-      "status": "Injured Reserve",
+      "status": "Questionable",
       "detail": ""
     },
     {

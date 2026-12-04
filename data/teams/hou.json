@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1821,18 +1821,12 @@
     {
       "name": "Kayshon Boutte",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Marvin Harrison Jr.",
       "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Brevin Jordan",
-      "position": "TE",
       "status": "Questionable",
       "detail": ""
     },
@@ -1857,7 +1851,7 @@
     {
       "name": "Nikko Remigio",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1875,13 +1869,7 @@
     {
       "name": "Danielle Hunter",
       "position": "DE",
-      "status": "Doubtful",
-      "detail": ""
-    },
-    {
-      "name": "Wade Woodaz",
-      "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1905,7 +1893,7 @@
     {
       "name": "Tank Dell",
       "position": "WR",
-      "status": "IR",
+      "status": "Questionable",
       "detail": ""
     },
     {

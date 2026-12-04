@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
+  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NO",
@@ -1818,36 +1818,6 @@
     "elimRival": "CAR"
   },
   "injuries": [
-    {
-      "name": "David Edwards",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Noah Fant",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Taliese Fuaga",
-      "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Juwan Johnson",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Asim Richards",
-      "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
     {
       "name": "Tyler Shough",
       "position": "QB",
