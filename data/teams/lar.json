@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:51:49.669690-05:00",
+  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAR",
@@ -48,7 +48,7 @@
     "\u2014 GB OF THE CUT LINE",
     "NEXT SUN @ SF",
     "BYE WEEK 11",
-    "PASSER RATING 91.2"
+    "PASSER RATING 91.4"
   ],
   "narrative": {
     "kicker": "Inside the NFC field",
@@ -124,38 +124,38 @@
     {
       "stat": "PPG",
       "label": "Points / game",
-      "value": "24.9",
+      "value": "23.7",
       "hint": "League average sits near 22"
     },
     {
       "stat": "PA",
       "label": "Points allowed",
-      "value": "18.2",
+      "value": "18.1",
       "hint": "Per game. Lower is the whole defense"
     },
     {
       "stat": "YPG",
       "label": "Yards / game",
-      "value": "395.2",
+      "value": "384.1",
       "hint": "Total offense, pass plus rush"
     },
     {
       "stat": "YPG",
       "label": "Yards allowed",
-      "value": "291.9",
+      "value": "300.8",
       "hint": "What the defense is giving up"
     },
     {
       "stat": "TO",
       "label": "Turnover margin",
-      "value": "-1",
+      "value": "+1",
       "hint": "Takeaways minus giveaways"
     },
     {
       "stat": "3rd",
       "label": "Third down",
       "value": "43%",
-      "hint": "59-137 \u00b7 around 40% is average"
+      "hint": "64-149 \u00b7 around 40% is average"
     },
     {
       "stat": "RZ",
@@ -166,7 +166,7 @@
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "+6",
+      "value": "+3",
       "hint": "Sacks recorded minus sacks allowed"
     },
     {
@@ -193,15 +193,15 @@
     {
       "stat": "PPG",
       "label": "Scoring margin / game",
-      "value": "+6.7",
-      "detail": "24.9 scored, 18.2 allowed.",
+      "value": "+5.6",
+      "detail": "23.7 scored, 18.1 allowed.",
       "direction": "up"
     },
     {
       "stat": "3rd",
       "label": "Third down",
       "value": "43%",
-      "detail": "59-137",
+      "detail": "64-149",
       "direction": "up"
     },
     {
@@ -214,14 +214,14 @@
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "+6",
+      "value": "+3",
       "detail": "Pass rush minus pass protection.",
       "direction": "up"
     },
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "33:00",
+      "value": "32:35",
       "detail": "Per game. Thirty minutes is a split clock.",
       "direction": "up"
     }
@@ -486,9 +486,9 @@
       "home": "3-4",
       "road": "4-1",
       "gr": 5,
-      "ypg": 395.2,
-      "yapg": 291.9,
-      "to": -1,
+      "ypg": 384.1,
+      "yapg": 300.8,
+      "to": 1,
       "playoffPct": 51.12,
       "powerRank": 5,
       "gb": "\u2014",
@@ -885,9 +885,9 @@
       "home": "3-4",
       "road": "4-1",
       "gr": 5,
-      "ypg": 395.2,
-      "yapg": 291.9,
-      "to": -1,
+      "ypg": 384.1,
+      "yapg": 300.8,
+      "to": 1,
       "playoffPct": 51.12,
       "powerRank": 5,
       "gb": "3.5",
@@ -1151,9 +1151,9 @@
       "home": "3-4",
       "road": "4-1",
       "gr": 5,
-      "ypg": 395.2,
-      "yapg": 291.9,
-      "to": -1,
+      "ypg": 384.1,
+      "yapg": 300.8,
+      "to": 1,
       "playoffPct": 51.12,
       "powerRank": 5
     },
@@ -1973,8 +1973,8 @@
         "position": "QB",
         "jersey": "9",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/12483.png",
-        "line": "264/395, 2763 YDS, 19 TD, 11 INT",
-        "value": "91.4",
+        "line": "278/417, 2889 YDS, 20 TD, 11 INT",
+        "value": "91.5",
         "statLabel": "RTG"
       }
     ],
@@ -1985,8 +1985,8 @@
         "position": "RB",
         "jersey": "24",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429096.png",
-        "line": "135 CAR, 731 YDS, 6 TD",
-        "value": "731",
+        "line": "154 CAR, 838 YDS, 6 TD",
+        "value": "838",
         "statLabel": "YDS"
       },
       {
@@ -1995,8 +1995,8 @@
         "position": "RB",
         "jersey": "23",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png",
-        "line": "151 CAR, 662 YDS, 7 TD",
-        "value": "662",
+        "line": "155 CAR, 676 YDS, 7 TD",
+        "value": "676",
         "statLabel": "YDS"
       },
       {
@@ -2015,8 +2015,8 @@
         "position": "TE",
         "jersey": "89",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2573401.png",
-        "line": "32 REC, 318 YDS, 2 TD",
-        "value": "318",
+        "line": "34 REC, 351 YDS, 2 TD",
+        "value": "351",
         "statLabel": "YDS"
       },
       {
@@ -2025,18 +2025,8 @@
         "position": "WR",
         "jersey": "4",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4710855.png",
-        "line": "18 REC, 312 YDS, 1 TD",
-        "value": "312",
-        "statLabel": "YDS"
-      },
-      {
-        "id": "4360797",
-        "name": "Tutu Atwell",
-        "position": "WR",
-        "jersey": "8",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360797.png",
-        "line": "8 REC, 130 YDS",
-        "value": "130",
+        "line": "21 REC, 345 YDS, 1 TD",
+        "value": "345",
         "statLabel": "YDS"
       },
       {
@@ -2045,8 +2035,18 @@
         "position": "TE",
         "jersey": "84",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242557.png",
-        "line": "22 REC, 126 YDS, 1 TD",
-        "value": "126",
+        "line": "26 REC, 155 YDS, 1 TD",
+        "value": "155",
+        "statLabel": "YDS"
+      },
+      {
+        "id": "4360797",
+        "name": "Tutu Atwell",
+        "position": "WR",
+        "jersey": "8",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360797.png",
+        "line": "9 REC, 141 YDS",
+        "value": "141",
         "statLabel": "YDS"
       },
       {
@@ -2062,23 +2062,23 @@
     ],
     "defense": [
       {
-        "id": "4243181",
-        "name": "Nate Landman",
-        "position": "LB",
-        "jersey": "53",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243181.png",
-        "line": "72",
-        "value": "72",
-        "statLabel": "TKL"
-      },
-      {
         "id": "4249128",
         "name": "Quentin Lake",
         "position": "S",
         "jersey": "37",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4249128.png",
-        "line": "69 \u00b7 3 INT",
-        "value": "69",
+        "line": "82 \u00b7 4 INT",
+        "value": "82",
+        "statLabel": "TKL"
+      },
+      {
+        "id": "4243181",
+        "name": "Nate Landman",
+        "position": "LB",
+        "jersey": "53",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243181.png",
+        "line": "77",
+        "value": "77",
         "statLabel": "TKL"
       },
       {
@@ -2087,8 +2087,8 @@
         "position": "S",
         "jersey": "3",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242154.png",
-        "line": "50",
-        "value": "50",
+        "line": "56",
+        "value": "56",
         "statLabel": "TKL"
       },
       {
@@ -2097,18 +2097,8 @@
         "position": "LB",
         "jersey": "48",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428550.png",
-        "line": "50 \u00b7 2 SACK",
-        "value": "50",
-        "statLabel": "TKL"
-      },
-      {
-        "id": "4875196",
-        "name": "Byron Young",
-        "position": "LB",
-        "jersey": "0",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875196.png",
-        "line": "42 \u00b7 6.5 SACK",
-        "value": "42",
+        "line": "53 \u00b7 2 SACK",
+        "value": "53",
         "statLabel": "TKL"
       },
       {
@@ -2117,8 +2107,18 @@
         "position": "S",
         "jersey": "5",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4596363.png",
-        "line": "41",
-        "value": "41",
+        "line": "46 \u00b7 2 INT",
+        "value": "46",
+        "statLabel": "TKL"
+      },
+      {
+        "id": "4875196",
+        "name": "Byron Young",
+        "position": "LB",
+        "jersey": "0",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4875196.png",
+        "line": "44 \u00b7 6.5 SACK",
+        "value": "44",
         "statLabel": "TKL"
       },
       {
@@ -2143,5 +2143,5 @@
       }
     ]
   },
-  "qbRating": 91.2
+  "qbRating": 91.4
 }

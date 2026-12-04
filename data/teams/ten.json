@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:51:49.669690-05:00",
+  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TEN",
@@ -306,9 +306,9 @@
       "home": "5-0",
       "road": "4-3",
       "gr": 5,
-      "ypg": 390.8,
-      "yapg": 309.7,
-      "to": 8,
+      "ypg": 391.5,
+      "yapg": 305.8,
+      "to": 6,
       "playoffPct": 99.64,
       "powerRank": 4,
       "gb": "+2.5",
@@ -1088,9 +1088,9 @@
       "home": "5-0",
       "road": "4-3",
       "gr": 5,
-      "ypg": 390.8,
-      "yapg": 309.7,
-      "to": 8,
+      "ypg": 391.5,
+      "yapg": 305.8,
+      "to": 6,
       "playoffPct": 99.64,
       "powerRank": 4
     }

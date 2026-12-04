@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T00:51:49.669690-05:00",
+  "generatedAt": "2026-12-04T09:41:37.596538-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "KC",
@@ -48,7 +48,7 @@
     "+2.5 GB OF THE CUT LINE",
     "NEXT SUN @ CIN",
     "BYE WEEK 5",
-    "PASSER RATING 105.2"
+    "PASSER RATING 101.3"
   ],
   "narrative": {
     "kicker": "Inside the AFC field",
@@ -124,49 +124,49 @@
     {
       "stat": "PPG",
       "label": "Points / game",
-      "value": "25.6",
+      "value": "24.8",
       "hint": "League average sits near 22"
     },
     {
       "stat": "PA",
       "label": "Points allowed",
-      "value": "16.0",
+      "value": "15.5",
       "hint": "Per game. Lower is the whole defense"
     },
     {
       "stat": "YPG",
       "label": "Yards / game",
-      "value": "390.8",
+      "value": "391.5",
       "hint": "Total offense, pass plus rush"
     },
     {
       "stat": "YPG",
       "label": "Yards allowed",
-      "value": "309.7",
+      "value": "305.8",
       "hint": "What the defense is giving up"
     },
     {
       "stat": "TO",
       "label": "Turnover margin",
-      "value": "+8",
+      "value": "+6",
       "hint": "Takeaways minus giveaways"
     },
     {
       "stat": "3rd",
       "label": "Third down",
-      "value": "40%",
-      "hint": "53-133 \u00b7 around 40% is average"
+      "value": "42%",
+      "hint": "62-149 \u00b7 around 40% is average"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "63%",
+      "value": "60%",
       "hint": "Trips inside the 20 that become touchdowns"
     },
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "+8",
+      "value": "+11",
       "hint": "Sacks recorded minus sacks allowed"
     },
     {
@@ -193,35 +193,35 @@
     {
       "stat": "PPG",
       "label": "Scoring margin / game",
-      "value": "+9.6",
-      "detail": "25.6 scored, 16.0 allowed.",
+      "value": "+9.3",
+      "detail": "24.8 scored, 15.5 allowed.",
       "direction": "up"
     },
     {
       "stat": "3rd",
       "label": "Third down",
-      "value": "40%",
-      "detail": "53-133",
-      "direction": "flat"
+      "value": "42%",
+      "detail": "62-149",
+      "direction": "up"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "63%",
+      "value": "60%",
       "detail": "Touchdown rate inside the opponent 20.",
       "direction": "up"
     },
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "+8",
+      "value": "+11",
       "detail": "Pass rush minus pass protection.",
       "direction": "up"
     },
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "29:04",
+      "value": "29:19",
       "detail": "Per game. Thirty minutes is a split clock.",
       "direction": "flat"
     }
@@ -306,9 +306,9 @@
       "home": "5-0",
       "road": "4-3",
       "gr": 5,
-      "ypg": 390.8,
-      "yapg": 309.7,
-      "to": 8,
+      "ypg": 391.5,
+      "yapg": 305.8,
+      "to": 6,
       "playoffPct": 99.64,
       "powerRank": 4,
       "gb": "+2.5",
@@ -848,9 +848,9 @@
       "home": "5-0",
       "road": "4-3",
       "gr": 5,
-      "ypg": 390.8,
-      "yapg": 309.7,
-      "to": 8,
+      "ypg": 391.5,
+      "yapg": 305.8,
+      "to": 6,
       "playoffPct": 99.64,
       "powerRank": 4,
       "gb": "\u2014",
@@ -1088,9 +1088,9 @@
       "home": "5-0",
       "road": "4-3",
       "gr": 5,
-      "ypg": 390.8,
-      "yapg": 309.7,
-      "to": 8,
+      "ypg": 391.5,
+      "yapg": 305.8,
+      "to": 6,
       "playoffPct": 99.64,
       "powerRank": 4
     }
@@ -1121,9 +1121,9 @@
       "home": "5-0",
       "road": "4-3",
       "gr": 5,
-      "ypg": 390.8,
-      "yapg": 309.7,
-      "to": 8,
+      "ypg": 391.5,
+      "yapg": 305.8,
+      "to": 6,
       "playoffPct": 99.64,
       "powerRank": 4
     },
@@ -1949,8 +1949,8 @@
         "position": "QB",
         "jersey": "15",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3139477.png",
-        "line": "242/366, 2883 YDS, 22 TD, 4 INT",
-        "value": "105.5",
+        "line": "270/409, 3198 YDS, 22 TD, 6 INT",
+        "value": "101.5",
         "statLabel": "RTG"
       }
     ],
@@ -1961,8 +1961,8 @@
         "position": "RB",
         "jersey": "9",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4567048.png",
-        "line": "159 CAR, 872 YDS, 7 TD",
-        "value": "872",
+        "line": "179 CAR, 932 YDS, 8 TD",
+        "value": "932",
         "statLabel": "YDS"
       },
       {
@@ -1971,8 +1971,8 @@
         "position": "TE",
         "jersey": "87",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/15847.png",
-        "line": "45 REC, 657 YDS, 4 TD",
-        "value": "657",
+        "line": "48 REC, 671 YDS, 4 TD",
+        "value": "671",
         "statLabel": "YDS"
       },
       {
@@ -1981,8 +1981,8 @@
         "position": "WR",
         "jersey": "4",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428331.png",
-        "line": "38 REC, 446 YDS, 2 TD",
-        "value": "446",
+        "line": "42 REC, 498 YDS, 2 TD",
+        "value": "498",
         "statLabel": "YDS"
       },
       {
@@ -1991,8 +1991,8 @@
         "position": "RB",
         "jersey": "10",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4832955.png",
-        "line": "88 CAR, 389 YDS, 3 TD",
-        "value": "389",
+        "line": "89 CAR, 387 YDS, 3 TD",
+        "value": "387",
         "statLabel": "YDS"
       },
       {
@@ -2001,8 +2001,8 @@
         "position": "WR",
         "jersey": "1",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683062.png",
-        "line": "35 REC, 316 YDS, 2 TD",
-        "value": "316",
+        "line": "38 REC, 371 YDS, 2 TD",
+        "value": "371",
         "statLabel": "YDS"
       },
       {
@@ -2011,8 +2011,8 @@
         "position": "TE",
         "jersey": "83",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4240472.png",
-        "line": "22 REC, 234 YDS, 1 TD",
-        "value": "234",
+        "line": "24 REC, 255 YDS, 1 TD",
+        "value": "255",
         "statLabel": "YDS"
       },
       {
@@ -2026,13 +2026,13 @@
         "statLabel": "YDS"
       },
       {
-        "id": "4912218",
-        "name": "Cyrus Allen",
+        "id": "4688813",
+        "name": "Josh Downs",
         "position": "WR",
-        "jersey": "13",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4912218.png",
-        "line": "10 REC, 169 YDS, 1 TD",
-        "value": "169",
+        "jersey": "12",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688813.png",
+        "line": "17 REC, 211 YDS, 1 TD",
+        "value": "211",
         "statLabel": "YDS"
       }
     ],
@@ -2043,8 +2043,8 @@
         "position": "LB",
         "jersey": "32",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362759.png",
-        "line": "108",
-        "value": "108",
+        "line": "119",
+        "value": "119",
         "statLabel": "TKL"
       },
       {
@@ -2053,28 +2053,8 @@
         "position": "LB",
         "jersey": "23",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3129310.png",
-        "line": "91",
-        "value": "91",
-        "statLabel": "TKL"
-      },
-      {
-        "id": "4610705",
-        "name": "Nohl Williams",
-        "position": "CB",
-        "jersey": "20",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4610705.png",
-        "line": "46 \u00b7 3 INT",
-        "value": "46",
-        "statLabel": "TKL"
-      },
-      {
-        "id": "4039413",
-        "name": "Alohi Gilman",
-        "position": "S",
-        "jersey": "17",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039413.png",
-        "line": "45 \u00b7 1 INT",
-        "value": "45",
+        "line": "102",
+        "value": "102",
         "statLabel": "TKL"
       },
       {
@@ -2083,8 +2063,28 @@
         "position": "S",
         "jersey": "27",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361964.png",
-        "line": "41 \u00b7 1 SACK",
-        "value": "41",
+        "line": "48 \u00b7 1 SACK",
+        "value": "48",
+        "statLabel": "TKL"
+      },
+      {
+        "id": "4610705",
+        "name": "Nohl Williams",
+        "position": "CB",
+        "jersey": "20",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4610705.png",
+        "line": "48 \u00b7 3 INT",
+        "value": "48",
+        "statLabel": "TKL"
+      },
+      {
+        "id": "4039413",
+        "name": "Alohi Gilman",
+        "position": "S",
+        "jersey": "17",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4039413.png",
+        "line": "47 \u00b7 1 INT",
+        "value": "47",
         "statLabel": "TKL"
       },
       {
@@ -2093,8 +2093,8 @@
         "position": "DE",
         "jersey": "56",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426659.png",
-        "line": "41 \u00b7 8 SACK",
-        "value": "41",
+        "line": "44 \u00b7 9 SACK",
+        "value": "44",
         "statLabel": "TKL"
       },
       {
@@ -2103,8 +2103,8 @@
         "position": "DT",
         "jersey": "95",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3044859.png",
-        "line": "3.5",
-        "value": "3.5",
+        "line": "5.5",
+        "value": "5.5",
         "statLabel": "SACK"
       },
       {
@@ -2119,5 +2119,5 @@
       }
     ]
   },
-  "qbRating": 105.2
+  "qbRating": 101.3
 }
