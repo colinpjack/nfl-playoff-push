@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:47:48.337833-05:00",
+  "generatedAt": "2026-12-05T16:28:04.899031-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1849,12 +1849,6 @@
       "detail": ""
     },
     {
-      "name": "Divine Deablo",
-      "position": "LB",
-      "status": "Doubtful",
-      "detail": ""
-    },
-    {
       "name": "DeMarcco Hellams",
       "position": "S",
       "status": "Questionable",
@@ -1876,6 +1870,12 @@
       "name": "JD Bertrand",
       "position": "LB",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Divine Deablo",
+      "position": "LB",
+      "status": "Doubtful",
       "detail": ""
     },
     {
