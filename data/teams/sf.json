@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
+  "generatedAt": "2026-12-04T22:47:48.337833-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SF",
@@ -1833,7 +1833,13 @@
     {
       "name": "Dominick Puni",
       "position": "G",
-      "status": "Doubtful",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Brock Purdy",
+      "position": "QB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1843,43 +1849,7 @@
       "detail": ""
     },
     {
-      "name": "Ji'Ayir Brown",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "DeForest Buckner",
-      "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Renardo Green",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Dre Greenlaw",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Siran Neal",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Upton Stout",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "C.J. West",
       "position": "DT",
       "status": "Questionable",
       "detail": ""

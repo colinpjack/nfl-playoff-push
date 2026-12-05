@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
+  "generatedAt": "2026-12-04T22:47:48.337833-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1837,12 +1837,6 @@
       "detail": ""
     },
     {
-      "name": "David Montgomery",
-      "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Jaylin Noel",
       "position": "WR",
       "status": "Injured Reserve",
@@ -1857,13 +1851,13 @@
     {
       "name": "Jake Hansen",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Jake Hummel",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

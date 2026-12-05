@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
+  "generatedAt": "2026-12-04T22:47:48.337833-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1843,6 +1843,12 @@
       "detail": ""
     },
     {
+      "name": "Kaevon Merriweather",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Caleb Ransaw",
       "position": "S",
       "status": "Questionable",
@@ -1893,13 +1899,13 @@
     {
       "name": "Jarrian Jones",
       "position": "CB",
-      "status": "Out",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
       "name": "Walker Little",
       "position": "OT",
-      "status": "Out",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {

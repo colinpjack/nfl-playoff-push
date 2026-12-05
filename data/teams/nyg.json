@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:27:02.347805-05:00",
+  "generatedAt": "2026-12-04T22:47:48.337833-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1327,7 +1327,7 @@
       "divisionGame": false,
       "conferenceGame": true,
       "venue": "Ford Field",
-      "broadcast": "ESPN",
+      "broadcast": "ESPN, ABC",
       "detail": "12/28 - 8:15 PM EST",
       "live": false,
       "final": false,
@@ -1948,6 +1948,12 @@
       "name": "Tyrone Tracy Jr.",
       "position": "RB",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "LaJohntay Wester",
+      "position": "WR",
+      "status": "Out",
       "detail": ""
     }
   ],
