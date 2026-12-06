@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:28:04.899031-05:00",
+  "generatedAt": "2026-12-05T21:42:07.887056-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1855,12 +1855,6 @@
       "detail": ""
     },
     {
-      "name": "Jake Hummel",
-      "position": "LB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
       "name": "Danielle Hunter",
       "position": "DE",
       "status": "Out",
@@ -1917,6 +1911,12 @@
     {
       "name": "Dylan Horton",
       "position": "DE",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Jake Hummel",
+      "position": "LB",
       "status": "Injured Reserve",
       "detail": ""
     },

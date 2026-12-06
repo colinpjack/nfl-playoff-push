@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:28:04.899031-05:00",
+  "generatedAt": "2026-12-05T21:42:07.887056-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PIT",
@@ -1852,12 +1852,6 @@
       "name": "Jack Driscoll",
       "position": "OT",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Gennings Dunker",
-      "position": "G",
-      "status": "Questionable",
       "detail": ""
     },
     {

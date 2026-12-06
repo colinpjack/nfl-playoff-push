@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:28:04.899031-05:00",
+  "generatedAt": "2026-12-05T21:42:07.887056-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DAL",
@@ -1844,21 +1844,15 @@
       "detail": ""
     },
     {
-      "name": "Camden Brown",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Jake Ferguson",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Jonathan Mingo",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1868,21 +1862,9 @@
       "detail": ""
     },
     {
-      "name": "P.J. Locke",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "LT Overton",
       "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Quinnen Williams",
-      "position": "DT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

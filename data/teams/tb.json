@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:28:04.899031-05:00",
+  "generatedAt": "2026-12-05T21:42:07.887056-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -1819,6 +1819,12 @@
   },
   "injuries": [
     {
+      "name": "Jalen McMillan",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Antoine Winfield Jr.",
       "position": "S",
       "status": "Out",
@@ -1834,12 +1840,6 @@
       "name": "Josh Hayes",
       "position": "CB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Jalen McMillan",
-      "position": "WR",
-      "status": "Questionable",
       "detail": ""
     },
     {
