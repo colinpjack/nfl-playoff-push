@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:42:07.887056-05:00",
+  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAC",
@@ -1861,12 +1861,6 @@
       "detail": ""
     },
     {
-      "name": "Brenen Thompson",
-      "position": "WR",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
       "name": "Kimani Vidal",
       "position": "RB",
       "status": "Out",
@@ -1941,6 +1935,12 @@
     {
       "name": "Branson Taylor",
       "position": "G",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Brenen Thompson",
+      "position": "WR",
       "status": "Injured Reserve",
       "detail": ""
     },
