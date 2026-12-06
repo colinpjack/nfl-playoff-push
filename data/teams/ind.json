@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1378,7 +1378,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Jaguars loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1389,7 +1389,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Titans loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1400,7 +1400,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:05Z",

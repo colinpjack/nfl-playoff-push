@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Mercedes-Benz Stadium",
       "broadcast": "CBS",
-      "detail": "12/6 - 1:00 PM EST",
-      "live": false,
+      "detail": "1:32 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 33,
       "homeAbbr": "ATL",
@@ -1406,7 +1406,7 @@
       "interest": "Falcons game",
       "tagClass": "jays",
       "note": "The Falcons are at home against the Lions.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Saints loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1428,7 +1428,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Buccaneers loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1439,7 +1439,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The 49ers hold the No. 1 seed. A loss helps the cut line. The Giants hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1450,7 +1450,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bears hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1461,7 +1461,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:25Z",
@@ -1819,13 +1819,7 @@
   },
   "injuries": [
     {
-      "name": "Matthew Bergeron",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Zachariah Branch",
+      "name": "Beaux Collins",
       "position": "WR",
       "status": "Questionable",
       "detail": ""
@@ -1837,9 +1831,27 @@
       "detail": ""
     },
     {
+      "name": "Austin Hooper",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Michael Penix Jr.",
       "position": "QB",
-      "status": "Questionable",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jack Strand",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Cameron Williams",
+      "position": "OL",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1849,15 +1861,21 @@
       "detail": ""
     },
     {
-      "name": "DeMarcco Hellams",
+      "name": "Sydney Brown",
       "position": "S",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Cameron Thomas",
-      "position": "DE",
-      "status": "Questionable",
+      "name": "Darren Hall",
+      "position": "S",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Robert Longerbeam",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     },
     {

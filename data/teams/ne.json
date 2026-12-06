@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -1406,7 +1406,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Jaguars hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:05Z",
@@ -1819,33 +1819,21 @@
   },
   "injuries": [
     {
-      "name": "Will Campbell",
+      "name": "Marcus Bryant",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Romeo Doubs",
-      "position": "WR",
-      "status": "Questionable",
+      "name": "Dametrious Crownover",
+      "position": "OT",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Drake Maye",
       "position": "QB",
       "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Alijah Vera-Tucker",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jared Wilson",
-      "position": "C",
-      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1861,15 +1849,9 @@
       "detail": ""
     },
     {
-      "name": "Christian Elliss",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Charles Woods",
+      "name": "Karon Prunty",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

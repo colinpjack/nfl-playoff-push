@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Soldier Field",
       "broadcast": "Fox",
-      "detail": "12/6 - 1:00 PM EST",
-      "live": false,
+      "detail": "3:42 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 43,
       "homeAbbr": "CHI",
@@ -1406,7 +1406,7 @@
       "interest": "Bears game",
       "tagClass": "jays",
       "note": "The Bears are at home against the Jaguars.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Lions loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1428,7 +1428,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Packers loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1439,7 +1439,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The 49ers hold the No. 1 seed. A loss helps the cut line. The Giants hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1450,7 +1450,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:25Z",
@@ -1819,21 +1819,45 @@
   },
   "injuries": [
     {
+      "name": "Case Keenum",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Colston Loveland",
       "position": "TE",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "Darnell Wright",
-      "position": "OT",
+      "name": "Jordan McFadden",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Josh Blackwell",
+      "position": "CB",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Keyshaun Elliott",
+      "position": "LB",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Kyler Gordon",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jayden Loving",
+      "position": "DT",
+      "status": "Out",
       "detail": ""
     },
     {

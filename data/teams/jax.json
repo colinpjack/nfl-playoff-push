@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Soldier Field",
       "broadcast": "Fox",
-      "detail": "12/6 - 1:00 PM EST",
-      "live": false,
+      "detail": "3:42 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 57,
       "homeAbbr": "CHI",
@@ -1406,7 +1406,7 @@
       "interest": "Jaguars game",
       "tagClass": "jays",
       "note": "The Jaguars are on the road against the Bears.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Titans loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1428,7 +1428,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:05Z",
@@ -1837,21 +1837,45 @@
       "detail": ""
     },
     {
+      "name": "Cole Van Lanen",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Parker Washington",
       "position": "WR",
       "status": "Out",
       "detail": ""
     },
     {
+      "name": "Jalen Huskey",
+      "position": "S",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jalen McLeod",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Kaevon Merriweather",
       "position": "S",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Caleb Ransaw",
       "position": "S",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Albert Regis",
+      "position": "DT",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1917,7 +1941,7 @@
     {
       "name": "Patrick Mekari",
       "position": "G",
-      "status": "Questionable",
+      "status": "IR",
       "detail": ""
     },
     {

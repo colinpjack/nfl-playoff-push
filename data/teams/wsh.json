@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "WSH",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Nissan Stadium",
       "broadcast": "CBS",
-      "detail": "12/6 - 1:00 PM EST",
-      "live": false,
+      "detail": "11:46 - 4th",
+      "live": true,
       "final": false,
       "winPct": 60,
       "homeAbbr": "TEN",
@@ -1406,7 +1406,7 @@
       "interest": "Commanders game",
       "tagClass": "jays",
       "note": "The Commanders are on the road against the Titans.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The 49ers hold the No. 1 seed. A loss helps the cut line. A Giants loss helps the East race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1428,7 +1428,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Lions hold the No. 5 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1439,7 +1439,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1450,7 +1450,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bears hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:05Z",
@@ -1819,6 +1819,24 @@
   },
   "injuries": [
     {
+      "name": "Jayden Daniels",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Robert Henry Jr.",
+      "position": "RB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Athan Kaliakmanis",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Jaylin Lane",
       "position": "WR",
       "status": "Injured Reserve",
@@ -1831,9 +1849,15 @@
       "detail": ""
     },
     {
-      "name": "Lucas Patrick",
+      "name": "Esa Pole",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Tanoa Togiai",
       "position": "G",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

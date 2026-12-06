@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Raymond James Stadium",
       "broadcast": "CBS",
-      "detail": "12/6 - 1:00 PM EST",
-      "live": false,
+      "detail": "10:57 - 4th",
+      "live": true,
       "final": false,
       "winPct": 71,
       "homeAbbr": "TB",
@@ -1406,7 +1406,7 @@
       "interest": "Buccaneers game",
       "tagClass": "jays",
       "note": "The Buccaneers are at home against the Chargers.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Lions hold the No. 5 seed. A loss helps the cut line. A Falcons loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1428,7 +1428,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Saints loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1439,7 +1439,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The 49ers hold the No. 1 seed. A loss helps the cut line. The Giants hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1450,7 +1450,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bears hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1461,7 +1461,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:25Z",
@@ -1819,9 +1819,33 @@
   },
   "injuries": [
     {
-      "name": "Jalen McMillan",
-      "position": "WR",
-      "status": "Questionable",
+      "name": "Billy Schrauth",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Easton Stick",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "DeMonte Capehart",
+      "position": "DT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Elijah Roberts",
+      "position": "DE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "JJ Roberts",
+      "position": "S",
+      "status": "Out",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CAR",
@@ -1406,7 +1406,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Lions hold the No. 5 seed. A loss helps the cut line. A Falcons loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Saints loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1428,7 +1428,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Buccaneers loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1439,7 +1439,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The 49ers hold the No. 1 seed. A loss helps the cut line. The Giants hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1450,7 +1450,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bears hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1461,7 +1461,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:25Z",
@@ -1819,27 +1819,33 @@
   },
   "injuries": [
     {
-      "name": "Feleipe Franks",
+      "name": "Sam Hecht",
+      "position": "C",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Haynes King",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Ja'Tavion Sanders",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Monroe Freeling",
-      "position": "OT",
-      "status": "Questionable",
+      "name": "TeRah Edwards",
+      "position": "DT",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Rasheed Walker",
-      "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Bobby Okereke",
-      "position": "LB",
-      "status": "Questionable",
+      "name": "Aaron Hall",
+      "position": "DT",
+      "status": "Out",
       "detail": ""
     },
     {

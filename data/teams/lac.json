@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAC",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Raymond James Stadium",
       "broadcast": "CBS",
-      "detail": "12/6 - 1:00 PM EST",
-      "live": false,
+      "detail": "10:57 - 4th",
+      "live": true,
       "final": false,
       "winPct": 29,
       "homeAbbr": "TB",
@@ -1406,7 +1406,7 @@
       "interest": "Chargers game",
       "tagClass": "jays",
       "note": "The Chargers are on the road against the Buccaneers.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1428,7 +1428,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Jaguars hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:05Z",
@@ -1825,9 +1825,9 @@
       "detail": ""
     },
     {
-      "name": "Travis Burke",
-      "position": "OT",
-      "status": "Questionable",
+      "name": "Jake Browning",
+      "position": "QB",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1837,21 +1837,9 @@
       "detail": ""
     },
     {
-      "name": "Tre' Harris",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Justin Herbert",
-      "position": "QB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "David Njoku",
-      "position": "TE",
-      "status": "Questionable",
+      "name": "Jaleel McLaughlin",
+      "position": "RB",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1869,7 +1857,7 @@
     {
       "name": "Bud Dupree",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1882,12 +1870,6 @@
       "name": "Rodney Shelley",
       "position": "CB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Tarheeb Still",
-      "position": "CB",
-      "status": "Questionable",
       "detail": ""
     },
     {

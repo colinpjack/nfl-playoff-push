@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1406,7 +1406,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Jaguars hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:05Z",
@@ -1819,14 +1819,20 @@
   },
   "injuries": [
     {
-      "name": "Aaron Brewer",
-      "position": "C",
-      "status": "Questionable",
+      "name": "Christian Haynes",
+      "position": "G",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Austin Jackson",
       "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Justin Joly",
+      "position": "TE",
       "status": "Out",
       "detail": ""
     },
@@ -1837,21 +1843,15 @@
       "detail": ""
     },
     {
-      "name": "Zayne Anderson",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "JuJu Brents",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Willie Gay Jr.",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

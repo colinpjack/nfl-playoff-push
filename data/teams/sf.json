@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SF",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "MetLife Stadium",
       "broadcast": "Fox",
-      "detail": "12/6 - 1:00 PM EST",
-      "live": false,
+      "detail": "2:32 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 60,
       "homeAbbr": "NYG",
@@ -1406,7 +1406,7 @@
       "interest": "49ers game",
       "tagClass": "jays",
       "note": "The 49ers are on the road against the Giants.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Lions hold the No. 5 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1428,7 +1428,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1439,7 +1439,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bears hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1450,7 +1450,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:05Z",
@@ -1819,21 +1819,15 @@
   },
   "injuries": [
     {
-      "name": "Mike Evans",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Mac Jones",
-      "position": "QB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Dominick Puni",
       "position": "G",
-      "status": "Questionable",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Kurtis Rourke",
+      "position": "QB",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1843,9 +1837,21 @@
       "detail": ""
     },
     {
-      "name": "DeForest Buckner",
-      "position": "DT",
+      "name": "Khalid Kareem",
+      "position": "DE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Malik Mustapha",
+      "position": "S",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Ephesians Prysock",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     },
     {

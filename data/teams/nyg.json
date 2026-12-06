@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "MetLife Stadium",
       "broadcast": "Fox",
-      "detail": "12/6 - 1:00 PM EST",
-      "live": false,
+      "detail": "2:32 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 40,
       "homeAbbr": "NYG",
@@ -1406,7 +1406,7 @@
       "interest": "Giants game",
       "tagClass": "jays",
       "note": "The Giants are at home against the 49ers.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Commanders loss helps the East race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1428,7 +1428,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Lions hold the No. 5 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1439,7 +1439,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1450,7 +1450,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bears hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:05Z",
@@ -1819,9 +1819,15 @@
   },
   "injuries": [
     {
-      "name": "Malik Nabers",
-      "position": "WR",
-      "status": "Questionable",
+      "name": "J.C. Davis",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Theo Johnson",
+      "position": "TE",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1831,14 +1837,14 @@
       "detail": ""
     },
     {
-      "name": "Deonte Banks",
-      "position": "CB",
-      "status": "Questionable",
+      "name": "Abdul Carter",
+      "position": "LB",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Abdul Carter",
-      "position": "LB",
+      "name": "Dru Phillips",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1911,7 +1917,7 @@
     {
       "name": "Francis Mauigoa",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

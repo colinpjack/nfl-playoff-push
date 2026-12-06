@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CIN",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Huntington Bank Field",
       "broadcast": "CBS",
-      "detail": "12/6 - 1:00 PM EST",
-      "live": false,
+      "detail": "2:16 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 67,
       "homeAbbr": "CLE",
@@ -1406,7 +1406,7 @@
       "interest": "Bengals game",
       "tagClass": "jays",
       "note": "The Bengals are on the road against the Browns.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Jaguars hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:05Z",
@@ -1819,20 +1819,38 @@
   },
   "injuries": [
     {
-      "name": "Joe Burrow",
-      "position": "QB",
-      "status": "Questionable",
+      "name": "Tee Higgins",
+      "position": "WR",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Tee Higgins",
-      "position": "WR",
-      "status": "Questionable",
+      "name": "Connor Lew",
+      "position": "C",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Brian Parker II",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jalen Davis",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Demetrius Knight Jr.",
       "position": "LB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Landon Robinson",
+      "position": "DT",
       "status": "Out",
       "detail": ""
     },

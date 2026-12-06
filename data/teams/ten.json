@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T06:43:48.505824-05:00",
+  "generatedAt": "2026-12-06T15:22:51.053761-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TEN",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Nissan Stadium",
       "broadcast": "CBS",
-      "detail": "12/6 - 1:00 PM EST",
-      "live": false,
+      "detail": "11:46 - 4th",
+      "live": true,
       "final": false,
       "winPct": 40,
       "homeAbbr": "TEN",
@@ -1406,7 +1406,7 @@
       "interest": "Titans game",
       "tagClass": "jays",
       "note": "The Titans are at home against the Commanders.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1417,7 +1417,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Jaguars loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T18:00Z",
@@ -1428,7 +1428,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-06T21:05Z",
@@ -1831,12 +1831,6 @@
       "detail": ""
     },
     {
-      "name": "Carnell Tate",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Chandler Zavala",
       "position": "G",
       "status": "Out",
@@ -1845,11 +1839,23 @@
     {
       "name": "Terrell Burgess",
       "position": "S",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "John Franklin-Myers",
+      "position": "DE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jaylon Jones",
+      "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Truman Jones",
       "position": "DE",
       "status": "Questionable",
       "detail": ""
@@ -1857,7 +1863,7 @@
     {
       "name": "Alontae Taylor",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
