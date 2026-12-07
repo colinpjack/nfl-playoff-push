@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:02:33.311777-05:00",
+  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NO",
@@ -48,7 +48,7 @@
     "4 GB OF THE CUT LINE",
     "NEXT SUN @ CAR",
     "BYE WEEK 8",
-    "PASSER RATING 86.1"
+    "PASSER RATING 85.5"
   ],
   "narrative": {
     "kicker": "NFC playoff race",
@@ -102,10 +102,10 @@
     }
   },
   "playoffOdds": {
-    "percent": 1.52,
+    "percent": 1.24,
     "sims": 5000,
-    "note": "Division title in 1.5% of sims, wild card in 0.0%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 1.52,
+    "note": "Division title in 1.2% of sims, wild card in 0.0%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "divisionPercent": 1.24,
     "wildcardPercent": 0.0
   },
   "kpis": [
@@ -124,49 +124,49 @@
     {
       "stat": "PPG",
       "label": "Points / game",
-      "value": "20.4",
+      "value": "20.3",
       "hint": "League average sits near 22"
     },
     {
       "stat": "PA",
       "label": "Points allowed",
-      "value": "25.1",
+      "value": "25.8",
       "hint": "Per game. Lower is the whole defense"
     },
     {
       "stat": "YPG",
       "label": "Yards / game",
-      "value": "331.9",
+      "value": "334.2",
       "hint": "Total offense, pass plus rush"
     },
     {
       "stat": "YPG",
       "label": "Yards allowed",
-      "value": "364.3",
+      "value": "370.1",
       "hint": "What the defense is giving up"
     },
     {
       "stat": "TO",
       "label": "Turnover margin",
-      "value": "-9",
+      "value": "-11",
       "hint": "Takeaways minus giveaways"
     },
     {
       "stat": "3rd",
       "label": "Third down",
       "value": "43%",
-      "hint": "68-159 \u00b7 around 40% is average"
+      "hint": "75-174 \u00b7 around 40% is average"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "66%",
+      "value": "64%",
       "hint": "Trips inside the 20 that become touchdowns"
     },
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "-1",
+      "value": "-3",
       "hint": "Sacks recorded minus sacks allowed"
     },
     {
@@ -193,37 +193,37 @@
     {
       "stat": "PPG",
       "label": "Scoring margin / game",
-      "value": "-4.7",
-      "detail": "20.4 scored, 25.1 allowed.",
+      "value": "-5.4",
+      "detail": "20.3 scored, 25.8 allowed.",
       "direction": "down"
     },
     {
       "stat": "3rd",
       "label": "Third down",
       "value": "43%",
-      "detail": "68-159",
+      "detail": "75-174",
       "direction": "up"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "66%",
+      "value": "64%",
       "detail": "Touchdown rate inside the opponent 20.",
       "direction": "up"
     },
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "-1",
+      "value": "-3",
       "detail": "Pass rush minus pass protection.",
       "direction": "down"
     },
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "29:50",
+      "value": "30:08",
       "detail": "Per game. Thirty minutes is a split clock.",
-      "direction": "flat"
+      "direction": "up"
     }
   ],
   "paths": {
@@ -270,9 +270,9 @@
       "home": "7-0",
       "road": "4-1",
       "gr": 5,
-      "ypg": 394.6,
-      "yapg": 320.4,
-      "to": 6,
+      "ypg": 399.0,
+      "yapg": 318.6,
+      "to": 7,
       "playoffPct": 100.0,
       "powerRank": 1,
       "gb": "+4",
@@ -306,10 +306,10 @@
       "home": "6-1",
       "road": "4-1",
       "gr": 5,
-      "ypg": 400.5,
-      "yapg": 349.2,
-      "to": -4,
-      "playoffPct": 98.82,
+      "ypg": 394.0,
+      "yapg": 342.0,
+      "to": 0,
+      "playoffPct": 98.62,
       "powerRank": 4,
       "gb": "+3",
       "gbValue": -3.0,
@@ -342,10 +342,10 @@
       "home": "4-3",
       "road": "3-1-1",
       "gr": 5,
-      "ypg": 350.9,
-      "yapg": 329.2,
-      "to": -1,
-      "playoffPct": 78.32,
+      "ypg": 346.6,
+      "yapg": 339.0,
+      "to": -2,
+      "playoffPct": 76.26,
       "powerRank": 18,
       "gb": "+0.5",
       "gbValue": -0.5,
@@ -378,10 +378,10 @@
       "home": "2-3",
       "road": "4-3",
       "gr": 5,
-      "ypg": 386.5,
-      "yapg": 363.4,
-      "to": 4,
-      "playoffPct": 80.64,
+      "ypg": 380.1,
+      "yapg": 376.3,
+      "to": 5,
+      "playoffPct": 80.66,
       "powerRank": 16,
       "gb": "1",
       "gbValue": 1.0,
@@ -414,11 +414,11 @@
       "home": "6-1",
       "road": "3-2",
       "gr": 5,
-      "ypg": 419.5,
-      "yapg": 364.2,
-      "to": 2,
-      "playoffPct": 95.24,
-      "powerRank": 9,
+      "ypg": 413.6,
+      "yapg": 357.3,
+      "to": 4,
+      "playoffPct": 95.28,
+      "powerRank": 10,
       "gb": "+2",
       "gbValue": -2.0,
       "path": "Wild card",
@@ -450,11 +450,11 @@
       "home": "5-1",
       "road": "4-2",
       "gr": 5,
-      "ypg": 295.2,
-      "yapg": 313.4,
-      "to": 9,
-      "playoffPct": 98.24,
-      "powerRank": 12,
+      "ypg": 313.8,
+      "yapg": 313.1,
+      "to": 8,
+      "playoffPct": 97.74,
+      "powerRank": 13,
       "gb": "+2",
       "gbValue": -2.0,
       "path": "Wild card",
@@ -489,7 +489,7 @@
       "ypg": 384.1,
       "yapg": 300.8,
       "to": 1,
-      "playoffPct": 46.42,
+      "playoffPct": 47.24,
       "powerRank": 3,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -522,10 +522,10 @@
       "home": "3-2",
       "road": "4-3",
       "gr": 5,
-      "ypg": 342.2,
-      "yapg": 344.1,
-      "to": 3,
-      "playoffPct": 21.42,
+      "ypg": 349.8,
+      "yapg": 345.4,
+      "to": 5,
+      "playoffPct": 21.88,
       "powerRank": 22,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -561,7 +561,7 @@
       "ypg": 345.3,
       "yapg": 259.5,
       "to": -4,
-      "playoffPct": 37.58,
+      "playoffPct": 37.46,
       "powerRank": 7,
       "gb": "0.5",
       "gbValue": 0.5,
@@ -594,10 +594,10 @@
       "home": "3-2-1",
       "road": "2-4",
       "gr": 5,
-      "ypg": 341.4,
-      "yapg": 356.5,
-      "to": 12,
-      "playoffPct": 8.46,
+      "ypg": 342.3,
+      "yapg": 360.2,
+      "to": 11,
+      "playoffPct": 8.76,
       "powerRank": 19,
       "gb": "1.5",
       "gbValue": 1.5,
@@ -633,8 +633,8 @@
       "ypg": 389.5,
       "yapg": 403.0,
       "to": -2,
-      "playoffPct": 14.16,
-      "powerRank": 11,
+      "playoffPct": 15.38,
+      "powerRank": 12,
       "gb": "2",
       "gbValue": 2.0,
       "path": "Outside",
@@ -666,10 +666,10 @@
       "home": "2-5",
       "road": "2-3",
       "gr": 5,
-      "ypg": 335.6,
-      "yapg": 330.8,
+      "ypg": 335.2,
+      "yapg": 324.5,
       "to": 6,
-      "playoffPct": 16.42,
+      "playoffPct": 16.36,
       "powerRank": 23,
       "gb": "3",
       "gbValue": 3.0,
@@ -702,10 +702,10 @@
       "home": "2-4",
       "road": "2-4",
       "gr": 5,
-      "ypg": 288.0,
-      "yapg": 366.1,
+      "ypg": 287.5,
+      "yapg": 376.3,
       "to": -5,
-      "playoffPct": 0.76,
+      "playoffPct": 0.96,
       "powerRank": 20,
       "gb": "3",
       "gbValue": 3.0,
@@ -738,8 +738,8 @@
       "home": "1-5",
       "road": "3-4",
       "gr": 4,
-      "ypg": 307.6,
-      "yapg": 358.8,
+      "ypg": 321.5,
+      "yapg": 352.9,
       "to": -6,
       "playoffPct": 0.0,
       "powerRank": 30,
@@ -774,10 +774,10 @@
       "home": "1-6",
       "road": "2-3",
       "gr": 5,
-      "ypg": 341.7,
-      "yapg": 363.9,
-      "to": -13,
-      "playoffPct": 2.0,
+      "ypg": 336.8,
+      "yapg": 362.6,
+      "to": -15,
+      "playoffPct": 2.16,
       "powerRank": 29,
       "gb": "4",
       "gbValue": 4.0,
@@ -810,10 +810,10 @@
       "home": "1-6",
       "road": "2-3",
       "gr": 5,
-      "ypg": 331.9,
-      "yapg": 364.3,
-      "to": -9,
-      "playoffPct": 1.52,
+      "ypg": 334.2,
+      "yapg": 370.1,
+      "to": -11,
+      "playoffPct": 1.24,
       "powerRank": 27,
       "gb": "4",
       "gbValue": 4.0,
@@ -848,10 +848,10 @@
       "home": "2-3",
       "road": "4-3",
       "gr": 5,
-      "ypg": 386.5,
-      "yapg": 363.4,
-      "to": 4,
-      "playoffPct": 80.64,
+      "ypg": 380.1,
+      "yapg": 376.3,
+      "to": 5,
+      "playoffPct": 80.66,
       "powerRank": 16,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -885,10 +885,10 @@
       "home": "2-5",
       "road": "2-3",
       "gr": 5,
-      "ypg": 335.6,
-      "yapg": 330.8,
+      "ypg": 335.2,
+      "yapg": 324.5,
       "to": 6,
-      "playoffPct": 16.42,
+      "playoffPct": 16.36,
       "powerRank": 23,
       "gb": "2",
       "gbValue": 2.0,
@@ -922,10 +922,10 @@
       "home": "1-6",
       "road": "2-3",
       "gr": 5,
-      "ypg": 341.7,
-      "yapg": 363.9,
-      "to": -13,
-      "playoffPct": 2.0,
+      "ypg": 336.8,
+      "yapg": 362.6,
+      "to": -15,
+      "playoffPct": 2.16,
       "powerRank": 29,
       "gb": "3",
       "gbValue": 3.0,
@@ -959,10 +959,10 @@
       "home": "1-6",
       "road": "2-3",
       "gr": 5,
-      "ypg": 331.9,
-      "yapg": 364.3,
-      "to": -9,
-      "playoffPct": 1.52,
+      "ypg": 334.2,
+      "yapg": 370.1,
+      "to": -11,
+      "playoffPct": 1.24,
       "powerRank": 27,
       "gb": "3",
       "gbValue": 3.0,
@@ -998,10 +998,10 @@
       "home": "4-3",
       "road": "3-1-1",
       "gr": 5,
-      "ypg": 350.9,
-      "yapg": 329.2,
-      "to": -1,
-      "playoffPct": 78.32,
+      "ypg": 346.6,
+      "yapg": 339.0,
+      "to": -2,
+      "playoffPct": 76.26,
       "powerRank": 18
     },
     {
@@ -1028,10 +1028,10 @@
       "home": "6-1",
       "road": "4-1",
       "gr": 5,
-      "ypg": 400.5,
-      "yapg": 349.2,
-      "to": -4,
-      "playoffPct": 98.82,
+      "ypg": 394.0,
+      "yapg": 342.0,
+      "to": 0,
+      "playoffPct": 98.62,
       "powerRank": 4
     },
     {
@@ -1058,10 +1058,10 @@
       "home": "2-3",
       "road": "4-3",
       "gr": 5,
-      "ypg": 386.5,
-      "yapg": 363.4,
-      "to": 4,
-      "playoffPct": 80.64,
+      "ypg": 380.1,
+      "yapg": 376.3,
+      "to": 5,
+      "playoffPct": 80.66,
       "powerRank": 16
     },
     {
@@ -1088,9 +1088,9 @@
       "home": "7-0",
       "road": "4-1",
       "gr": 5,
-      "ypg": 394.6,
-      "yapg": 320.4,
-      "to": 6,
+      "ypg": 399.0,
+      "yapg": 318.6,
+      "to": 7,
       "playoffPct": 100.0,
       "powerRank": 1
     }
@@ -1121,10 +1121,10 @@
       "home": "2-3",
       "road": "4-3",
       "gr": 5,
-      "ypg": 386.5,
-      "yapg": 363.4,
-      "to": 4,
-      "playoffPct": 80.64,
+      "ypg": 380.1,
+      "yapg": 376.3,
+      "to": 5,
+      "playoffPct": 80.66,
       "powerRank": 16
     },
     {
@@ -1151,10 +1151,10 @@
       "home": "2-5",
       "road": "2-3",
       "gr": 5,
-      "ypg": 335.6,
-      "yapg": 330.8,
+      "ypg": 335.2,
+      "yapg": 324.5,
       "to": 6,
-      "playoffPct": 16.42,
+      "playoffPct": 16.36,
       "powerRank": 23
     },
     {
@@ -1181,10 +1181,10 @@
       "home": "1-6",
       "road": "2-3",
       "gr": 5,
-      "ypg": 341.7,
-      "yapg": 363.9,
-      "to": -13,
-      "playoffPct": 2.0,
+      "ypg": 336.8,
+      "yapg": 362.6,
+      "to": -15,
+      "playoffPct": 2.16,
       "powerRank": 29
     },
     {
@@ -1211,10 +1211,10 @@
       "home": "1-6",
       "road": "2-3",
       "gr": 5,
-      "ypg": 331.9,
-      "yapg": 364.3,
-      "to": -9,
-      "playoffPct": 1.52,
+      "ypg": 334.2,
+      "yapg": 370.1,
+      "to": -11,
+      "playoffPct": 1.24,
       "powerRank": 27
     }
   ],
@@ -1643,8 +1643,8 @@
         "name": "Pittsburgh Steelers",
         "nickname": "Steelers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-        "record": "7-4",
-        "pct": 0.6363636363636364
+        "record": "8-4",
+        "pct": 0.6666666666666666
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1943,8 +1943,8 @@
         "position": "WR",
         "jersey": "12",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361370.png",
-        "line": "75 REC, 995 YDS, 2 TD",
-        "value": "995",
+        "line": "76 REC, 1004 YDS, 2 TD",
+        "value": "1004",
         "statLabel": "YDS"
       },
       {
@@ -1953,18 +1953,8 @@
         "position": "WR",
         "jersey": "14",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569559.png",
-        "line": "47 REC, 482 YDS, 4 TD",
-        "value": "482",
-        "statLabel": "YDS"
-      },
-      {
-        "id": "3929645",
-        "name": "Juwan Johnson",
-        "position": "TE",
-        "jersey": "83",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929645.png",
-        "line": "30 REC, 317 YDS, 4 TD",
-        "value": "317",
+        "line": "50 REC, 512 YDS, 5 TD",
+        "value": "512",
         "statLabel": "YDS"
       },
       {
@@ -1973,8 +1963,38 @@
         "position": "RB",
         "jersey": "3",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4239996.png",
-        "line": "67 CAR, 265 YDS",
-        "value": "265",
+        "line": "84 CAR, 383 YDS",
+        "value": "383",
+        "statLabel": "YDS"
+      },
+      {
+        "id": "3929645",
+        "name": "Juwan Johnson",
+        "position": "TE",
+        "jersey": "83",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3929645.png",
+        "line": "31 REC, 320 YDS, 4 TD",
+        "value": "320",
+        "statLabel": "YDS"
+      },
+      {
+        "id": "4569682",
+        "name": "Audric Estime",
+        "position": "RB",
+        "jersey": "30",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569682.png",
+        "line": "47 CAR, 205 YDS, 1 TD",
+        "value": "205",
+        "statLabel": "YDS"
+      },
+      {
+        "id": "4880281",
+        "name": "Jordyn Tyson",
+        "position": "WR",
+        "jersey": "0",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4880281.png",
+        "line": "21 REC, 192 YDS",
+        "value": "192",
         "statLabel": "YDS"
       },
       {
@@ -1983,8 +2003,8 @@
         "position": "RB",
         "jersey": "41",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3054850.png",
-        "line": "50 CAR, 162 YDS, 3 TD",
-        "value": "162",
+        "line": "51 CAR, 159 YDS, 3 TD",
+        "value": "159",
         "statLabel": "YDS"
       },
       {
@@ -1996,26 +2016,6 @@
         "line": "57 CAR, 159 YDS, 2 TD",
         "value": "159",
         "statLabel": "YDS"
-      },
-      {
-        "id": "4880281",
-        "name": "Jordyn Tyson",
-        "position": "WR",
-        "jersey": "0",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4880281.png",
-        "line": "19 REC, 154 YDS",
-        "value": "154",
-        "statLabel": "YDS"
-      },
-      {
-        "id": "4036131",
-        "name": "Noah Fant",
-        "position": "TE",
-        "jersey": "87",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4036131.png",
-        "line": "15 REC, 124 YDS, 3 TD",
-        "value": "124",
-        "statLabel": "YDS"
       }
     ],
     "defense": [
@@ -2025,8 +2025,8 @@
         "position": "LB",
         "jersey": "20",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241993.png",
-        "line": "75",
-        "value": "75",
+        "line": "80",
+        "value": "80",
         "statLabel": "TKL"
       },
       {
@@ -2035,8 +2035,8 @@
         "position": "LB",
         "jersey": "55",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3124890.png",
-        "line": "67 \u00b7 2 SACK",
-        "value": "67",
+        "line": "71 \u00b7 2 SACK",
+        "value": "71",
         "statLabel": "TKL"
       },
       {
@@ -2045,8 +2045,8 @@
         "position": "S",
         "jersey": "7",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683813.png",
-        "line": "63",
-        "value": "63",
+        "line": "67",
+        "value": "67",
         "statLabel": "TKL"
       },
       {
@@ -2055,8 +2055,8 @@
         "position": "LB",
         "jersey": "28",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4683215.png",
-        "line": "58 \u00b7 1 INT",
-        "value": "58",
+        "line": "61 \u00b7 1 INT",
+        "value": "61",
         "statLabel": "TKL"
       },
       {
@@ -2065,8 +2065,8 @@
         "position": "S",
         "jersey": "23",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035661.png",
-        "line": "51 \u00b7 2 INT",
-        "value": "51",
+        "line": "57 \u00b7 3 INT",
+        "value": "57",
         "statLabel": "TKL"
       },
       {
@@ -2080,6 +2080,16 @@
         "statLabel": "TKL"
       },
       {
+        "id": "3918310",
+        "name": "Carl Granderson",
+        "position": "DE",
+        "jersey": "96",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918310.png",
+        "line": "10.5",
+        "value": "10.5",
+        "statLabel": "SACK"
+      },
+      {
         "id": "4241986",
         "name": "Chase Young",
         "position": "DE",
@@ -2088,18 +2098,8 @@
         "line": "9",
         "value": "9",
         "statLabel": "SACK"
-      },
-      {
-        "id": "3918310",
-        "name": "Carl Granderson",
-        "position": "DE",
-        "jersey": "96",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918310.png",
-        "line": "8.5",
-        "value": "8.5",
-        "statLabel": "SACK"
       }
     ]
   },
-  "qbRating": 86.1
+  "qbRating": 85.5
 }
