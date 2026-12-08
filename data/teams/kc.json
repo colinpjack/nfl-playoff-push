@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:49:02.768370-05:00",
+  "generatedAt": "2026-12-08T18:28:39.702786-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "KC",
@@ -1822,25 +1822,25 @@
     {
       "name": "Joshua Ezeudu",
       "position": "G",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Jaylon Moore",
       "position": "OT",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Trey Smith",
       "position": "G",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Omarr Norman-Lott",
       "position": "DT",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1852,7 +1852,7 @@
     {
       "name": "Peter Woods",
       "position": "DT",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {

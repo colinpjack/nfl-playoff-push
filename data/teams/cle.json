@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:49:02.768370-05:00",
+  "generatedAt": "2026-12-08T18:28:39.702786-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CLE",
@@ -1822,25 +1822,19 @@
     {
       "name": "Malachi Corley",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Derek Barnett",
       "position": "DE",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Toriano Pride Jr.",
       "position": "CB",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Carson Schwesinger",
-      "position": "LB",
-      "status": "Out",
       "detail": ""
     },
     {
@@ -1877,6 +1871,12 @@
       "name": "Joe Royer",
       "position": "TE",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Carson Schwesinger",
+      "position": "LB",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {

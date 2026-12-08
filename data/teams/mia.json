@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:49:02.768370-05:00",
+  "generatedAt": "2026-12-08T18:28:39.702786-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1828,43 +1828,49 @@
     {
       "name": "Austin Jackson",
       "position": "OT",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Seydou Traore",
       "position": "TE",
-      "status": "Out",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
       "name": "Jared Wayne",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "JuJu Brents",
       "position": "CB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Willie Gay Jr.",
       "position": "LB",
-      "status": "Out",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Chris Johnson",
+      "position": "CB",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
       "name": "Rodney McGraw",
       "position": "DE",
-      "status": "Out",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
       "name": "Bradley Pinion",
       "position": "P",
-      "status": "Out",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {

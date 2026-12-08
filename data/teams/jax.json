@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:49:02.768370-05:00",
+  "generatedAt": "2026-12-08T18:28:39.702786-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1822,19 +1822,19 @@
     {
       "name": "Wyatt Milum",
       "position": "G",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Brenton Strange",
       "position": "TE",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Bhayshul Tuten",
       "position": "RB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1846,7 +1846,7 @@
     {
       "name": "Parker Washington",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1858,7 +1858,7 @@
     {
       "name": "Kaevon Merriweather",
       "position": "S",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {

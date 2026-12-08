@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:49:02.768370-05:00",
+  "generatedAt": "2026-12-08T18:28:39.702786-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DAL",
@@ -1827,12 +1827,6 @@
       "detail": ""
     },
     {
-      "name": "Elijah Klein",
-      "position": "G",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Jonathan Mingo",
       "position": "WR",
       "status": "Out",
@@ -1841,18 +1835,6 @@
     {
       "name": "KaVontae Turpin",
       "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jaishawn Barham",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Devin Moore",
-      "position": "CB",
       "status": "Out",
       "detail": ""
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:49:02.768370-05:00",
+  "generatedAt": "2026-12-08T18:28:39.702786-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -1828,19 +1828,7 @@
     {
       "name": "Abraham Lucas",
       "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Chase Lundt",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Nick Mullens",
-      "position": "QB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1858,7 +1846,7 @@
     {
       "name": "Jarran Reed",
       "position": "DT",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
