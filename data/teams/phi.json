@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1820,26 +1820,8 @@
   },
   "injuries": [
     {
-      "name": "Ajani Cornelius",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Dallas Goedert",
       "position": "TE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Cole Payton",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "A.J. Epenesa",
-      "position": "DE",
       "status": "Out",
       "detail": ""
     },
@@ -1858,6 +1840,12 @@
     {
       "name": "Jeremiah Trotter Jr.",
       "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Riq Woolen",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },

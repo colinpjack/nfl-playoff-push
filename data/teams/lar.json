@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAR",
@@ -1826,14 +1826,14 @@
       "detail": ""
     },
     {
-      "name": "Ty Simpson",
+      "name": "Matthew Stafford",
       "position": "QB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Matthew Stafford",
-      "position": "QB",
+      "name": "Kyren Williams",
+      "position": "RB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1844,27 +1844,15 @@
       "detail": ""
     },
     {
-      "name": "Desjuan Johnson",
-      "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Larrell Murchison",
-      "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Darryl Peterson III",
+      "name": "Omar Speights",
       "position": "LB",
-      "status": "Out",
+      "status": "Doubtful",
       "detail": ""
     },
     {
       "name": "Ethan Evans",
       "position": "P",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

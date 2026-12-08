@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PIT",
@@ -1820,38 +1820,14 @@
   },
   "injuries": [
     {
-      "name": "Drew Allar",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Rico Dowdle",
       "position": "RB",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Eli Heidenreich",
-      "position": "RB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Kaden Wetjen",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Brandin Echols",
       "position": "CB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Esezi Otomewo",
-      "position": "DT",
       "status": "Out",
       "detail": ""
     },

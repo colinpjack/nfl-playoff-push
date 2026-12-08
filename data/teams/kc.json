@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "KC",
@@ -1832,12 +1832,6 @@
       "detail": ""
     },
     {
-      "name": "Garrett Nussmeier",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Trey Smith",
       "position": "G",
       "status": "Out",
@@ -1858,12 +1852,6 @@
     {
       "name": "Peter Woods",
       "position": "DT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Harrison Butker",
-      "position": "PK",
       "status": "Out",
       "detail": ""
     },

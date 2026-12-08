@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1850,12 +1850,6 @@
       "detail": ""
     },
     {
-      "name": "Jalen Huskey",
-      "position": "S",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Jalen McLeod",
       "position": "LB",
       "status": "Questionable",
@@ -1874,14 +1868,14 @@
       "detail": ""
     },
     {
-      "name": "Albert Regis",
-      "position": "DT",
-      "status": "Out",
+      "name": "Jared Bartlett",
+      "position": "LB",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
-      "name": "Jared Bartlett",
-      "position": "LB",
+      "name": "Matt Dickerson",
+      "position": "DE",
       "status": "Injured Reserve",
       "detail": ""
     },

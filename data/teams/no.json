@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NO",
@@ -1822,25 +1822,13 @@
     {
       "name": "Barion Brown",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {
       "name": "CJ Donaldson",
       "position": "RB",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Easton Kilty",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Asim Richards",
-      "position": "OT",
-      "status": "Out",
       "detail": ""
     },
     {
@@ -1856,20 +1844,8 @@
       "detail": ""
     },
     {
-      "name": "Jaylan Ford",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Quincy Riley",
       "position": "CB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Nathan Shepherd",
-      "position": "DT",
       "status": "Out",
       "detail": ""
     },

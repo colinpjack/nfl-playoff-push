@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1832,12 +1832,6 @@
       "detail": ""
     },
     {
-      "name": "Blake Fisher",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Jawhar Jordan",
       "position": "RB",
       "status": "Out",
@@ -1852,18 +1846,6 @@
     {
       "name": "Nikko Remigio",
       "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Braden Smith",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Wyatt Teller",
-      "position": "G",
       "status": "Out",
       "detail": ""
     },

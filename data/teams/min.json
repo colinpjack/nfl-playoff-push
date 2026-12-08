@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIN",
@@ -1820,15 +1820,15 @@
   },
   "injuries": [
     {
-      "name": "Max Brosmer",
-      "position": "QB",
-      "status": "Out",
+      "name": "Christian Darrisaw",
+      "position": "OT",
+      "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Henry Byrd",
+      "name": "Joe Huber",
       "position": "G",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1838,15 +1838,15 @@
       "detail": ""
     },
     {
-      "name": "Carson Wentz",
-      "position": "QB",
+      "name": "Blake Cashman",
+      "position": "LB",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "Blake Cashman",
-      "position": "LB",
-      "status": "Out",
+      "name": "Charles Demmings",
+      "position": "CB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1870,7 +1870,7 @@
     {
       "name": "Jordan Addison",
       "position": "WR",
-      "status": "IR",
+      "status": "Questionable",
       "detail": ""
     },
     {

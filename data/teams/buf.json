@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -1820,33 +1820,15 @@
   },
   "injuries": [
     {
-      "name": "Jude Bowry",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Keon Coleman",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Terrel Bernard",
       "position": "LB",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Mike Danna",
-      "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jalon Kilgore",
-      "position": "S",
-      "status": "Out",
+      "name": "Greg Rousseau",
+      "position": "LB",
+      "status": "Questionable",
       "detail": ""
     },
     {

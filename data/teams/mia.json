@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1820,9 +1820,9 @@
   },
   "injuries": [
     {
-      "name": "Christian Haynes",
-      "position": "G",
-      "status": "Out",
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1832,15 +1832,9 @@
       "detail": ""
     },
     {
-      "name": "Justin Joly",
-      "position": "TE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Seydou Traore",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1864,7 +1858,7 @@
     {
       "name": "Rodney McGraw",
       "position": "DE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CLE",
@@ -1820,25 +1820,7 @@
   },
   "injuries": [
     {
-      "name": "Parker Brailsford",
-      "position": "C",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Malachi Corley",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Taylen Green",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jimmy Horn Jr.",
       "position": "WR",
       "status": "Out",
       "detail": ""
@@ -1846,18 +1828,6 @@
     {
       "name": "Derek Barnett",
       "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Noah Igbinoghene",
-      "position": "CB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Justin Jefferson",
-      "position": "LB",
       "status": "Out",
       "detail": ""
     },

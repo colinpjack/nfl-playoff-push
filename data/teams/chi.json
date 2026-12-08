@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -1820,20 +1820,8 @@
   },
   "injuries": [
     {
-      "name": "Case Keenum",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Colston Loveland",
       "position": "TE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jordan McFadden",
-      "position": "G",
       "status": "Out",
       "detail": ""
     },
@@ -1850,20 +1838,8 @@
       "detail": ""
     },
     {
-      "name": "Keyshaun Elliott",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Kyler Gordon",
       "position": "CB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jayden Loving",
-      "position": "DT",
       "status": "Out",
       "detail": ""
     },

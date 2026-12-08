@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -1820,36 +1820,6 @@
   },
   "injuries": [
     {
-      "name": "Billy Schrauth",
-      "position": "G",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Easton Stick",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "DeMonte Capehart",
-      "position": "DT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Elijah Roberts",
-      "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "JJ Roberts",
-      "position": "S",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Antoine Winfield Jr.",
       "position": "S",
       "status": "Out",
@@ -1864,7 +1834,7 @@
     {
       "name": "Josh Hayes",
       "position": "CB",
-      "status": "Injured Reserve",
+      "status": "IR",
       "detail": ""
     },
     {

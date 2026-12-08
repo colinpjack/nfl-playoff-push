@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:26:11.673672-05:00",
+  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DAL",
@@ -1832,20 +1832,14 @@
   },
   "injuries": [
     {
-      "name": "T.J. Bass",
-      "position": "G",
+      "name": "Jake Ferguson",
+      "position": "TE",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "Tyler Booker",
+      "name": "Elijah Klein",
       "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jake Ferguson",
-      "position": "TE",
       "status": "Out",
       "detail": ""
     },
@@ -1862,9 +1856,21 @@
       "detail": ""
     },
     {
-      "name": "LT Overton",
-      "position": "DT",
+      "name": "Jaishawn Barham",
+      "position": "LB",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Devin Moore",
+      "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "T.J. Bass",
+      "position": "G",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
@@ -1904,8 +1910,8 @@
       "detail": ""
     },
     {
-      "name": "Malachi Lawrence",
-      "position": "LB",
+      "name": "LT Overton",
+      "position": "DT",
       "status": "Injured Reserve",
       "detail": ""
     }
