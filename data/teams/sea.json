@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T19:45:15.650479-05:00",
+  "generatedAt": "2026-12-08T06:49:02.768370-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -39,134 +39,134 @@
     "rootingBlurb": "Who needs to lose for the division or the cut line to get closer. Not a betting line, and not a live in-game number."
   },
   "ticker": [
-    "SEA 6-5",
-    "NFC NO. 9",
-    "POWER NO. 7",
-    "L1",
-    "POINT DIFF +45",
-    "4.5 GB OF SF IN THE WEST",
-    "0.5 GB OF THE CUT LINE",
-    "NEXT MON VS DAL",
+    "SEA 7-5",
+    "NFC NO. 8",
+    "POWER NO. 5",
+    "W1",
+    "POINT DIFF +71",
+    "4 GB OF SF IN THE WEST",
+    "\u2014 GB OF THE CUT LINE",
+    "NEXT SUN VS NYG",
     "BYE WEEK 11",
-    "PASSER RATING 92.9"
+    "PASSER RATING 93.3"
   ],
   "narrative": {
     "kicker": "NFC playoff race",
-    "headline": "A half-game off the cut line",
-    "blurb": "The Seahawks are 6-5 with a +45 point differential, a half-game behind the last NFC playoff spot, and 4.5 games back of the 49ers in the West. 6 games left, starting Monday at home against the Cowboys."
+    "headline": "Even off the cut line",
+    "blurb": "The Seahawks are 7-5 with a +71 point differential, even behind the last NFC playoff spot, and four games back of the 49ers in the West. 5 games left, starting Sunday at home against the Giants."
   },
   "chips": [
     {
       "label": "Record",
-      "value": "6-5"
+      "value": "7-5"
     },
     {
       "label": "NFC seed",
-      "value": "No. 9"
+      "value": "No. 8"
     },
     {
       "label": "Power rank",
-      "value": "No. 7"
+      "value": "No. 5"
     },
     {
       "label": "Streak",
-      "value": "L1"
+      "value": "W1"
     },
     {
       "label": "Next",
-      "value": "Mon vs DAL"
+      "value": "Sun vs NYG"
     },
     {
       "label": "Point diff",
-      "value": "+45"
+      "value": "+71"
     },
     {
       "label": "Projected wins",
-      "value": "9.5"
+      "value": "10.1"
     }
   ],
   "meters": {
     "primary": {
       "label": "Games back of the cut line",
-      "value": "0.5",
-      "sub": "of the No. 7 seed \u00b7 LAR 7-5",
+      "value": "\u2014",
+      "sub": "of the No. 7 seed \u00b7 GB 7-5",
       "heatLabel": "Season left",
-      "heat": 35,
-      "heatText": "6 left"
+      "heat": 29,
+      "heatText": "5 left"
     },
     "third": {
       "label": "Magic number to win the West",
-      "value": "11",
+      "value": "10",
       "sub": "SEA wins + SF losses",
       "note": "The 49ers are the team to catch. Elimination number vs the 49ers is 2."
     }
   },
   "playoffOdds": {
-    "percent": 37.46,
+    "percent": 51.46,
     "sims": 5000,
-    "note": "Division title in 0.0% of sims, wild card in 37.5%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 0.0,
-    "wildcardPercent": 37.46
+    "note": "Division title in 0.0% of sims, wild card in 51.4%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "divisionPercent": 0.04,
+    "wildcardPercent": 51.42
   },
   "kpis": [
     {
       "stat": "W-L",
       "label": "Record",
-      "value": "6-5",
-      "hint": "L1"
+      "value": "7-5",
+      "hint": "W1"
     },
     {
       "stat": "DIFF",
       "label": "Point diff",
-      "value": "+45",
+      "value": "+71",
       "hint": "Points scored minus points allowed"
     },
     {
       "stat": "PPG",
       "label": "Points / game",
-      "value": "21.8",
+      "value": "23.0",
       "hint": "League average sits near 22"
     },
     {
       "stat": "PA",
       "label": "Points allowed",
-      "value": "17.7",
+      "value": "17.1",
       "hint": "Per game. Lower is the whole defense"
     },
     {
       "stat": "YPG",
       "label": "Yards / game",
-      "value": "345.3",
+      "value": "345.2",
       "hint": "Total offense, pass plus rush"
     },
     {
       "stat": "YPG",
       "label": "Yards allowed",
-      "value": "259.5",
+      "value": "262.0",
       "hint": "What the defense is giving up"
     },
     {
       "stat": "TO",
       "label": "Turnover margin",
-      "value": "-4",
+      "value": "-1",
       "hint": "Takeaways minus giveaways"
     },
     {
       "stat": "3rd",
       "label": "Third down",
       "value": "40%",
-      "hint": "56-141 \u00b7 around 40% is average"
+      "hint": "60-150 \u00b7 around 40% is average"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "50%",
+      "value": "52%",
       "hint": "Trips inside the 20 that become touchdowns"
     },
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "-3",
+      "value": "-2",
       "hint": "Sacks recorded minus sacks allowed"
     },
     {
@@ -178,7 +178,7 @@
     {
       "stat": "CONF",
       "label": "Conference",
-      "value": "2-4",
+      "value": "3-4",
       "hint": "NFC record. Matters once division record is tied"
     }
   ],
@@ -186,42 +186,42 @@
     {
       "stat": "DIFF",
       "label": "Point differential",
-      "value": "+45",
+      "value": "+71",
       "detail": "The cleanest 'are they actually this good?' check.",
       "direction": "up"
     },
     {
       "stat": "PPG",
       "label": "Scoring margin / game",
-      "value": "+4.1",
-      "detail": "21.8 scored, 17.7 allowed.",
+      "value": "+5.9",
+      "detail": "23.0 scored, 17.1 allowed.",
       "direction": "up"
     },
     {
       "stat": "3rd",
       "label": "Third down",
       "value": "40%",
-      "detail": "56-141",
+      "detail": "60-150",
       "direction": "flat"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "50%",
+      "value": "52%",
       "detail": "Touchdown rate inside the opponent 20.",
       "direction": "flat"
     },
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "-3",
+      "value": "-2",
       "detail": "Pass rush minus pass protection.",
       "direction": "down"
     },
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "30:57",
+      "value": "30:59",
       "detail": "Per game. Thirty minutes is a split clock.",
       "direction": "up"
     }
@@ -229,14 +229,14 @@
   "paths": {
     "division": {
       "title": "NFC West",
-      "value": "4.5 GB",
+      "value": "4 GB",
       "detail": "The 49ers lead at 11-1. The Seahawks are 2-2 inside the division. Win the West and the seed is automatic.",
       "in": false
     },
     "wildcard": {
       "title": "Wild card",
-      "value": "0.5 GB",
-      "detail": "The Rams hold the last berth at 7-5. Three wild cards get in after the four division winners.",
+      "value": "\u2014 GB",
+      "detail": "The Packers hold the last berth at 7-5. Three wild cards get in after the four division winners.",
       "in": false
     }
   },
@@ -309,7 +309,7 @@
       "ypg": 394.0,
       "yapg": 342.0,
       "to": 0,
-      "playoffPct": 98.62,
+      "playoffPct": 98.78,
       "powerRank": 4,
       "gb": "+3",
       "gbValue": -3.0,
@@ -345,8 +345,8 @@
       "ypg": 346.6,
       "yapg": 339.0,
       "to": -2,
-      "playoffPct": 76.26,
-      "powerRank": 18,
+      "playoffPct": 82.5,
+      "powerRank": 17,
       "gb": "+0.5",
       "gbValue": -0.5,
       "path": "East champ",
@@ -381,8 +381,8 @@
       "ypg": 380.1,
       "yapg": 376.3,
       "to": 5,
-      "playoffPct": 80.66,
-      "powerRank": 16,
+      "playoffPct": 79.36,
+      "powerRank": 15,
       "gb": "1",
       "gbValue": 1.0,
       "path": "South champ",
@@ -417,7 +417,7 @@
       "ypg": 413.6,
       "yapg": 357.3,
       "to": 4,
-      "playoffPct": 95.28,
+      "playoffPct": 94.4,
       "powerRank": 10,
       "gb": "+2",
       "gbValue": -2.0,
@@ -453,8 +453,8 @@
       "ypg": 313.8,
       "yapg": 313.1,
       "to": 8,
-      "playoffPct": 97.74,
-      "powerRank": 13,
+      "playoffPct": 97.68,
+      "powerRank": 12,
       "gb": "+2",
       "gbValue": -2.0,
       "path": "Wild card",
@@ -463,49 +463,13 @@
       "isCut": false
     },
     {
-      "abbr": "LAR",
-      "name": "Los Angeles Rams",
-      "nickname": "Rams",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-      "conference": "NFC",
-      "division": "NFC West",
-      "seed": 7,
-      "wins": 7,
-      "losses": 5,
-      "ties": 0,
-      "record": "7-5",
-      "pct": 0.583,
-      "pf": 284,
-      "pa": 217,
-      "diff": 67,
-      "ppg": 23.7,
-      "papg": 18.1,
-      "streak": "L1",
-      "divisionRecord": "1-2",
-      "conferenceRecord": "5-2",
-      "home": "3-4",
-      "road": "4-1",
-      "gr": 5,
-      "ypg": 384.1,
-      "yapg": 300.8,
-      "to": 1,
-      "playoffPct": 47.24,
-      "powerRank": 3,
-      "gb": "\u2014",
-      "gbValue": 0.0,
-      "path": "Wild card",
-      "inField": true,
-      "isFocus": false,
-      "isCut": true
-    },
-    {
       "abbr": "GB",
       "name": "Green Bay Packers",
       "nickname": "Packers",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
       "conference": "NFC",
       "division": "NFC North",
-      "seed": 8,
+      "seed": 7,
       "wins": 7,
       "losses": 5,
       "ties": 0,
@@ -525,14 +489,14 @@
       "ypg": 349.8,
       "yapg": 345.4,
       "to": 5,
-      "playoffPct": 21.88,
+      "playoffPct": 16.56,
       "powerRank": 22,
       "gb": "\u2014",
       "gbValue": 0.0,
-      "path": "Outside",
-      "inField": false,
+      "path": "Wild card",
+      "inField": true,
       "isFocus": false,
-      "isCut": false
+      "isCut": true
     },
     {
       "abbr": "SEA",
@@ -541,33 +505,69 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
       "conference": "NFC",
       "division": "NFC West",
-      "seed": 9,
-      "wins": 6,
+      "seed": 8,
+      "wins": 7,
       "losses": 5,
       "ties": 0,
-      "record": "6-5",
-      "pct": 0.545,
-      "pf": 240,
-      "pa": 195,
-      "diff": 45,
-      "ppg": 21.8,
-      "papg": 17.7,
-      "streak": "L1",
+      "record": "7-5",
+      "pct": 0.583,
+      "pf": 276,
+      "pa": 205,
+      "diff": 71,
+      "ppg": 23.0,
+      "papg": 17.1,
+      "streak": "W1",
       "divisionRecord": "2-2",
-      "conferenceRecord": "2-4",
-      "home": "4-2",
+      "conferenceRecord": "3-4",
+      "home": "5-2",
       "road": "2-3",
-      "gr": 6,
-      "ypg": 345.3,
-      "yapg": 259.5,
-      "to": -4,
-      "playoffPct": 37.46,
-      "powerRank": 7,
-      "gb": "0.5",
-      "gbValue": 0.5,
+      "gr": 5,
+      "ypg": 345.2,
+      "yapg": 262.0,
+      "to": -1,
+      "playoffPct": 51.46,
+      "powerRank": 5,
+      "gb": "\u2014",
+      "gbValue": 0.0,
       "path": "Outside",
       "inField": false,
       "isFocus": true,
+      "isCut": false
+    },
+    {
+      "abbr": "LAR",
+      "name": "Los Angeles Rams",
+      "nickname": "Rams",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+      "conference": "NFC",
+      "division": "NFC West",
+      "seed": 9,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "record": "7-5",
+      "pct": 0.583,
+      "pf": 284,
+      "pa": 217,
+      "diff": 67,
+      "ppg": 23.7,
+      "papg": 18.1,
+      "streak": "L1",
+      "divisionRecord": "1-2",
+      "conferenceRecord": "5-2",
+      "home": "3-4",
+      "road": "4-1",
+      "gr": 5,
+      "ypg": 384.1,
+      "yapg": 300.8,
+      "to": 1,
+      "playoffPct": 40.34,
+      "powerRank": 3,
+      "gb": "\u2014",
+      "gbValue": 0.0,
+      "path": "Outside",
+      "inField": false,
+      "isFocus": false,
       "isCut": false
     },
     {
@@ -597,8 +597,8 @@
       "ypg": 342.3,
       "yapg": 360.2,
       "to": 11,
-      "playoffPct": 8.76,
-      "powerRank": 19,
+      "playoffPct": 9.76,
+      "powerRank": 18,
       "gb": "1.5",
       "gbValue": 1.5,
       "path": "Outside",
@@ -615,28 +615,28 @@
       "division": "NFC East",
       "seed": 11,
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0,
-      "record": "5-7",
-      "pct": 0.417,
-      "pf": 375,
-      "pa": 351,
-      "diff": 24,
-      "ppg": 31.2,
-      "papg": 29.2,
-      "streak": "L1",
+      "record": "5-8",
+      "pct": 0.385,
+      "pf": 385,
+      "pa": 387,
+      "diff": -2,
+      "ppg": 29.6,
+      "papg": 29.8,
+      "streak": "L2",
       "divisionRecord": "2-2",
-      "conferenceRecord": "2-6",
+      "conferenceRecord": "2-7",
       "home": "2-5",
-      "road": "3-2",
-      "gr": 5,
-      "ypg": 389.5,
-      "yapg": 403.0,
-      "to": -2,
-      "playoffPct": 15.38,
-      "powerRank": 12,
-      "gb": "2",
-      "gbValue": 2.0,
+      "road": "3-3",
+      "gr": 4,
+      "ypg": 381.8,
+      "yapg": 398.5,
+      "to": -5,
+      "playoffPct": 7.1,
+      "powerRank": 19,
+      "gb": "2.5",
+      "gbValue": 2.5,
       "path": "Outside",
       "inField": false,
       "isFocus": false,
@@ -669,7 +669,7 @@
       "ypg": 335.2,
       "yapg": 324.5,
       "to": 6,
-      "playoffPct": 16.36,
+      "playoffPct": 17.02,
       "powerRank": 23,
       "gb": "3",
       "gbValue": 3.0,
@@ -705,7 +705,7 @@
       "ypg": 287.5,
       "yapg": 376.3,
       "to": -5,
-      "playoffPct": 0.96,
+      "playoffPct": 1.0,
       "powerRank": 20,
       "gb": "3",
       "gbValue": 3.0,
@@ -777,7 +777,7 @@
       "ypg": 336.8,
       "yapg": 362.6,
       "to": -15,
-      "playoffPct": 2.16,
+      "playoffPct": 2.48,
       "powerRank": 29,
       "gb": "4",
       "gbValue": 4.0,
@@ -813,7 +813,7 @@
       "ypg": 334.2,
       "yapg": 370.1,
       "to": -11,
-      "playoffPct": 1.24,
+      "playoffPct": 1.56,
       "powerRank": 27,
       "gb": "4",
       "gbValue": 4.0,
@@ -862,13 +862,50 @@
       "divisionCut": true
     },
     {
+      "abbr": "SEA",
+      "name": "Seattle Seahawks",
+      "nickname": "Seahawks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "conference": "NFC",
+      "division": "NFC West",
+      "seed": 8,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "record": "7-5",
+      "pct": 0.583,
+      "pf": 276,
+      "pa": 205,
+      "diff": 71,
+      "ppg": 23.0,
+      "papg": 17.1,
+      "streak": "W1",
+      "divisionRecord": "2-2",
+      "conferenceRecord": "3-4",
+      "home": "5-2",
+      "road": "2-3",
+      "gr": 5,
+      "ypg": 345.2,
+      "yapg": 262.0,
+      "to": -1,
+      "playoffPct": 51.46,
+      "powerRank": 5,
+      "gb": "4",
+      "gbValue": 4.0,
+      "path": "Outside",
+      "inField": false,
+      "isFocus": true,
+      "isCut": false,
+      "divisionCut": false
+    },
+    {
       "abbr": "LAR",
       "name": "Los Angeles Rams",
       "nickname": "Rams",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
       "conference": "NFC",
       "division": "NFC West",
-      "seed": 7,
+      "seed": 9,
       "wins": 7,
       "losses": 5,
       "ties": 0,
@@ -888,50 +925,13 @@
       "ypg": 384.1,
       "yapg": 300.8,
       "to": 1,
-      "playoffPct": 47.24,
+      "playoffPct": 40.34,
       "powerRank": 3,
       "gb": "4",
       "gbValue": 4.0,
-      "path": "Wild card",
-      "inField": true,
-      "isFocus": false,
-      "isCut": false,
-      "divisionCut": false
-    },
-    {
-      "abbr": "SEA",
-      "name": "Seattle Seahawks",
-      "nickname": "Seahawks",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-      "conference": "NFC",
-      "division": "NFC West",
-      "seed": 9,
-      "wins": 6,
-      "losses": 5,
-      "ties": 0,
-      "record": "6-5",
-      "pct": 0.545,
-      "pf": 240,
-      "pa": 195,
-      "diff": 45,
-      "ppg": 21.8,
-      "papg": 17.7,
-      "streak": "L1",
-      "divisionRecord": "2-2",
-      "conferenceRecord": "2-4",
-      "home": "4-2",
-      "road": "2-3",
-      "gr": 6,
-      "ypg": 345.3,
-      "yapg": 259.5,
-      "to": -4,
-      "playoffPct": 37.46,
-      "powerRank": 7,
-      "gb": "4.5",
-      "gbValue": 4.5,
       "path": "Outside",
       "inField": false,
-      "isFocus": true,
+      "isFocus": false,
       "isCut": false,
       "divisionCut": false
     },
@@ -1001,8 +1001,8 @@
       "ypg": 346.6,
       "yapg": 339.0,
       "to": -2,
-      "playoffPct": 76.26,
-      "powerRank": 18
+      "playoffPct": 82.5,
+      "powerRank": 17
     },
     {
       "abbr": "CHI",
@@ -1031,7 +1031,7 @@
       "ypg": 394.0,
       "yapg": 342.0,
       "to": 0,
-      "playoffPct": 98.62,
+      "playoffPct": 98.78,
       "powerRank": 4
     },
     {
@@ -1061,8 +1061,8 @@
       "ypg": 380.1,
       "yapg": 376.3,
       "to": 5,
-      "playoffPct": 80.66,
-      "powerRank": 16
+      "playoffPct": 79.36,
+      "powerRank": 15
     },
     {
       "abbr": "SF",
@@ -1128,13 +1128,43 @@
       "powerRank": 1
     },
     {
+      "abbr": "SEA",
+      "name": "Seattle Seahawks",
+      "nickname": "Seahawks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "conference": "NFC",
+      "division": "NFC West",
+      "seed": 8,
+      "wins": 7,
+      "losses": 5,
+      "ties": 0,
+      "record": "7-5",
+      "pct": 0.583,
+      "pf": 276,
+      "pa": 205,
+      "diff": 71,
+      "ppg": 23.0,
+      "papg": 17.1,
+      "streak": "W1",
+      "divisionRecord": "2-2",
+      "conferenceRecord": "3-4",
+      "home": "5-2",
+      "road": "2-3",
+      "gr": 5,
+      "ypg": 345.2,
+      "yapg": 262.0,
+      "to": -1,
+      "playoffPct": 51.46,
+      "powerRank": 5
+    },
+    {
       "abbr": "LAR",
       "name": "Los Angeles Rams",
       "nickname": "Rams",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
       "conference": "NFC",
       "division": "NFC West",
-      "seed": 7,
+      "seed": 9,
       "wins": 7,
       "losses": 5,
       "ties": 0,
@@ -1154,38 +1184,8 @@
       "ypg": 384.1,
       "yapg": 300.8,
       "to": 1,
-      "playoffPct": 47.24,
+      "playoffPct": 40.34,
       "powerRank": 3
-    },
-    {
-      "abbr": "SEA",
-      "name": "Seattle Seahawks",
-      "nickname": "Seahawks",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-      "conference": "NFC",
-      "division": "NFC West",
-      "seed": 9,
-      "wins": 6,
-      "losses": 5,
-      "ties": 0,
-      "record": "6-5",
-      "pct": 0.545,
-      "pf": 240,
-      "pa": 195,
-      "diff": 45,
-      "ppg": 21.8,
-      "papg": 17.7,
-      "streak": "L1",
-      "divisionRecord": "2-2",
-      "conferenceRecord": "2-4",
-      "home": "4-2",
-      "road": "2-3",
-      "gr": 6,
-      "ypg": 345.3,
-      "yapg": 259.5,
-      "to": -4,
-      "playoffPct": 37.46,
-      "powerRank": 7
     },
     {
       "abbr": "ARI",
@@ -1219,42 +1219,14 @@
     }
   ],
   "remaining": {
-    "games": 6,
-    "home": 3,
+    "games": 5,
+    "home": 2,
     "away": 3,
     "division": 2,
     "bye": 11,
-    "sos": 0.507
+    "sos": 0.525
   },
   "schedule": [
-    {
-      "id": "401873108",
-      "date": "2026-12-08T01:15Z",
-      "week": 13,
-      "isHome": true,
-      "opponent": {
-        "abbr": "DAL",
-        "name": "Dallas Cowboys",
-        "nickname": "Cowboys",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-        "record": "5-7",
-        "pct": 0.4166666666666667
-      },
-      "divisionGame": false,
-      "conferenceGame": true,
-      "venue": "Lumen Field",
-      "broadcast": "ESPN, ABC",
-      "detail": "12/7 - 8:15 PM EST",
-      "live": false,
-      "final": false,
-      "winPct": 58,
-      "homeAbbr": "SEA",
-      "awayAbbr": "DAL",
-      "homeScore": null,
-      "awayScore": null,
-      "usScore": null,
-      "themScore": null
-    },
     {
       "id": "401873121",
       "date": "2026-12-13T21:25Z",
@@ -1275,7 +1247,7 @@
       "detail": "12/13 - 4:25 PM EST",
       "live": false,
       "final": false,
-      "winPct": 60,
+      "winPct": 63,
       "homeAbbr": "SEA",
       "awayAbbr": "NYG",
       "homeScore": null,
@@ -1303,7 +1275,7 @@
       "detail": "12/19 - 5:00 PM EST",
       "live": false,
       "final": false,
-      "winPct": 65,
+      "winPct": 68,
       "homeAbbr": "PHI",
       "awayAbbr": "SEA",
       "homeScore": null,
@@ -1331,7 +1303,7 @@
       "detail": "12/25 - 8:15 PM EST",
       "live": false,
       "final": false,
-      "winPct": 50,
+      "winPct": 54,
       "homeAbbr": "SEA",
       "awayAbbr": "LAR",
       "homeScore": null,
@@ -1359,7 +1331,7 @@
       "detail": "1/3 - 1:00 PM EST",
       "live": false,
       "final": false,
-      "winPct": 56,
+      "winPct": 60,
       "homeAbbr": "CAR",
       "awayAbbr": "SEA",
       "homeScore": null,
@@ -1387,7 +1359,7 @@
       "detail": "TBD",
       "live": false,
       "final": false,
-      "winPct": 44,
+      "winPct": 48,
       "homeAbbr": "LAR",
       "awayAbbr": "SEA",
       "homeScore": null,
@@ -1397,17 +1369,6 @@
     }
   ],
   "rooting": [
-    {
-      "date": "2026-12-08T01:15Z",
-      "homeAbbr": "SEA",
-      "awayAbbr": "DAL",
-      "homeWinPct": 58,
-      "awayWinPct": 42,
-      "interest": "Seahawks game",
-      "tagClass": "jays",
-      "note": "The Seahawks are at home against the Cowboys.",
-      "live": false
-    },
     {
       "date": "2026-12-11T01:15Z",
       "homeAbbr": "NE",
@@ -1467,8 +1428,8 @@
       "date": "2026-12-13T21:25Z",
       "homeAbbr": "SEA",
       "awayAbbr": "NYG",
-      "homeWinPct": 60,
-      "awayWinPct": 40,
+      "homeWinPct": 63,
+      "awayWinPct": 37,
       "interest": "Seahawks game",
       "tagClass": "jays",
       "note": "The Seahawks are at home against the Giants.",
@@ -1483,6 +1444,17 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Rams loss helps the West race. A 49ers loss helps the West race.",
+      "live": false
+    },
+    {
+      "date": "2026-12-14T01:20Z",
+      "homeAbbr": "GB",
+      "awayAbbr": "BUF",
+      "homeWinPct": 39,
+      "awayWinPct": 61,
+      "interest": "Need a loss",
+      "tagClass": "need",
+      "note": "The Packers hold the No. 7 seed. A loss helps the cut line.",
       "live": false
     }
   ],
@@ -1805,13 +1777,42 @@
       "usScore": "17",
       "themScore": "20",
       "result": "L"
+    },
+    {
+      "id": "401873108",
+      "date": "2026-12-08T01:15Z",
+      "week": 13,
+      "isHome": true,
+      "opponent": {
+        "abbr": "DAL",
+        "name": "Dallas Cowboys",
+        "nickname": "Cowboys",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+        "record": "5-8",
+        "pct": 0.38461538461538464
+      },
+      "divisionGame": false,
+      "conferenceGame": true,
+      "venue": "Lumen Field",
+      "broadcast": "ESPN, ABC",
+      "detail": "Final",
+      "live": false,
+      "final": true,
+      "winPct": null,
+      "homeAbbr": "SEA",
+      "awayAbbr": "DAL",
+      "homeScore": "36",
+      "awayScore": "10",
+      "usScore": "36",
+      "themScore": "10",
+      "result": "W"
     }
   ],
   "recentBlurb": "The games already in the book.",
   "tiebreak": {
     "division": "2-2",
-    "conference": "2-4",
-    "diff": "+45",
+    "conference": "3-4",
+    "diff": "+71",
     "headToHead": "Head-to-head inside the West: W 31\u20137 @ ARI; L 29\u201332 vs SF; W 17\u20133 vs ARI; L 17\u201320 @ SF.",
     "detail": "If the West finishes level, the NFL starts with head-to-head, then division record, then common games, then conference record. Point differential is the eye test. It is not the first tiebreaker.",
     "elimination": 2,
@@ -1930,8 +1931,8 @@
         "position": "QB",
         "jersey": "14",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3912547.png",
-        "line": "146/238, 1689 YDS, 12 TD, 11 INT",
-        "value": "80.3",
+        "line": "156/252, 1826 YDS, 12 TD, 11 INT",
+        "value": "81.5",
         "statLabel": "RTG"
       }
     ],
@@ -1942,8 +1943,8 @@
         "position": "WR",
         "jersey": "11",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
-        "line": "86 REC, 1345 YDS, 11 TD",
-        "value": "1345",
+        "line": "88 REC, 1377 YDS, 11 TD",
+        "value": "1377",
         "statLabel": "YDS"
       },
       {
@@ -1952,18 +1953,8 @@
         "position": "RB",
         "jersey": "23",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4887558.png",
-        "line": "111 CAR, 403 YDS, 3 TD",
-        "value": "403",
-        "statLabel": "YDS"
-      },
-      {
-        "id": "2977187",
-        "name": "Cooper Kupp",
-        "position": "WR",
-        "jersey": "10",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2977187.png",
-        "line": "27 REC, 310 YDS, 4 TD",
-        "value": "310",
+        "line": "125 CAR, 490 YDS, 3 TD",
+        "value": "490",
         "statLabel": "YDS"
       },
       {
@@ -1972,8 +1963,18 @@
         "position": "RB",
         "jersey": "26",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4426385.png",
-        "line": "57 CAR, 252 YDS",
-        "value": "252",
+        "line": "80 CAR, 363 YDS, 2 TD",
+        "value": "363",
+        "statLabel": "YDS"
+      },
+      {
+        "id": "2977187",
+        "name": "Cooper Kupp",
+        "position": "WR",
+        "jersey": "10",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2977187.png",
+        "line": "28 REC, 322 YDS, 4 TD",
+        "value": "322",
         "statLabel": "YDS"
       },
       {
@@ -1982,8 +1983,8 @@
         "position": "TE",
         "jersey": "88",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4576297.png",
-        "line": "30 REC, 245 YDS, 1 TD",
-        "value": "245",
+        "line": "31 REC, 279 YDS, 1 TD",
+        "value": "279",
         "statLabel": "YDS"
       },
       {
@@ -2002,8 +2003,8 @@
         "position": "WR",
         "jersey": "22",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4032473.png",
-        "line": "17 REC, 171 YDS",
-        "value": "171",
+        "line": "19 REC, 193 YDS",
+        "value": "193",
         "statLabel": "YDS"
       },
       {
@@ -2024,8 +2025,8 @@
         "position": "LB",
         "jersey": "13",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4362851.png",
-        "line": "108 \u00b7 3 SACK",
-        "value": "108",
+        "line": "115",
+        "value": "115",
         "statLabel": "TKL"
       },
       {
@@ -2034,8 +2035,8 @@
         "position": "CB",
         "jersey": "21",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4575431.png",
-        "line": "64",
-        "value": "64",
+        "line": "68",
+        "value": "68",
         "statLabel": "TKL"
       },
       {
@@ -2044,8 +2045,8 @@
         "position": "LB",
         "jersey": "32",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428659.png",
-        "line": "57",
-        "value": "57",
+        "line": "62",
+        "value": "62",
         "statLabel": "TKL"
       },
       {
@@ -2054,8 +2055,8 @@
         "position": "S",
         "jersey": "20",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4046675.png",
-        "line": "51 \u00b7 2 INT",
-        "value": "51",
+        "line": "54 \u00b7 2 INT",
+        "value": "54",
         "statLabel": "TKL"
       },
       {
@@ -2064,8 +2065,8 @@
         "position": "CB",
         "jersey": "29",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4372020.png",
-        "line": "45 \u00b7 2 INT",
-        "value": "45",
+        "line": "50 \u00b7 2 INT",
+        "value": "50",
         "statLabel": "TKL"
       },
       {
@@ -2074,9 +2075,19 @@
         "position": "S",
         "jersey": "3",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869523.png",
-        "line": "44",
-        "value": "44",
+        "line": "48",
+        "value": "48",
         "statLabel": "TKL"
+      },
+      {
+        "id": "4570040",
+        "name": "Byron Murphy II",
+        "position": "DT",
+        "jersey": "91",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4570040.png",
+        "line": "6",
+        "value": "6",
+        "statLabel": "SACK"
       },
       {
         "id": "4567226",
@@ -2087,18 +2098,8 @@
         "line": "5",
         "value": "5",
         "statLabel": "SACK"
-      },
-      {
-        "id": "4570040",
-        "name": "Byron Murphy II",
-        "position": "DT",
-        "jersey": "91",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4570040.png",
-        "line": "5",
-        "value": "5",
-        "statLabel": "SACK"
       }
     ]
   },
-  "qbRating": 92.9
+  "qbRating": 93.3
 }
