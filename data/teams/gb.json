@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
+  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "GB",
@@ -1826,8 +1826,38 @@
       "detail": ""
     },
     {
-      "name": "Kevin Zeitler",
-      "position": "G",
+      "name": "Matthew Golden",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Josh Jacobs",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Skyy Moore",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Christian Watson",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Micah Parsons",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Lukas Van Ness",
+      "position": "DE",
       "status": "Questionable",
       "detail": ""
     },

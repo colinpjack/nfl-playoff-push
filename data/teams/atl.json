@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
+  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1820,6 +1820,12 @@
   },
   "injuries": [
     {
+      "name": "Zachariah Branch",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Beaux Collins",
       "position": "WR",
       "status": "Questionable",
@@ -1832,15 +1838,9 @@
       "detail": ""
     },
     {
-      "name": "Austin Hooper",
+      "name": "Kyle Pitts Sr.",
       "position": "TE",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Michael Penix Jr.",
-      "position": "QB",
-      "status": "Out",
       "detail": ""
     },
     {
@@ -1852,6 +1852,24 @@
     {
       "name": "Sydney Brown",
       "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Gervon Dexter Sr.",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DeMarcco Hellams",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "LaCale London",
+      "position": "DE",
       "status": "Questionable",
       "detail": ""
     },
@@ -1901,6 +1919,12 @@
       "name": "Storm Norton",
       "position": "OT",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Michael Penix Jr.",
+      "position": "QB",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
+  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "WSH",
@@ -1820,6 +1820,12 @@
   },
   "injuries": [
     {
+      "name": "Sam Cosmi",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jayden Daniels",
       "position": "QB",
       "status": "Questionable",
@@ -1838,6 +1844,12 @@
       "detail": ""
     },
     {
+      "name": "Lucas Patrick",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Antonio Williams",
       "position": "WR",
       "status": "Out",
@@ -1847,6 +1859,18 @@
       "name": "Javontae Jean-Baptiste",
       "position": "LB",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Frankie Luvu",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jordan Magee",
+      "position": "LB",
+      "status": "Questionable",
       "detail": ""
     },
     {

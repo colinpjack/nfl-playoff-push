@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
+  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1826,13 +1826,67 @@
       "detail": ""
     },
     {
+      "name": "Drew Kendall",
+      "position": "C",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jordan Mailata",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Elijah Moore",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DeVonta Smith",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jihaad Campbell",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Marcus Epps",
       "position": "S",
       "status": "Questionable",
       "detail": ""
     },
     {
+      "name": "Jalyx Hunt",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jonathan Jones",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Quinyon Mitchell",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Kenny Moore II",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Kelee Ringo",
       "position": "CB",
       "status": "Questionable",
       "detail": ""
@@ -1846,6 +1900,12 @@
     {
       "name": "Riq Woolen",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Byron Young",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
@@ -1864,7 +1924,7 @@
     {
       "name": "Tariq Castro-Fields",
       "position": "CB",
-      "status": "Questionable",
+      "status": "IR",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
+  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -1820,51 +1820,9 @@
   },
   "injuries": [
     {
-      "name": "DeMario Douglas",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Reggie Gilliam",
-      "position": "FB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Drake Maye",
       "position": "QB",
       "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Morgan Moses",
-      "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Christian Barmore",
-      "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Carlton Davis III",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Christian Elliss",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Charles Woods",
-      "position": "CB",
-      "status": "Questionable",
       "detail": ""
     },
     {

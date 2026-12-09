@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
+  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CAR",
@@ -1819,6 +1819,30 @@
     "elimRival": "TB"
   },
   "injuries": [
+    {
+      "name": "Robert Hunt",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Damien Lewis",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Darren Waller",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Patrick Jones II",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
     {
       "name": "Chris Brazzell II",
       "position": "WR",

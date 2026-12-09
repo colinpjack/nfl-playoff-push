@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
+  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -1820,20 +1820,8 @@
   },
   "injuries": [
     {
-      "name": "Terrel Bernard",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Greg Rousseau",
       "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "T.J. Sanders",
-      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
