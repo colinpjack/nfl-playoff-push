@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:28:39.702786-05:00",
+  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DAL",
@@ -1827,6 +1827,12 @@
       "detail": ""
     },
     {
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jonathan Mingo",
       "position": "WR",
       "status": "Out",
@@ -1836,6 +1842,12 @@
       "name": "KaVontae Turpin",
       "position": "WR",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Javonte Williams",
+      "position": "RB",
+      "status": "Questionable",
       "detail": ""
     },
     {

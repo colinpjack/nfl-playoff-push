@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:28:39.702786-05:00",
+  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SF",
@@ -1832,12 +1832,6 @@
       "detail": ""
     },
     {
-      "name": "Malik Mustapha",
-      "position": "S",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
       "name": "C.J. West",
       "position": "DT",
       "status": "Out",
@@ -1894,6 +1888,12 @@
     {
       "name": "Colton McKivitz",
       "position": "OT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Malik Mustapha",
+      "position": "S",
       "status": "Injured Reserve",
       "detail": ""
     },

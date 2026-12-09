@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:28:39.702786-05:00",
+  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAR",
@@ -1850,12 +1850,6 @@
       "detail": ""
     },
     {
-      "name": "Ethan Evans",
-      "position": "P",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
       "name": "Davante Adams",
       "position": "WR",
       "status": "Injured Reserve",
@@ -1876,6 +1870,12 @@
     {
       "name": "Dean Connors",
       "position": "RB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Ethan Evans",
+      "position": "P",
       "status": "Injured Reserve",
       "detail": ""
     },

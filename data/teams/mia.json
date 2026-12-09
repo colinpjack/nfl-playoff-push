@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:28:39.702786-05:00",
+  "generatedAt": "2026-12-09T02:53:40.130980-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1832,12 +1832,6 @@
       "detail": ""
     },
     {
-      "name": "Seydou Traore",
-      "position": "TE",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
       "name": "Jared Wayne",
       "position": "WR",
       "status": "Questionable",
@@ -1853,24 +1847,6 @@
       "name": "Willie Gay Jr.",
       "position": "LB",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Chris Johnson",
-      "position": "CB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Rodney McGraw",
-      "position": "DE",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Bradley Pinion",
-      "position": "P",
-      "status": "Injured Reserve",
       "detail": ""
     },
     {
@@ -1892,8 +1868,20 @@
       "detail": ""
     },
     {
+      "name": "Chris Johnson",
+      "position": "CB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
       "name": "Rene Konga",
       "position": "DT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Rodney McGraw",
+      "position": "DE",
       "status": "Injured Reserve",
       "detail": ""
     },
@@ -1910,8 +1898,20 @@
       "detail": ""
     },
     {
+      "name": "Bradley Pinion",
+      "position": "P",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
       "name": "Zach Sieler",
       "position": "DT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Seydou Traore",
+      "position": "TE",
       "status": "Injured Reserve",
       "detail": ""
     },
