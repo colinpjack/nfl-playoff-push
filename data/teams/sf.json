@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
+  "generatedAt": "2026-12-10T06:31:30.545601-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SF",
@@ -1840,6 +1840,18 @@
     {
       "name": "Deebo Samuel Sr.",
       "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Siran Neal",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Upton Stout",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },

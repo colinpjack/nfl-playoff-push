@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
+  "generatedAt": "2026-12-10T06:31:30.545601-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1834,7 +1834,7 @@
     {
       "name": "Aireontae Ersery",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {
@@ -2083,8 +2083,8 @@
         "position": "S",
         "jersey": "6",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243956.png",
-        "line": "66 \u00b7 1 INT",
-        "value": "66",
+        "line": "67 \u00b7 1 INT",
+        "value": "67",
         "statLabel": "TKL"
       },
       {

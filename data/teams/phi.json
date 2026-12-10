@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
+  "generatedAt": "2026-12-10T06:31:30.545601-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1919,12 +1919,6 @@
       "name": "Tank Bigsby",
       "position": "RB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Tariq Castro-Fields",
-      "position": "CB",
-      "status": "IR",
       "detail": ""
     },
     {

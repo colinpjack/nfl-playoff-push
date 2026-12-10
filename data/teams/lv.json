@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:22:51.798216-05:00",
+  "generatedAt": "2026-12-10T06:31:30.545601-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LV",
@@ -1826,26 +1826,8 @@
       "detail": ""
     },
     {
-      "name": "Ian Thomas",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Adam Butler",
-      "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Maxx Crosby",
       "position": "DE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Tonka Hemingway",
-      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
@@ -1858,12 +1840,6 @@
     {
       "name": "Jermod McCoy",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "JJ Pegues",
-      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
