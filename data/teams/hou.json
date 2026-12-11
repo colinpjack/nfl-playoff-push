@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T06:31:30.545601-05:00",
+  "generatedAt": "2026-12-10T23:42:42.068931-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -41,7 +41,7 @@
   "ticker": [
     "HOU 5-7",
     "AFC NO. 9",
-    "POWER NO. 8",
+    "POWER NO. 9",
     "L1",
     "POINT DIFF +37",
     "3 GB OF JAX IN THE SOUTH",
@@ -66,7 +66,7 @@
     },
     {
       "label": "Power rank",
-      "value": "No. 8"
+      "value": "No. 9"
     },
     {
       "label": "Streak",
@@ -89,7 +89,7 @@
     "primary": {
       "label": "Games back of the cut line",
       "value": "2",
-      "sub": "of the No. 7 seed \u00b7 NE 7-5",
+      "sub": "of the No. 7 seed \u00b7 CLE 7-5",
       "heatLabel": "Season left",
       "heat": 29,
       "heatText": "5 left"
@@ -102,11 +102,11 @@
     }
   },
   "playoffOdds": {
-    "percent": 9.2,
+    "percent": 10.88,
     "sims": 5000,
-    "note": "Division title in 3.4% of sims, wild card in 5.8%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 3.38,
-    "wildcardPercent": 5.82
+    "note": "Division title in 3.6% of sims, wild card in 7.3%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "divisionPercent": 3.62,
+    "wildcardPercent": 7.26
   },
   "kpis": [
     {
@@ -236,7 +236,7 @@
     "wildcard": {
       "title": "Wild card",
       "value": "2 GB",
-      "detail": "The Patriots hold the last berth at 7-5. Three wild cards get in after the four division winners.",
+      "detail": "The Browns hold the last berth at 7-5. Three wild cards get in after the four division winners.",
       "in": false
     }
   },
@@ -274,7 +274,7 @@
       "yapg": 333.5,
       "to": -4,
       "playoffPct": 99.94,
-      "powerRank": 6,
+      "powerRank": 7,
       "gb": "+3",
       "gbValue": -3.0,
       "path": "East champ",
@@ -309,8 +309,8 @@
       "ypg": 296.5,
       "yapg": 354.2,
       "to": 3,
-      "playoffPct": 97.36,
-      "powerRank": 9,
+      "playoffPct": 97.84,
+      "powerRank": 10,
       "gb": "+2",
       "gbValue": -2.0,
       "path": "West champ",
@@ -345,8 +345,8 @@
       "ypg": 361.9,
       "yapg": 325.4,
       "to": 4,
-      "playoffPct": 97.64,
-      "powerRank": 11,
+      "playoffPct": 97.86,
+      "powerRank": 13,
       "gb": "+1",
       "gbValue": -1.0,
       "path": "South champ",
@@ -381,8 +381,8 @@
       "ypg": 330.8,
       "yapg": 322.0,
       "to": 8,
-      "playoffPct": 86.12,
-      "powerRank": 7,
+      "playoffPct": 89.52,
+      "powerRank": 8,
       "gb": "+1",
       "gbValue": -1.0,
       "path": "North champ",
@@ -417,7 +417,7 @@
       "ypg": 391.5,
       "yapg": 305.8,
       "to": 6,
-      "playoffPct": 99.4,
+      "playoffPct": 99.48,
       "powerRank": 2,
       "gb": "+2",
       "gbValue": -2.0,
@@ -453,8 +453,8 @@
       "ypg": 378.8,
       "yapg": 366.0,
       "to": 2,
-      "playoffPct": 89.74,
-      "powerRank": 14,
+      "playoffPct": 91.5,
+      "powerRank": 15,
       "gb": "+1",
       "gbValue": -1.0,
       "path": "Wild card",
@@ -463,49 +463,13 @@
       "isCut": false
     },
     {
-      "abbr": "NE",
-      "name": "New England Patriots",
-      "nickname": "Patriots",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-      "conference": "AFC",
-      "division": "AFC East",
-      "seed": 7,
-      "wins": 7,
-      "losses": 5,
-      "ties": 0,
-      "record": "7-5",
-      "pct": 0.583,
-      "pf": 282,
-      "pa": 276,
-      "diff": 6,
-      "ppg": 23.5,
-      "papg": 23.0,
-      "streak": "W2",
-      "divisionRecord": "4-0",
-      "conferenceRecord": "7-1",
-      "home": "4-1",
-      "road": "3-4",
-      "gr": 5,
-      "ypg": 363.5,
-      "yapg": 358.4,
-      "to": -7,
-      "playoffPct": 68.18,
-      "powerRank": 16,
-      "gb": "\u2014",
-      "gbValue": 0.0,
-      "path": "Wild card",
-      "inField": true,
-      "isFocus": false,
-      "isCut": true
-    },
-    {
       "abbr": "CLE",
       "name": "Cleveland Browns",
       "nickname": "Browns",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
       "conference": "AFC",
       "division": "AFC North",
-      "seed": 8,
+      "seed": 7,
       "wins": 7,
       "losses": 5,
       "ties": 0,
@@ -525,10 +489,46 @@
       "ypg": 343.2,
       "yapg": 341.1,
       "to": 1,
-      "playoffPct": 49.5,
-      "powerRank": 13,
+      "playoffPct": 53.36,
+      "powerRank": 14,
       "gb": "\u2014",
       "gbValue": 0.0,
+      "path": "Wild card",
+      "inField": true,
+      "isFocus": false,
+      "isCut": true
+    },
+    {
+      "abbr": "NE",
+      "name": "New England Patriots",
+      "nickname": "Patriots",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "conference": "AFC",
+      "division": "AFC East",
+      "seed": 8,
+      "wins": 7,
+      "losses": 6,
+      "ties": 0,
+      "record": "7-6",
+      "pct": 0.538,
+      "pf": 291,
+      "pa": 286,
+      "diff": 5,
+      "ppg": 22.4,
+      "papg": 22.0,
+      "streak": "L1",
+      "divisionRecord": "4-0",
+      "conferenceRecord": "7-1",
+      "home": "4-2",
+      "road": "3-4",
+      "gr": 4,
+      "ypg": 363.5,
+      "yapg": 358.4,
+      "to": -7,
+      "playoffPct": 55.52,
+      "powerRank": 12,
+      "gb": "0.5",
+      "gbValue": 0.5,
       "path": "Outside",
       "inField": false,
       "isFocus": false,
@@ -561,8 +561,8 @@
       "ypg": 361.0,
       "yapg": 350.2,
       "to": 4,
-      "playoffPct": 9.2,
-      "powerRank": 8,
+      "playoffPct": 10.88,
+      "powerRank": 9,
       "gb": "2",
       "gbValue": 2.0,
       "path": "Outside",
@@ -597,7 +597,7 @@
       "ypg": 325.7,
       "yapg": 391.2,
       "to": 4,
-      "playoffPct": 2.64,
+      "playoffPct": 3.62,
       "powerRank": 25,
       "gb": "2",
       "gbValue": 2.0,
@@ -633,7 +633,7 @@
       "ypg": 339.8,
       "yapg": 336.8,
       "to": 4,
-      "playoffPct": 0.14,
+      "playoffPct": 0.08,
       "powerRank": 21,
       "gb": "3",
       "gbValue": 3.0,
@@ -669,7 +669,7 @@
       "ypg": 354.2,
       "yapg": 348.9,
       "to": -7,
-      "playoffPct": 0.14,
+      "playoffPct": 0.4,
       "powerRank": 24,
       "gb": "3",
       "gbValue": 3.0,
@@ -851,8 +851,8 @@
       "ypg": 361.9,
       "yapg": 325.4,
       "to": 4,
-      "playoffPct": 97.64,
-      "powerRank": 11,
+      "playoffPct": 97.86,
+      "powerRank": 13,
       "gb": "\u2014",
       "gbValue": 0.0,
       "path": "South champ",
@@ -888,8 +888,8 @@
       "ypg": 361.0,
       "yapg": 350.2,
       "to": 4,
-      "playoffPct": 9.2,
-      "powerRank": 8,
+      "playoffPct": 10.88,
+      "powerRank": 9,
       "gb": "3",
       "gbValue": 3.0,
       "path": "Outside",
@@ -1002,7 +1002,7 @@
       "yapg": 333.5,
       "to": -4,
       "playoffPct": 99.94,
-      "powerRank": 6
+      "powerRank": 7
     },
     {
       "abbr": "PIT",
@@ -1031,8 +1031,8 @@
       "ypg": 330.8,
       "yapg": 322.0,
       "to": 8,
-      "playoffPct": 86.12,
-      "powerRank": 7
+      "playoffPct": 89.52,
+      "powerRank": 8
     },
     {
       "abbr": "JAX",
@@ -1061,8 +1061,8 @@
       "ypg": 361.9,
       "yapg": 325.4,
       "to": 4,
-      "playoffPct": 97.64,
-      "powerRank": 11
+      "playoffPct": 97.86,
+      "powerRank": 13
     },
     {
       "abbr": "DEN",
@@ -1091,8 +1091,8 @@
       "ypg": 296.5,
       "yapg": 354.2,
       "to": 3,
-      "playoffPct": 97.36,
-      "powerRank": 9
+      "playoffPct": 97.84,
+      "powerRank": 10
     }
   ],
   "compareTitle": "AFC South",
@@ -1124,8 +1124,8 @@
       "ypg": 361.9,
       "yapg": 325.4,
       "to": 4,
-      "playoffPct": 97.64,
-      "powerRank": 11
+      "playoffPct": 97.86,
+      "powerRank": 13
     },
     {
       "abbr": "HOU",
@@ -1154,8 +1154,8 @@
       "ypg": 361.0,
       "yapg": 350.2,
       "to": 4,
-      "playoffPct": 9.2,
-      "powerRank": 8
+      "playoffPct": 10.88,
+      "powerRank": 9
     },
     {
       "abbr": "IND",
@@ -1370,17 +1370,6 @@
   ],
   "rooting": [
     {
-      "date": "2026-12-11T01:15Z",
-      "homeAbbr": "NE",
-      "awayAbbr": "MIN",
-      "homeWinPct": 45,
-      "awayWinPct": 55,
-      "interest": "Need a loss",
-      "tagClass": "need",
-      "note": "The Patriots hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
-    },
-    {
       "date": "2026-12-13T18:00Z",
       "homeAbbr": "WSH",
       "awayAbbr": "HOU",
@@ -1419,9 +1408,9 @@
       "awayAbbr": "ATL",
       "homeWinPct": 62,
       "awayWinPct": 38,
-      "interest": "AFC game",
-      "tagClass": "race",
-      "note": "Two clubs still in the AFC picture.",
+      "interest": "Need a loss",
+      "tagClass": "need",
+      "note": "The Browns hold the No. 7 seed. A loss helps the cut line.",
       "live": false
     },
     {
@@ -1455,6 +1444,17 @@
       "interest": "AFC game",
       "tagClass": "race",
       "note": "Two clubs still in the AFC picture.",
+      "live": false
+    },
+    {
+      "date": "2026-12-14T01:20Z",
+      "homeAbbr": "GB",
+      "awayAbbr": "BUF",
+      "homeWinPct": 39,
+      "awayWinPct": 61,
+      "interest": "Need a loss",
+      "tagClass": "need",
+      "note": "The Bills hold the No. 1 seed. A loss helps the cut line.",
       "live": false
     }
   ],
@@ -1828,7 +1828,7 @@
     {
       "name": "Trent Brown",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {
@@ -1858,6 +1858,12 @@
     {
       "name": "Danielle Hunter",
       "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Kayden McDonald",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
