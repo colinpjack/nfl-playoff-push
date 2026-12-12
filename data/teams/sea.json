@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:53:03.394346-05:00",
+  "generatedAt": "2026-12-12T06:49:04.452794-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -1820,15 +1820,9 @@
   },
   "injuries": [
     {
-      "name": "Irv Charles",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Abraham Lucas",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1844,20 +1838,20 @@
       "detail": ""
     },
     {
-      "name": "Ernest Jones IV",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Nehemiah Pritchett",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Jarran Reed",
       "position": "DT",
+      "status": "Doubtful",
+      "detail": ""
+    },
+    {
+      "name": "Michael Dickson",
+      "position": "P",
       "status": "Questionable",
       "detail": ""
     },

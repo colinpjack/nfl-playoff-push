@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:53:03.394346-05:00",
+  "generatedAt": "2026-12-12T06:49:04.452794-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAR",
@@ -1820,18 +1820,6 @@
   },
   "injuries": [
     {
-      "name": "Kyren Williams",
-      "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Emmanuel Forbes Jr.",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Myles Garrett",
       "position": "DE",
       "status": "Questionable",
@@ -1840,7 +1828,13 @@
     {
       "name": "Omar Speights",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Josh Wallace",
+      "position": "CB",
+      "status": "Doubtful",
       "detail": ""
     },
     {

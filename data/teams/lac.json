@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:53:03.394346-05:00",
+  "generatedAt": "2026-12-12T06:49:04.452794-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAC",
@@ -1832,26 +1832,8 @@
       "detail": ""
     },
     {
-      "name": "Derius Davis",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Tre' Harris",
       "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "David Njoku",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Logan Taylor",
-      "position": "G",
       "status": "Questionable",
       "detail": ""
     },
@@ -1862,27 +1844,15 @@
       "detail": ""
     },
     {
-      "name": "Bud Dupree",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Daiyan Henley",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Rodney Shelley",
       "position": "CB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Teair Tart",
-      "position": "DT",
-      "status": "Questionable",
       "detail": ""
     },
     {

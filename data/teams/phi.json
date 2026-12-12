@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:53:03.394346-05:00",
+  "generatedAt": "2026-12-12T06:49:04.452794-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1820,45 +1820,15 @@
   },
   "injuries": [
     {
-      "name": "Landon Dickerson",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Dallas Goedert",
       "position": "TE",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "Drew Kendall",
-      "position": "C",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jihaad Campbell",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Marcus Epps",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Jonathan Jones",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Quinyon Mitchell",
-      "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1870,25 +1840,19 @@
     {
       "name": "Kelee Ringo",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Jeremiah Trotter Jr.",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Riq Woolen",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Byron Young",
-      "position": "DT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

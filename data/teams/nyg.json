@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:53:03.394346-05:00",
+  "generatedAt": "2026-12-12T06:49:04.452794-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1820,30 +1820,6 @@
   },
   "injuries": [
     {
-      "name": "Jermaine Eluemunor",
-      "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Abdul Carter",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Colton Hood",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Tyler Nubin",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Paulson Adebo",
       "position": "CB",
       "status": "IR",
@@ -1949,6 +1925,12 @@
       "name": "Tyrone Tracy Jr.",
       "position": "RB",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Charlie Jones",
+      "position": "WR",
+      "status": "Out",
       "detail": ""
     },
     {
