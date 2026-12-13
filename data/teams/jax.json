@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:49:04.452794-05:00",
+  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1820,45 +1820,15 @@
   },
   "injuries": [
     {
-      "name": "Jakobi Meyers",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Quintin Morris",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Bhayshul Tuten",
       "position": "RB",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Cole Van Lanen",
-      "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Parker Washington",
       "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Dennis Gardeck",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Antonio Johnson",
-      "position": "S",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

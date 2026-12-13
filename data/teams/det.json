@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:49:04.452794-05:00",
+  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DET",
@@ -1820,6 +1820,12 @@
   },
   "injuries": [
     {
+      "name": "DeAndre Carter",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jahmyr Gibbs",
       "position": "RB",
       "status": "Questionable",
@@ -1832,15 +1838,9 @@
       "detail": ""
     },
     {
-      "name": "Penei Sewell",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Joe Bachie",
-      "position": "LB",
-      "status": "Out",
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1865,6 +1865,12 @@
       "name": "Ennis Rakestraw Jr.",
       "position": "CB",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Joe Bachie",
+      "position": "LB",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
@@ -1928,12 +1934,6 @@
       "detail": ""
     },
     {
-      "name": "Isiah Pacheco",
-      "position": "RB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
       "name": "Malcolm Rodriguez",
       "position": "LB",
       "status": "Injured Reserve",
@@ -1942,6 +1942,12 @@
     {
       "name": "Jimmy Rolder",
       "position": "LB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Penei Sewell",
+      "position": "OT",
       "status": "Injured Reserve",
       "detail": ""
     },

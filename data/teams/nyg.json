@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:49:04.452794-05:00",
+  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1820,6 +1820,12 @@
   },
   "injuries": [
     {
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Paulson Adebo",
       "position": "CB",
       "status": "IR",
@@ -1919,12 +1925,6 @@
       "name": "Tavierre Thomas",
       "position": "S",
       "status": "IR",
-      "detail": ""
-    },
-    {
-      "name": "Tyrone Tracy Jr.",
-      "position": "RB",
-      "status": "Injured Reserve",
       "detail": ""
     },
     {

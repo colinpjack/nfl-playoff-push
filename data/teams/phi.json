@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:49:04.452794-05:00",
+  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1820,6 +1820,12 @@
   },
   "injuries": [
     {
+      "name": "Tank Bigsby",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Dallas Goedert",
       "position": "TE",
       "status": "Out",
@@ -1858,12 +1864,6 @@
     {
       "name": "Zack Baun",
       "position": "LB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Tank Bigsby",
-      "position": "RB",
       "status": "Injured Reserve",
       "detail": ""
     },

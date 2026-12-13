@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:49:04.452794-05:00",
+  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "GB",
@@ -1832,6 +1832,12 @@
       "detail": ""
     },
     {
+      "name": "Jacob Monk",
+      "position": "C",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Skyy Moore",
       "position": "WR",
       "status": "Out",
@@ -1840,6 +1846,12 @@
     {
       "name": "Sean Rhyan",
       "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jonathan Ford",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
@@ -1868,20 +1880,8 @@
       "detail": ""
     },
     {
-      "name": "Jonathan Ford",
-      "position": "DT",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
       "name": "Javon Hargrave",
       "position": "DT",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Jacob Monk",
-      "position": "C",
       "status": "Injured Reserve",
       "detail": ""
     },
