@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
+  "generatedAt": "2026-12-13T14:28:15.502121-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAC",
@@ -1378,7 +1378,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Broncos loss helps the West race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1389,7 +1389,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Chiefs loss helps the West race. The Bengals hold the No. 6 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1400,7 +1400,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Browns hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1411,7 +1411,7 @@
       "interest": "AFC game",
       "tagClass": "race",
       "note": "Two clubs still in the AFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T21:05Z",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
+  "generatedAt": "2026-12-13T14:28:15.502121-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TEN",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Ford Field",
       "broadcast": "Fox",
-      "detail": "12/13 - 1:00 PM EST",
-      "live": false,
+      "detail": "0:57 - 2nd",
+      "live": true,
       "final": false,
       "winPct": 23,
       "homeAbbr": "DET",
@@ -1378,7 +1378,7 @@
       "interest": "Titans game",
       "tagClass": "jays",
       "note": "The Titans are on the road against the Lions.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1389,7 +1389,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Texans loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1400,7 +1400,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Colts loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1411,7 +1411,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Browns hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1422,7 +1422,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Broncos hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1433,7 +1433,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Chiefs hold the No. 5 seed. A loss helps the cut line. The Bengals hold the No. 6 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T21:05Z",
@@ -1820,6 +1820,12 @@
   },
   "injuries": [
     {
+      "name": "Garrett Dellinger",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Chimere Dike",
       "position": "WR",
       "status": "Injured Reserve",
@@ -1832,15 +1838,15 @@
       "detail": ""
     },
     {
-      "name": "Chandler Zavala",
-      "position": "G",
-      "status": "Questionable",
+      "name": "Erick Hallett II",
+      "position": "S",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "John Franklin-Myers",
-      "position": "DE",
-      "status": "Questionable",
+      "name": "Jaylon Jones",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1850,9 +1856,15 @@
       "detail": ""
     },
     {
-      "name": "Micah Robinson",
+      "name": "Dorian Mausi",
+      "position": "LB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Corey Thornton",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

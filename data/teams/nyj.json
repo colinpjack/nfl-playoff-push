@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
+  "generatedAt": "2026-12-13T14:28:15.502121-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYJ",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "MetLife Stadium",
       "broadcast": "CBS",
-      "detail": "12/13 - 1:00 PM EST",
-      "live": false,
+      "detail": "0:31 - 2nd",
+      "live": true,
       "final": false,
       "winPct": 41,
       "homeAbbr": "NYJ",
@@ -1378,7 +1378,7 @@
       "interest": "Jets game",
       "tagClass": "jays",
       "note": "The Jets are at home against the Broncos.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1389,7 +1389,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Dolphins loss helps the East race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1400,7 +1400,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Browns hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1411,7 +1411,7 @@
       "interest": "AFC game",
       "tagClass": "race",
       "note": "Two clubs still in the AFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1422,7 +1422,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Chiefs hold the No. 5 seed. A loss helps the cut line. The Bengals hold the No. 6 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T21:05Z",
@@ -1826,21 +1826,39 @@
       "detail": ""
     },
     {
+      "name": "Tim Patrick",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jelani Woods",
+      "position": "TE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jarvis Brownlee Jr.",
+      "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jack Heflin",
+      "position": "DT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Kiko Mauigoa",
       "position": "LB",
       "status": "Injured Reserve",
       "detail": ""
     },
     {
-      "name": "Malachi Moore",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jamien Sherwood",
+      "name": "Trevin Wallace",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

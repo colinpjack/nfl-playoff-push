@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
+  "generatedAt": "2026-12-13T14:28:15.502121-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BAL",
@@ -1244,16 +1244,16 @@
       "conferenceGame": false,
       "venue": "M&T Bank Stadium",
       "broadcast": "Fox",
-      "detail": "12/13 - 1:00 PM EST",
-      "live": false,
+      "detail": "Halftime",
+      "live": true,
       "final": false,
       "winPct": 45,
       "homeAbbr": "BAL",
       "awayAbbr": "TB",
-      "homeScore": null,
-      "awayScore": null,
-      "usScore": null,
-      "themScore": null
+      "homeScore": "16",
+      "awayScore": "14",
+      "usScore": "16",
+      "themScore": "14"
     },
     {
       "id": "401873128",
@@ -1378,7 +1378,7 @@
       "interest": "Ravens game",
       "tagClass": "jays",
       "note": "The Ravens are at home against the Buccaneers.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1389,7 +1389,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Browns loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1400,7 +1400,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Chiefs hold the No. 5 seed. A loss helps the cut line. A Bengals loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1411,7 +1411,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Broncos hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1422,7 +1422,7 @@
       "interest": "AFC game",
       "tagClass": "race",
       "note": "Two clubs still in the AFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T21:05Z",
@@ -1822,7 +1822,7 @@
     {
       "name": "Rashod Bateman",
       "position": "WR",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1834,7 +1834,7 @@
     {
       "name": "Olaivavega Ioane",
       "position": "G",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1850,6 +1850,12 @@
       "detail": ""
     },
     {
+      "name": "Adam Randall",
+      "position": "RB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Trey Hendrickson",
       "position": "LB",
       "status": "Out",
@@ -1859,6 +1865,24 @@
       "name": "Adisa Isaac",
       "position": "LB",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "John Jenkins",
+      "position": "DT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Aeneas Peebles",
+      "position": "DT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Chandler Rivers",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     },
     {

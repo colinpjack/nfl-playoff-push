@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
+  "generatedAt": "2026-12-13T14:28:15.502121-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CLE",
@@ -1244,16 +1244,16 @@
       "conferenceGame": false,
       "venue": "Huntington Bank Field",
       "broadcast": "CBS",
-      "detail": "12/13 - 1:00 PM EST",
-      "live": false,
+      "detail": "Halftime",
+      "live": true,
       "final": false,
       "winPct": 62,
       "homeAbbr": "CLE",
       "awayAbbr": "ATL",
-      "homeScore": null,
-      "awayScore": null,
-      "usScore": null,
-      "themScore": null
+      "homeScore": "17",
+      "awayScore": "6",
+      "usScore": "17",
+      "themScore": "6"
     },
     {
       "id": "401873130",
@@ -1378,7 +1378,7 @@
       "interest": "Browns game",
       "tagClass": "jays",
       "note": "The Browns are at home against the Falcons.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1389,7 +1389,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Ravens loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1400,7 +1400,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Chiefs hold the No. 5 seed. A loss helps the cut line. A Bengals loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1411,7 +1411,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Broncos hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1422,7 +1422,7 @@
       "interest": "AFC game",
       "tagClass": "race",
       "note": "Two clubs still in the AFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T21:05Z",
@@ -1820,15 +1820,51 @@
   },
   "injuries": [
     {
+      "name": "Dillon Bell",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Isaiah Bond",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Denzel Boston",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Parker Brailsford",
+      "position": "C",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Taylen Green",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Quinshon Judkins",
       "position": "RB",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "Mike Hall Jr.",
-      "position": "DT",
-      "status": "Questionable",
+      "name": "Justin Jefferson",
+      "position": "LB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Toriano Pride Jr.",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     },
     {

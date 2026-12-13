@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
+  "generatedAt": "2026-12-13T14:28:15.502121-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Hard Rock Stadium",
       "broadcast": "CBS",
-      "detail": "12/13 - 1:00 PM EST",
-      "live": false,
+      "detail": "0:30 - 2nd",
+      "live": true,
       "final": false,
       "winPct": 79,
       "homeAbbr": "MIA",
@@ -1378,7 +1378,7 @@
       "interest": "Bears game",
       "tagClass": "jays",
       "note": "The Bears are on the road against the Dolphins.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1389,7 +1389,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Lions loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1400,7 +1400,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1411,7 +1411,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Panthers hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T21:25Z",
@@ -1820,15 +1820,39 @@
   },
   "injuries": [
     {
+      "name": "Stephen Carlson",
+      "position": "TE",
+      "status": "Doubtful",
+      "detail": ""
+    },
+    {
+      "name": "Case Keenum",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Colston Loveland",
       "position": "TE",
       "status": "Out",
       "detail": ""
     },
     {
+      "name": "Jordan McFadden",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "D'Andre Swift",
       "position": "RB",
-      "status": "Questionable",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Keyshaun Elliott",
+      "position": "LB",
+      "status": "Out",
       "detail": ""
     },
     {

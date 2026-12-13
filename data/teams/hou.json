@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
+  "generatedAt": "2026-12-13T14:28:15.502121-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Northwest Stadium",
       "broadcast": "CBS",
-      "detail": "12/13 - 1:00 PM EST",
-      "live": false,
+      "detail": "15:00 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 56,
       "homeAbbr": "WSH",
@@ -1378,7 +1378,7 @@
       "interest": "Texans game",
       "tagClass": "jays",
       "note": "The Texans are on the road against the Commanders.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1389,7 +1389,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Colts loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1400,7 +1400,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Titans loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1411,7 +1411,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Browns hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1422,7 +1422,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Broncos hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1433,7 +1433,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Chiefs hold the No. 5 seed. A loss helps the cut line. The Bengals hold the No. 6 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T21:05Z",
@@ -1838,9 +1838,27 @@
       "detail": ""
     },
     {
+      "name": "Brevin Jordan",
+      "position": "TE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Josh Kelly",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Jaylin Noel",
       "position": "WR",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Wyatt Teller",
+      "position": "G",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1870,7 +1888,7 @@
     {
       "name": "Tank Dell",
       "position": "WR",
-      "status": "Questionable",
+      "status": "IR",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
+  "generatedAt": "2026-12-13T14:28:15.502121-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NO",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Bank of America Stadium",
       "broadcast": "CBS",
-      "detail": "12/13 - 1:00 PM EST",
-      "live": false,
+      "detail": "1:54 - 2nd",
+      "live": true,
       "final": false,
       "winPct": 39,
       "homeAbbr": "CAR",
@@ -1378,7 +1378,7 @@
       "interest": "Saints game",
       "tagClass": "jays",
       "note": "The Saints are on the road against the Panthers.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1389,7 +1389,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Falcons loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1400,7 +1400,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Buccaneers loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1411,7 +1411,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bears hold the No. 2 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1422,7 +1422,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1433,7 +1433,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Lions hold the No. 6 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T21:25Z",
@@ -1826,8 +1826,32 @@
       "detail": ""
     },
     {
+      "name": "Bryce Lance",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jalen Moreno-Cropper",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Asim Richards",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Tyler Shough",
       "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Christian Braswell",
+      "position": "CB",
       "status": "Out",
       "detail": ""
     },
@@ -1838,15 +1862,9 @@
       "detail": ""
     },
     {
-      "name": "Carl Granderson",
-      "position": "DE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Charlie Smyth",
-      "position": "PK",
-      "status": "Questionable",
+      "name": "Nathan Shepherd",
+      "position": "DT",
+      "status": "Out",
       "detail": ""
     },
     {

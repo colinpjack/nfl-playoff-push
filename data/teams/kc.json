@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:18:11.732243-05:00",
+  "generatedAt": "2026-12-13T14:28:15.502121-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "KC",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Paycor Stadium",
       "broadcast": "Fox",
-      "detail": "12/13 - 1:00 PM EST",
-      "live": false,
+      "detail": "0:03 - 2nd",
+      "live": true,
       "final": false,
       "winPct": 54,
       "homeAbbr": "CIN",
@@ -1378,7 +1378,7 @@
       "interest": "Chiefs game",
       "tagClass": "jays",
       "note": "The Chiefs are on the road against the Bengals.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1389,7 +1389,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Broncos loss helps the West race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1400,7 +1400,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Browns hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T18:00Z",
@@ -1411,7 +1411,7 @@
       "interest": "AFC game",
       "tagClass": "race",
       "note": "Two clubs still in the AFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-13T21:05Z",
@@ -1820,8 +1820,44 @@
   },
   "injuries": [
     {
+      "name": "Kahlil Benson",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Garrett Nussmeier",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Diego Pounds",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Bryson Eason",
+      "position": "DT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Omarr Norman-Lott",
       "position": "DT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Tyreke Smith",
+      "position": "DE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Harrison Butker",
+      "position": "PK",
       "status": "Out",
       "detail": ""
     },
