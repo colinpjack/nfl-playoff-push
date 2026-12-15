@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:44:02.625966-05:00",
+  "generatedAt": "2026-12-15T01:30:50.844001-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIN",
@@ -41,7 +41,7 @@
   "ticker": [
     "MIN 10-3",
     "NFC NO. 6",
-    "POWER NO. 4",
+    "POWER NO. 5",
     "W3",
     "POINT DIFF +53",
     "1 GB OF CHI IN THE NORTH",
@@ -66,7 +66,7 @@
     },
     {
       "label": "Power rank",
-      "value": "No. 4"
+      "value": "No. 5"
     },
     {
       "label": "Streak",
@@ -102,11 +102,11 @@
     }
   },
   "playoffOdds": {
-    "percent": 99.88,
+    "percent": 99.86,
     "sims": 5000,
-    "note": "Division title in 29.2% of sims, wild card in 70.7%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 29.22,
-    "wildcardPercent": 70.66
+    "note": "Division title in 28.9% of sims, wild card in 71.0%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "divisionPercent": 28.86,
+    "wildcardPercent": 71.0
   },
   "kpis": [
     {
@@ -309,7 +309,7 @@
       "ypg": 389.8,
       "yapg": 347.4,
       "to": -1,
-      "playoffPct": 99.48,
+      "playoffPct": 99.6,
       "powerRank": 3,
       "gb": "+3",
       "gbValue": -3.0,
@@ -345,7 +345,7 @@
       "ypg": 340.4,
       "yapg": 341.4,
       "to": -4,
-      "playoffPct": 66.04,
+      "playoffPct": 66.16,
       "powerRank": 25,
       "gb": "0.5",
       "gbValue": 0.5,
@@ -381,8 +381,8 @@
       "ypg": 390.7,
       "yapg": 376.2,
       "to": 7,
-      "playoffPct": 87.26,
-      "powerRank": 11,
+      "playoffPct": 88.16,
+      "powerRank": 10,
       "gb": "1",
       "gbValue": 1.0,
       "path": "South champ",
@@ -417,7 +417,7 @@
       "ypg": 412.3,
       "yapg": 356.9,
       "to": 4,
-      "playoffPct": 97.4,
+      "playoffPct": 97.7,
       "powerRank": 6,
       "gb": "+2",
       "gbValue": -2.0,
@@ -453,8 +453,8 @@
       "ypg": 315.6,
       "yapg": 305.7,
       "to": 7,
-      "playoffPct": 99.88,
-      "powerRank": 4,
+      "playoffPct": 99.86,
+      "powerRank": 5,
       "gb": "+2",
       "gbValue": -2.0,
       "path": "Wild card",
@@ -489,7 +489,7 @@
       "ypg": 347.2,
       "yapg": 262.3,
       "to": 1,
-      "playoffPct": 76.84,
+      "playoffPct": 77.16,
       "powerRank": 1,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,7 +525,7 @@
       "ypg": 382.2,
       "yapg": 306.2,
       "to": -1,
-      "playoffPct": 17.8,
+      "playoffPct": 17.66,
       "powerRank": 16,
       "gb": "1",
       "gbValue": 1.0,
@@ -561,7 +561,7 @@
       "ypg": 355.2,
       "yapg": 349.2,
       "to": 7,
-      "playoffPct": 7.58,
+      "playoffPct": 6.98,
       "powerRank": 19,
       "gb": "1",
       "gbValue": 1.0,
@@ -597,7 +597,7 @@
       "ypg": 341.5,
       "yapg": 358.9,
       "to": 12,
-      "playoffPct": 23.14,
+      "playoffPct": 23.54,
       "powerRank": 17,
       "gb": "1.5",
       "gbValue": 1.5,
@@ -633,7 +633,7 @@
       "ypg": 338.5,
       "yapg": 331.2,
       "to": 8,
-      "playoffPct": 13.0,
+      "playoffPct": 12.12,
       "powerRank": 21,
       "gb": "3",
       "gbValue": 3.0,
@@ -669,7 +669,7 @@
       "ypg": 381.8,
       "yapg": 398.5,
       "to": -5,
-      "playoffPct": 11.08,
+      "playoffPct": 10.5,
       "powerRank": 20,
       "gb": "3",
       "gbValue": 3.0,
@@ -741,7 +741,7 @@
       "ypg": 280.2,
       "yapg": 378.2,
       "to": -6,
-      "playoffPct": 0.08,
+      "playoffPct": 0.16,
       "powerRank": 28,
       "gb": "4",
       "gbValue": 4.0,
@@ -777,7 +777,7 @@
       "ypg": 332.5,
       "yapg": 366.2,
       "to": -14,
-      "playoffPct": 0.42,
+      "playoffPct": 0.4,
       "powerRank": 30,
       "gb": "5",
       "gbValue": 5.0,
@@ -851,7 +851,7 @@
       "ypg": 389.8,
       "yapg": 347.4,
       "to": -1,
-      "playoffPct": 99.48,
+      "playoffPct": 99.6,
       "powerRank": 3,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -888,7 +888,7 @@
       "ypg": 412.3,
       "yapg": 356.9,
       "to": 4,
-      "playoffPct": 97.4,
+      "playoffPct": 97.7,
       "powerRank": 6,
       "gb": "1",
       "gbValue": 1.0,
@@ -925,8 +925,8 @@
       "ypg": 315.6,
       "yapg": 305.7,
       "to": 7,
-      "playoffPct": 99.88,
-      "powerRank": 4,
+      "playoffPct": 99.86,
+      "powerRank": 5,
       "gb": "1",
       "gbValue": 1.0,
       "path": "Wild card",
@@ -962,7 +962,7 @@
       "ypg": 355.2,
       "yapg": 349.2,
       "to": 7,
-      "playoffPct": 7.58,
+      "playoffPct": 6.98,
       "powerRank": 19,
       "gb": "4",
       "gbValue": 4.0,
@@ -1001,7 +1001,7 @@
       "ypg": 340.4,
       "yapg": 341.4,
       "to": -4,
-      "playoffPct": 66.04,
+      "playoffPct": 66.16,
       "powerRank": 25
     },
     {
@@ -1031,7 +1031,7 @@
       "ypg": 389.8,
       "yapg": 347.4,
       "to": -1,
-      "playoffPct": 99.48,
+      "playoffPct": 99.6,
       "powerRank": 3
     },
     {
@@ -1061,8 +1061,8 @@
       "ypg": 390.7,
       "yapg": 376.2,
       "to": 7,
-      "playoffPct": 87.26,
-      "powerRank": 11
+      "playoffPct": 88.16,
+      "powerRank": 10
     },
     {
       "abbr": "SF",
@@ -1124,7 +1124,7 @@
       "ypg": 389.8,
       "yapg": 347.4,
       "to": -1,
-      "playoffPct": 99.48,
+      "playoffPct": 99.6,
       "powerRank": 3
     },
     {
@@ -1154,7 +1154,7 @@
       "ypg": 412.3,
       "yapg": 356.9,
       "to": 4,
-      "playoffPct": 97.4,
+      "playoffPct": 97.7,
       "powerRank": 6
     },
     {
@@ -1184,8 +1184,8 @@
       "ypg": 315.6,
       "yapg": 305.7,
       "to": 7,
-      "playoffPct": 99.88,
-      "powerRank": 4
+      "playoffPct": 99.86,
+      "powerRank": 5
     },
     {
       "abbr": "GB",
@@ -1214,7 +1214,7 @@
       "ypg": 355.2,
       "yapg": 349.2,
       "to": 7,
-      "playoffPct": 7.58,
+      "playoffPct": 6.98,
       "powerRank": 19
     }
   ],
@@ -1257,7 +1257,7 @@
     },
     {
       "id": "401873147",
-      "date": "2026-12-27T05:00Z",
+      "date": "2026-12-27T01:00Z",
       "week": 16,
       "isHome": true,
       "opponent": {
@@ -1271,8 +1271,8 @@
       "divisionGame": false,
       "conferenceGame": true,
       "venue": "U.S. Bank Stadium",
-      "broadcast": "",
-      "detail": "TBD",
+      "broadcast": "NFL Net",
+      "detail": "12/26 - 8:00 PM EST",
       "live": false,
       "final": false,
       "winPct": 64,
@@ -1827,20 +1827,8 @@
       "detail": ""
     },
     {
-      "name": "Max Brosmer",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Myles Price",
       "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Carson Wentz",
-      "position": "QB",
       "status": "Out",
       "detail": ""
     },
@@ -1851,21 +1839,9 @@
       "detail": ""
     },
     {
-      "name": "Jakobe Thomas",
-      "position": "S",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Jamal Adams",
       "position": "LB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Jordan Addison",
-      "position": "WR",
-      "status": "IR",
       "detail": ""
     },
     {
