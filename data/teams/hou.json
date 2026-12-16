@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:30:50.844001-05:00",
+  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1823,23 +1823,17 @@
     {
       "name": "Kayshon Boutte",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Trent Brown",
       "position": "OT",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Aireontae Ersery",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Blake Fisher",
       "position": "OT",
       "status": "Questionable",
       "detail": ""
@@ -1865,7 +1859,7 @@
     {
       "name": "Jake Hansen",
       "position": "LB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1890,6 +1884,12 @@
       "name": "Mario Edwards Jr.",
       "position": "DT",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Blake Fisher",
+      "position": "OT",
+      "status": "Out",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:30:50.844001-05:00",
+  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1821,9 +1821,33 @@
   },
   "injuries": [
     {
+      "name": "Darius Cooper",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Dallas Goedert",
       "position": "TE",
-      "status": "Out",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Drew Kendall",
+      "position": "C",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jihaad Campbell",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jalen Carter",
+      "position": "DT",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1833,37 +1857,43 @@
       "detail": ""
     },
     {
-      "name": "Jalyx Hunt",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Jonathan Jones",
       "position": "CB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Kelee Ringo",
       "position": "CB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Jeremiah Trotter Jr.",
       "position": "LB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Riq Woolen",
       "position": "CB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Zack Baun",
+      "position": "LB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Jonathan Greenard",
+      "position": "LB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Jalyx Hunt",
       "position": "LB",
       "status": "Injured Reserve",
       "detail": ""

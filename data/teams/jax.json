@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:30:50.844001-05:00",
+  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1827,45 +1827,15 @@
       "detail": ""
     },
     {
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Parker Washington",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "CJ Williams",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jalen Huskey",
-      "position": "S",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Kaevon Merriweather",
-      "position": "S",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Albert Regis",
-      "position": "DT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Bryan Thomas Jr.",
-      "position": "DE",
-      "status": "Out",
+      "name": "Jalen McLeod",
+      "position": "LB",
+      "status": "Questionable",
       "detail": ""
     },
     {

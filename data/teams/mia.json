@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:30:50.844001-05:00",
+  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1829,25 +1829,19 @@
     {
       "name": "Ollie Gordon II",
       "position": "RB",
-      "status": "Out",
+      "status": "Doubtful",
       "detail": ""
     },
     {
       "name": "Austin Jackson",
       "position": "OT",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Will Kacmarek",
       "position": "TE",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jared Wayne",
-      "position": "WR",
-      "status": "Out",
       "detail": ""
     },
     {

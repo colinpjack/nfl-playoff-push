@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:30:50.844001-05:00",
+  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DAL",
@@ -1823,7 +1823,7 @@
     {
       "name": "Jake Ferguson",
       "position": "TE",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1835,13 +1835,13 @@
     {
       "name": "Jonathan Mingo",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "KaVontae Turpin",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {

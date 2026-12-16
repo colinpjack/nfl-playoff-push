@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:30:50.844001-05:00",
+  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAC",
@@ -1835,7 +1835,13 @@
     {
       "name": "Tre' Harris",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Scott Matlock",
+      "position": "FB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1847,13 +1853,13 @@
     {
       "name": "Kimani Vidal",
       "position": "RB",
-      "status": "Out",
+      "status": "Doubtful",
       "detail": ""
     },
     {
       "name": "Daiyan Henley",
       "position": "LB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {

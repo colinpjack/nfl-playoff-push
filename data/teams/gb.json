@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:30:50.844001-05:00",
+  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "GB",
@@ -1823,7 +1823,7 @@
     {
       "name": "Aaron Banks",
       "position": "G",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1835,7 +1835,7 @@
     {
       "name": "Skyy Moore",
       "position": "WR",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1847,7 +1847,7 @@
     {
       "name": "Brandon Cisse",
       "position": "CB",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {

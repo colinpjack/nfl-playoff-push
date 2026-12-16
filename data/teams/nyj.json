@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:30:50.844001-05:00",
+  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYJ",
@@ -1821,12 +1821,6 @@
   },
   "injuries": [
     {
-      "name": "Blake Freeland",
-      "position": "OL",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Kiko Mauigoa",
       "position": "LB",
       "status": "Injured Reserve",
@@ -1841,6 +1835,12 @@
     {
       "name": "Anez Cooper",
       "position": "G",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Blake Freeland",
+      "position": "OL",
       "status": "Injured Reserve",
       "detail": ""
     },
