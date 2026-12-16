@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
+  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PIT",
@@ -1821,14 +1821,26 @@
   },
   "injuries": [
     {
+      "name": "Zach Frazier",
+      "position": "C",
+      "status": "Doubtful",
+      "detail": ""
+    },
+    {
       "name": "Travis Homer",
       "position": "RB",
-      "status": "Questionable",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
       "name": "Brandin Echols",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Cole Holcomb",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

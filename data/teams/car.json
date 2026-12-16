@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
+  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CAR",
@@ -1821,8 +1821,26 @@
   },
   "injuries": [
     {
+      "name": "Feleipe Franks",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Damien Lewis",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Darren Waller",
       "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Derrick Brown",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },

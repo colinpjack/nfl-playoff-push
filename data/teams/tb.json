@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
+  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -1821,8 +1821,8 @@
   },
   "injuries": [
     {
-      "name": "Chris Godwin Jr.",
-      "position": "WR",
+      "name": "Bucky Irving",
+      "position": "RB",
       "status": "Questionable",
       "detail": ""
     },

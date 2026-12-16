@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
+  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAC",
@@ -1839,27 +1839,15 @@
       "detail": ""
     },
     {
-      "name": "Scott Matlock",
-      "position": "FB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "David Njoku",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Kimani Vidal",
       "position": "RB",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Daiyan Henley",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
+  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1827,13 +1827,31 @@
       "detail": ""
     },
     {
-      "name": "Cameron Williams",
-      "position": "OL",
+      "name": "Kyle Pitts Sr.",
+      "position": "TE",
       "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Billy Bowman Jr.",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Gervon Dexter Sr.",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Brandon Dorlus",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "C.J. Henderson",
       "position": "CB",
       "status": "Questionable",
       "detail": ""

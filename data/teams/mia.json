@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:37:02.558498-05:00",
+  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1827,9 +1827,15 @@
       "detail": ""
     },
     {
+      "name": "Greg Dulcich",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Ollie Gordon II",
       "position": "RB",
-      "status": "Doubtful",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1845,7 +1851,25 @@
       "detail": ""
     },
     {
+      "name": "Zayne Anderson",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Chop Robinson",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jaylin Simpson",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Dante Trader Jr.",
       "position": "S",
       "status": "Questionable",
       "detail": ""
