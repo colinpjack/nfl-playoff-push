@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
+  "generatedAt": "2026-12-16T21:45:57.515353-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1821,20 +1821,26 @@
   },
   "injuries": [
     {
-      "name": "Kayshon Boutte",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Trent Brown",
       "position": "OT",
       "status": "Questionable",
       "detail": ""
     },
     {
+      "name": "Tank Dell",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Aireontae Ersery",
       "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Xavier Hutchinson",
+      "position": "WR",
       "status": "Questionable",
       "detail": ""
     },
@@ -1857,8 +1863,26 @@
       "detail": ""
     },
     {
+      "name": "Reed Blankenship",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Logan Hall",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jake Hansen",
       "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Naquan Jones",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },

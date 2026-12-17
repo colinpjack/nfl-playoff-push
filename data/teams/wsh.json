@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
+  "generatedAt": "2026-12-16T21:45:57.515353-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "WSH",
@@ -1839,6 +1839,12 @@
       "detail": ""
     },
     {
+      "name": "Lucas Patrick",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Rachaad White",
       "position": "RB",
       "status": "Questionable",
@@ -1851,14 +1857,38 @@
       "detail": ""
     },
     {
+      "name": "Colson Yankoff",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "K'Lavon Chaisson",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Javontae Jean-Baptiste",
       "position": "LB",
       "status": "Injured Reserve",
       "detail": ""
     },
     {
+      "name": "Jordan Magee",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Charles Omenihu",
       "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Amik Robertson",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },

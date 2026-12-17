@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
+  "generatedAt": "2026-12-16T21:45:57.515353-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NO",
@@ -1821,6 +1821,12 @@
   },
   "injuries": [
     {
+      "name": "Kelvin Banks Jr.",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Barion Brown",
       "position": "WR",
       "status": "Out",
@@ -1833,14 +1839,38 @@
       "detail": ""
     },
     {
+      "name": "Kaden Elliss",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Martin Emerson Jr.",
       "position": "CB",
       "status": "Questionable",
       "detail": ""
     },
     {
+      "name": "Quincy Riley",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Isaiah Stalbird",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Pete Werner",
       "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Charlie Smyth",
+      "position": "PK",
       "status": "Questionable",
       "detail": ""
     },

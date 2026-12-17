@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
+  "generatedAt": "2026-12-16T21:45:57.515353-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAR",
@@ -1823,7 +1823,13 @@
     {
       "name": "Warren McClendon Jr.",
       "position": "OT",
-      "status": "Out",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Konata Mumpfield",
+      "position": "WR",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1835,6 +1841,12 @@
     {
       "name": "Myles Garrett",
       "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Trent McDuffie",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },

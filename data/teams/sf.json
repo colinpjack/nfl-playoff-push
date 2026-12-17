@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
+  "generatedAt": "2026-12-16T21:45:57.515353-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SF",
@@ -1827,12 +1827,6 @@
       "detail": ""
     },
     {
-      "name": "Mac Jones",
-      "position": "QB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Dominick Puni",
       "position": "G",
       "status": "Questionable",
@@ -1845,12 +1839,6 @@
       "detail": ""
     },
     {
-      "name": "Luke Gifford",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Dre Greenlaw",
       "position": "LB",
       "status": "Questionable",
@@ -1859,25 +1847,7 @@
     {
       "name": "Deommodore Lenoir",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Siran Neal",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Upton Stout",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Garret Wallow",
-      "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

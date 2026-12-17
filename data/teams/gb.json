@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
+  "generatedAt": "2026-12-16T21:45:57.515353-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "GB",
@@ -1854,6 +1854,18 @@
       "name": "Brandon Cisse",
       "position": "CB",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Micah Parsons",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Lukas Van Ness",
+      "position": "DE",
+      "status": "Questionable",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:09:38.661253-05:00",
+  "generatedAt": "2026-12-16T21:45:57.515353-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LV",
@@ -1827,20 +1827,26 @@
       "detail": ""
     },
     {
+      "name": "Brock Bowers",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Spencer Burford",
       "position": "G",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Darrell Luter Jr.",
-      "position": "CB",
+      "name": "Jalen Nailor",
+      "position": "WR",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "JJ Pegues",
-      "position": "DT",
+      "name": "Darrell Luter Jr.",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },
