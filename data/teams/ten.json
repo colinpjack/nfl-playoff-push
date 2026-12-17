@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:45:57.515353-05:00",
+  "generatedAt": "2026-12-17T04:39:05.169067-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TEN",
@@ -2020,8 +2020,8 @@
         "position": "LB",
         "jersey": "53",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870805.png",
-        "line": "122",
-        "value": "122",
+        "line": "123",
+        "value": "123",
         "statLabel": "TKL"
       },
       {
@@ -2030,8 +2030,8 @@
         "position": "LB",
         "jersey": "33",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429834.png",
-        "line": "82 \u00b7 1 INT",
-        "value": "82",
+        "line": "81 \u00b7 1 INT",
+        "value": "81",
         "statLabel": "TKL"
       },
       {
