@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:39:05.169067-05:00",
+  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1821,6 +1821,12 @@
   },
   "injuries": [
     {
+      "name": "Zachariah Branch",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Beaux Collins",
       "position": "WR",
       "status": "Questionable",
@@ -1839,6 +1845,18 @@
       "detail": ""
     },
     {
+      "name": "Sydney Brown",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Kendal Daniels",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Gervon Dexter Sr.",
       "position": "DT",
       "status": "Questionable",
@@ -1847,6 +1865,18 @@
     {
       "name": "Brandon Dorlus",
       "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Zach Harrison",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DeMarcco Hellams",
+      "position": "S",
       "status": "Questionable",
       "detail": ""
     },
@@ -1863,9 +1893,21 @@
       "detail": ""
     },
     {
+      "name": "Cameron Thomas",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jalon Walker",
       "position": "LB",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Josh Woods",
+      "position": "LB",
+      "status": "Questionable",
       "detail": ""
     },
     {

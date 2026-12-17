@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:39:05.169067-05:00",
+  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -1829,7 +1829,7 @@
     {
       "name": "Ozzy Trapilo",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1841,13 +1841,13 @@
     {
       "name": "Cam Lewis",
       "position": "CB",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Clark Phillips III",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
