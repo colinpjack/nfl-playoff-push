@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1823,30 +1823,18 @@
     {
       "name": "Darius Cooper",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Dallas Goedert",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Drew Kendall",
       "position": "C",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jihaad Campbell",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jalen Carter",
-      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
@@ -1857,21 +1845,21 @@
       "detail": ""
     },
     {
-      "name": "Kelee Ringo",
+      "name": "Mac McWilliams",
       "position": "CB",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Jeremiah Trotter Jr.",
-      "position": "LB",
-      "status": "Questionable",
+      "name": "Kelee Ringo",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Riq Woolen",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

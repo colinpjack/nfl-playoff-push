@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BAL",
@@ -1857,6 +1857,12 @@
       "detail": ""
     },
     {
+      "name": "Mike Green",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Trey Hendrickson",
       "position": "LB",
       "status": "Questionable",
@@ -1865,6 +1871,12 @@
     {
       "name": "Adisa Isaac",
       "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Nnamdi Madubuike",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },

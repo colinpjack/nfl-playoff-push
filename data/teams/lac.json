@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAC",
@@ -1827,15 +1827,21 @@
       "detail": ""
     },
     {
-      "name": "Travis Burke",
-      "position": "OT",
-      "status": "Questionable",
+      "name": "Jake Browning",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Alex Harkey",
+      "position": "G",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Tre' Harris",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1851,20 +1857,26 @@
       "detail": ""
     },
     {
+      "name": "Kyu Blu Kelly",
+      "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Rodney Shelley",
       "position": "CB",
       "status": "Injured Reserve",
       "detail": ""
     },
     {
-      "name": "Alec Ingold",
-      "position": "FB",
-      "status": "Injured Reserve",
+      "name": "Isas Waxter",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Derwin James Jr.",
-      "position": "S",
+      "name": "Alec Ingold",
+      "position": "FB",
       "status": "Injured Reserve",
       "detail": ""
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -1821,8 +1821,26 @@
   },
   "injuries": [
     {
+      "name": "Will Campbell",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Tommy DeVito",
       "position": "QB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DeMario Douglas",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Reggie Gilliam",
+      "position": "FB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1839,8 +1857,38 @@
       "detail": ""
     },
     {
+      "name": "Morgan Moses",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Matt Pryor",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Rhamondre Stevenson",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Cory Durden",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Marcus Jones",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Darius Muasau",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

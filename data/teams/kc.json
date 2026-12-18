@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "KC",
@@ -1821,8 +1821,8 @@
   },
   "injuries": [
     {
-      "name": "Patrick Mahomes",
-      "position": "QB",
+      "name": "Jeffrey Bassa",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1830,12 +1830,6 @@
       "name": "Omarr Norman-Lott",
       "position": "DT",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Melvin Smith Jr.",
-      "position": "CB",
-      "status": "Injured Reserve",
       "detail": ""
     },
     {
@@ -1877,6 +1871,12 @@
     {
       "name": "Brashard Smith",
       "position": "RB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Melvin Smith Jr.",
+      "position": "CB",
       "status": "Injured Reserve",
       "detail": ""
     },

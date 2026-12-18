@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SF",
@@ -1821,27 +1821,33 @@
   },
   "injuries": [
     {
-      "name": "Mike Evans",
+      "name": "Brandin Cooks",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Dominick Puni",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Deebo Samuel Sr.",
+      "name": "Jacob Cowing",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Dre Greenlaw",
-      "position": "LB",
-      "status": "Questionable",
+      "name": "Enrique Cruz Jr.",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Kurtis Rourke",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Khalid Kareem",
+      "position": "DE",
+      "status": "Out",
       "detail": ""
     },
     {

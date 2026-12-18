@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1821,15 +1821,15 @@
   },
   "injuries": [
     {
-      "name": "Xavier Gipson",
-      "position": "WR",
+      "name": "Jermaine Eluemunor",
+      "position": "OT",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Bryan Hudson",
-      "position": "C",
-      "status": "Out",
+      "name": "Xavier Gipson",
+      "position": "WR",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1901,6 +1901,12 @@
     {
       "name": "Chauncey Golston",
       "position": "DE",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Bryan Hudson",
+      "position": "C",
       "status": "Injured Reserve",
       "detail": ""
     },

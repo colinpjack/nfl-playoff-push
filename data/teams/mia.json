@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1821,12 +1821,6 @@
   },
   "injuries": [
     {
-      "name": "Caleb Douglas",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Greg Dulcich",
       "position": "TE",
       "status": "Questionable",
@@ -1845,26 +1839,8 @@
       "detail": ""
     },
     {
-      "name": "Zayne Anderson",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Chop Robinson",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Dante Trader Jr.",
       "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Josh Uche",
-      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

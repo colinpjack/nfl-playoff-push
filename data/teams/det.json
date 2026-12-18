@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DET",
@@ -1821,6 +1821,12 @@
   },
   "injuries": [
     {
+      "name": "DeAndre Carter",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Devin Cochran",
       "position": "OT",
       "status": "Out",
@@ -1842,6 +1848,12 @@
       "name": "Blake Miller",
       "position": "OT",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "status": "Questionable",
       "detail": ""
     },
     {

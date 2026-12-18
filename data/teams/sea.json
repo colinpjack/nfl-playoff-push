@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -1821,14 +1821,8 @@
   },
   "injuries": [
     {
-      "name": "Irv Charles",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Quenton Nelson",
-      "position": "G",
+      "name": "Zach Charbonnet",
+      "position": "RB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1841,7 +1835,7 @@
     {
       "name": "DeMarcus Lawrence",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1853,6 +1847,12 @@
     {
       "name": "Nehemiah Pritchett",
       "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jarran Reed",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },

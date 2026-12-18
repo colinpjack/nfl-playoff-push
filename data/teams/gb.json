@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "GB",
@@ -1833,19 +1833,7 @@
       "detail": ""
     },
     {
-      "name": "Tucker Kraft",
-      "position": "TE",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
       "name": "Skyy Moore",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Christian Watson",
       "position": "WR",
       "status": "Questionable",
       "detail": ""
@@ -1901,6 +1889,12 @@
     {
       "name": "Javon Hargrave",
       "position": "DT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Tucker Kraft",
+      "position": "TE",
       "status": "Injured Reserve",
       "detail": ""
     },

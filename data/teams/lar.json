@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:44:56.130461-05:00",
+  "generatedAt": "2026-12-17T19:27:26.806142-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAR",
@@ -1821,24 +1821,6 @@
   },
   "injuries": [
     {
-      "name": "Warren McClendon Jr.",
-      "position": "OT",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Konata Mumpfield",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Kyren Williams",
-      "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Myles Garrett",
       "position": "DE",
       "status": "Questionable",
@@ -1907,6 +1889,12 @@
     {
       "name": "Blake Grupe",
       "position": "PK",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Warren McClendon Jr.",
+      "position": "OT",
       "status": "Injured Reserve",
       "detail": ""
     },
