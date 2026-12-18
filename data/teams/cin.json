@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:52:12.273747-05:00",
+  "generatedAt": "2026-12-18T12:52:06.711306-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CIN",
@@ -1820,12 +1820,6 @@
     "elimRival": "CLE"
   },
   "injuries": [
-    {
-      "name": "Joe Burrow",
-      "position": "QB",
-      "status": "Questionable",
-      "detail": ""
-    },
     {
       "name": "Samaje Perine",
       "position": "RB",

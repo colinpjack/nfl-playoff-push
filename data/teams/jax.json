@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:52:12.273747-05:00",
+  "generatedAt": "2026-12-18T12:52:06.711306-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1823,7 +1823,7 @@
     {
       "name": "Trevor Lawrence",
       "position": "QB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
