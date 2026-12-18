@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:52:06.711306-05:00",
+  "generatedAt": "2026-12-18T16:52:42.801340-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAR",
@@ -1827,21 +1827,15 @@
       "detail": ""
     },
     {
-      "name": "Trent McDuffie",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Omar Speights",
       "position": "LB",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Josh Wallace",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

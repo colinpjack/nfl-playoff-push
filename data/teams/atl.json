@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:52:06.711306-05:00",
+  "generatedAt": "2026-12-18T16:52:42.801340-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1821,57 +1821,9 @@
   },
   "injuries": [
     {
-      "name": "Zachariah Branch",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Beaux Collins",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Kyle Pitts Sr.",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Billy Bowman Jr.",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Sydney Brown",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Kendal Daniels",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Gervon Dexter Sr.",
-      "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Brandon Dorlus",
-      "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Zach Harrison",
-      "position": "DE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1881,19 +1833,7 @@
       "detail": ""
     },
     {
-      "name": "C.J. Henderson",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "LaCale London",
-      "position": "DE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Cameron Thomas",
       "position": "DE",
       "status": "Questionable",
       "detail": ""

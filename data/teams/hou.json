@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:52:06.711306-05:00",
+  "generatedAt": "2026-12-18T16:52:42.801340-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1827,33 +1827,21 @@
       "detail": ""
     },
     {
-      "name": "Tank Dell",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Aireontae Ersery",
       "position": "OT",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Xavier Hutchinson",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Ed Ingram",
       "position": "G",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Marlin Klein",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1877,12 +1865,6 @@
     {
       "name": "Jake Hansen",
       "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Naquan Jones",
-      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },

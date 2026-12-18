@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:52:06.711306-05:00",
+  "generatedAt": "2026-12-18T16:52:42.801340-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BAL",
@@ -1821,18 +1821,6 @@
   },
   "injuries": [
     {
-      "name": "Chuma Edoga",
-      "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Zay Flowers",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Jovaughn Gwyn",
       "position": "G",
       "status": "Injured Reserve",
@@ -1853,17 +1841,11 @@
     {
       "name": "Devontez Walker",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Mike Green",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Trey Hendrickson",
       "position": "LB",
       "status": "Questionable",
       "detail": ""
@@ -1875,21 +1857,21 @@
       "detail": ""
     },
     {
-      "name": "Nnamdi Madubuike",
-      "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Keyon Martin",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Nate Wiggins",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Trey Hendrickson",
+      "position": "LB",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {

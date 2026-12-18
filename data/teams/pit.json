@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:52:06.711306-05:00",
+  "generatedAt": "2026-12-18T16:52:42.801340-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PIT",
@@ -1821,21 +1821,15 @@
   },
   "injuries": [
     {
-      "name": "Zach Frazier",
-      "position": "C",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Sean Murphy-Bunting",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Jack Sawyer",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:52:06.711306-05:00",
+  "generatedAt": "2026-12-18T16:52:42.801340-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DET",
@@ -1833,18 +1833,6 @@
       "detail": ""
     },
     {
-      "name": "Jahmyr Gibbs",
-      "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Seth McLaughlin",
-      "position": "C",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Blake Miller",
       "position": "OT",
       "status": "Out",
@@ -1853,13 +1841,13 @@
     {
       "name": "Isiah Pacheco",
       "position": "RB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Sione Vaki",
       "position": "RB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1877,7 +1865,7 @@
     {
       "name": "Tyler Lacy",
       "position": "DT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
