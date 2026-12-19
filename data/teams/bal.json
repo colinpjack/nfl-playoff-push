@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:11:09.551013-05:00",
+  "generatedAt": "2026-12-19T18:59:01.812430-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BAL",
@@ -1839,19 +1839,7 @@
       "detail": ""
     },
     {
-      "name": "Devontez Walker",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Mike Green",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Adisa Isaac",
       "position": "LB",
       "status": "Questionable",
       "detail": ""
@@ -1895,7 +1883,7 @@
     {
       "name": "Tyler Loop",
       "position": "PK",
-      "status": "Injured Reserve",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1925,6 +1913,12 @@
     {
       "name": "Skylar Thompson",
       "position": "QB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Devontez Walker",
+      "position": "WR",
       "status": "Injured Reserve",
       "detail": ""
     }

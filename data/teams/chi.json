@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:11:09.551013-05:00",
+  "generatedAt": "2026-12-19T18:59:01.812430-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -1350,7 +1350,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Seahawks hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T01:20Z",
@@ -1821,21 +1821,27 @@
   },
   "injuries": [
     {
+      "name": "Salvon Ahmed",
+      "position": "RB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Case Keenum",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Colston Loveland",
       "position": "TE",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "Ozzy Trapilo",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Austin Booker",
       "position": "DE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1847,6 +1853,12 @@
     {
       "name": "Clark Phillips III",
       "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jordan van den Berg",
+      "position": "DT",
       "status": "Out",
       "detail": ""
     },
@@ -1919,7 +1931,7 @@
     {
       "name": "Hayden Large",
       "position": "TE",
-      "status": "Injured Reserve",
+      "status": "IR",
       "detail": ""
     },
     {
@@ -1943,6 +1955,12 @@
     {
       "name": "Kentavius Street",
       "position": "DT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Ozzy Trapilo",
+      "position": "OT",
       "status": "Injured Reserve",
       "detail": ""
     },

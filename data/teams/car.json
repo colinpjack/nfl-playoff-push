@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:11:09.551013-05:00",
+  "generatedAt": "2026-12-19T18:59:01.812430-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CAR",
@@ -1350,7 +1350,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Seahawks hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T01:20Z",
@@ -1821,12 +1821,6 @@
   },
   "injuries": [
     {
-      "name": "Feleipe Franks",
-      "position": "TE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Damien Lewis",
       "position": "G",
       "status": "Questionable",
@@ -1871,6 +1865,12 @@
     {
       "name": "Akayleb Evans",
       "position": "CB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Feleipe Franks",
+      "position": "TE",
       "status": "Injured Reserve",
       "detail": ""
     },

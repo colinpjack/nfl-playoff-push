@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:11:09.551013-05:00",
+  "generatedAt": "2026-12-19T18:59:01.812430-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Lincoln Financial Field",
       "broadcast": "Fox",
-      "detail": "12/19 - 5:00 PM EST",
-      "live": false,
+      "detail": "1:29 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 75,
       "homeAbbr": "PHI",
@@ -1350,7 +1350,7 @@
       "interest": "Seahawks game",
       "tagClass": "jays",
       "note": "The Seahawks are on the road against the Eagles.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T01:20Z",
@@ -1848,6 +1848,12 @@
       "name": "Deven Eastern",
       "position": "DT",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Josh Jobe",
+      "position": "CB",
+      "status": "Questionable",
       "detail": ""
     },
     {
