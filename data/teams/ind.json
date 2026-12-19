@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:13:16.805269-05:00",
+  "generatedAt": "2026-12-19T12:52:04.074537-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1823,7 +1823,7 @@
     {
       "name": "Will Mallory",
       "position": "TE",
-      "status": "Out",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
@@ -1845,12 +1845,6 @@
       "detail": ""
     },
     {
-      "name": "Justin Walley",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Mo Alie-Cox",
       "position": "TE",
       "status": "Injured Reserve",
@@ -1865,7 +1859,7 @@
     {
       "name": "Micheal Clemons",
       "position": "DE",
-      "status": "Injured Reserve",
+      "status": "IR",
       "detail": ""
     },
     {
