@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:52:04.074537-05:00",
+  "generatedAt": "2026-12-19T16:11:09.551013-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1827,27 +1827,21 @@
       "detail": ""
     },
     {
+      "name": "Ajani Cornelius",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Dallas Goedert",
       "position": "TE",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "Drew Kendall",
-      "position": "C",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jonathan Jones",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Mac McWilliams",
-      "position": "CB",
-      "status": "Questionable",
+      "name": "Cole Payton",
+      "position": "QB",
+      "status": "Out",
       "detail": ""
     },
     {

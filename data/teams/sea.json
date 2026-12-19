@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:52:04.074537-05:00",
+  "generatedAt": "2026-12-19T16:11:09.551013-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -1821,14 +1821,32 @@
   },
   "injuries": [
     {
-      "name": "Zach Charbonnet",
-      "position": "RB",
-      "status": "Questionable",
+      "name": "Bobby Hart",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Chase Lundt",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Nick Mullens",
+      "position": "QB",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Terrion Arnold",
       "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Deven Eastern",
+      "position": "DT",
       "status": "Out",
       "detail": ""
     },
@@ -1848,12 +1866,6 @@
       "name": "Nehemiah Pritchett",
       "position": "CB",
       "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jarran Reed",
-      "position": "DT",
-      "status": "Questionable",
       "detail": ""
     },
     {
