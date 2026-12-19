@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:52:42.801340-05:00",
+  "generatedAt": "2026-12-18T20:13:16.805269-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1830,6 +1830,12 @@
       "name": "Drew Ogletree",
       "position": "TE",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Johnathan Edwards",
+      "position": "CB",
+      "status": "Questionable",
       "detail": ""
     },
     {
