@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:49:10.311360-05:00",
+  "generatedAt": "2026-12-20T05:44:41.861000-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -48,7 +48,7 @@
     "+3.5 GB OF THE CUT LINE",
     "NEXT FRI @ DEN",
     "BYE WEEK 5",
-    "PASSER RATING 92.4"
+    "PASSER RATING 94.9"
   ],
   "narrative": {
     "kicker": "Inside the AFC field",
@@ -124,38 +124,38 @@
     {
       "stat": "PPG",
       "label": "Points / game",
-      "value": "30.0",
+      "value": "30.3",
       "hint": "League average sits near 22"
     },
     {
       "stat": "PA",
       "label": "Points allowed",
-      "value": "21.6",
+      "value": "22.1",
       "hint": "Per game. Lower is the whole defense"
     },
     {
       "stat": "YPG",
       "label": "Yards / game",
-      "value": "386.2",
+      "value": "391.9",
       "hint": "Total offense, pass plus rush"
     },
     {
       "stat": "YPG",
       "label": "Yards allowed",
-      "value": "340.2",
+      "value": "352.0",
       "hint": "What the defense is giving up"
     },
     {
       "stat": "TO",
       "label": "Turnover margin",
-      "value": "-6",
+      "value": "-7",
       "hint": "Takeaways minus giveaways"
     },
     {
       "stat": "3rd",
       "label": "Third down",
-      "value": "45%",
-      "hint": "71-157 \u00b7 around 40% is average"
+      "value": "46%",
+      "hint": "77-169 \u00b7 around 40% is average"
     },
     {
       "stat": "RZ",
@@ -166,7 +166,7 @@
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "+7",
+      "value": "+9",
       "hint": "Sacks recorded minus sacks allowed"
     },
     {
@@ -193,15 +193,15 @@
     {
       "stat": "PPG",
       "label": "Scoring margin / game",
-      "value": "+8.4",
-      "detail": "30.0 scored, 21.6 allowed.",
+      "value": "+8.2",
+      "detail": "30.3 scored, 22.1 allowed.",
       "direction": "up"
     },
     {
       "stat": "3rd",
       "label": "Third down",
-      "value": "45%",
-      "detail": "71-157",
+      "value": "46%",
+      "detail": "77-169",
       "direction": "up"
     },
     {
@@ -214,14 +214,14 @@
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "+7",
+      "value": "+9",
       "detail": "Pass rush minus pass protection.",
       "direction": "up"
     },
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "31:29",
+      "value": "31:19",
       "detail": "Per game. Thirty minutes is a split clock.",
       "direction": "up"
     }
@@ -270,9 +270,9 @@
       "home": "6-1",
       "road": "6-1",
       "gr": 3,
-      "ypg": 386.2,
-      "yapg": 340.2,
-      "to": -6,
+      "ypg": 391.9,
+      "yapg": 352.0,
+      "to": -7,
       "playoffPct": 100.0,
       "powerRank": 6,
       "gb": "+3.5",
@@ -848,9 +848,9 @@
       "home": "6-1",
       "road": "6-1",
       "gr": 3,
-      "ypg": 386.2,
-      "yapg": 340.2,
-      "to": -6,
+      "ypg": 391.9,
+      "yapg": 352.0,
+      "to": -7,
       "playoffPct": 100.0,
       "powerRank": 6,
       "gb": "\u2014",
@@ -998,9 +998,9 @@
       "home": "6-1",
       "road": "6-1",
       "gr": 3,
-      "ypg": 386.2,
-      "yapg": 340.2,
-      "to": -6,
+      "ypg": 391.9,
+      "yapg": 352.0,
+      "to": -7,
       "playoffPct": 100.0,
       "powerRank": 6
     },
@@ -1121,9 +1121,9 @@
       "home": "6-1",
       "road": "6-1",
       "gr": 3,
-      "ypg": 386.2,
-      "yapg": 340.2,
-      "to": -6,
+      "ypg": 391.9,
+      "yapg": 352.0,
+      "to": -7,
       "playoffPct": 100.0,
       "powerRank": 6
     },
@@ -1903,8 +1903,8 @@
         "position": "QB",
         "jersey": "17",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png",
-        "line": "250/388, 3081 YDS, 20 TD, 13 INT",
-        "value": "92.1",
+        "line": "267/416, 3377 YDS, 24 TD, 14 INT",
+        "value": "94.6",
         "statLabel": "RTG"
       }
     ],
@@ -1915,8 +1915,8 @@
         "position": "RB",
         "jersey": "4",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379399.png",
-        "line": "270 CAR, 1326 YDS, 13 TD",
-        "value": "1326",
+        "line": "290 CAR, 1441 YDS, 13 TD",
+        "value": "1441",
         "statLabel": "YDS"
       },
       {
@@ -1925,8 +1925,8 @@
         "position": "WR",
         "jersey": "2",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3915416.png",
-        "line": "44 REC, 614 YDS, 5 TD",
-        "value": "614",
+        "line": "50 REC, 727 YDS, 7 TD",
+        "value": "727",
         "statLabel": "YDS"
       },
       {
@@ -1935,8 +1935,8 @@
         "position": "TE",
         "jersey": "86",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png",
-        "line": "42 REC, 579 YDS, 3 TD",
-        "value": "579",
+        "line": "43 REC, 585 YDS, 3 TD",
+        "value": "585",
         "statLabel": "YDS"
       },
       {
@@ -1945,8 +1945,8 @@
         "position": "WR",
         "jersey": "0",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4635008.png",
-        "line": "27 REC, 347 YDS, 3 TD",
-        "value": "347",
+        "line": "30 REC, 370 YDS, 4 TD",
+        "value": "370",
         "statLabel": "YDS"
       },
       {
@@ -1975,8 +1975,8 @@
         "position": "RB",
         "jersey": "7",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429501.png",
-        "line": "22 CAR, 67 YDS",
-        "value": "67",
+        "line": "23 CAR, 64 YDS",
+        "value": "64",
         "statLabel": "YDS"
       },
       {
@@ -1985,8 +1985,8 @@
         "position": "WR",
         "jersey": "10",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4373678.png",
-        "line": "6 CAR, 26 YDS",
-        "value": "26",
+        "line": "7 CAR, 36 YDS",
+        "value": "36",
         "statLabel": "YDS"
       }
     ],
@@ -1997,8 +1997,8 @@
         "position": "LB",
         "jersey": "8",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259166.png",
-        "line": "84",
-        "value": "84",
+        "line": "94",
+        "value": "94",
         "statLabel": "TKL"
       },
       {
@@ -2007,8 +2007,8 @@
         "position": "LB",
         "jersey": "42",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4568624.png",
-        "line": "80 \u00b7 2 INT",
-        "value": "80",
+        "line": "87 \u00b7 2 INT",
+        "value": "87",
         "statLabel": "TKL"
       },
       {
@@ -2017,8 +2017,8 @@
         "position": "S",
         "jersey": "24",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4676004.png",
-        "line": "74",
-        "value": "74",
+        "line": "82",
+        "value": "82",
         "statLabel": "TKL"
       },
       {
@@ -2027,8 +2027,8 @@
         "position": "CB",
         "jersey": "21",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4832035.png",
-        "line": "52 \u00b7 2 INT",
-        "value": "52",
+        "line": "57 \u00b7 2 INT",
+        "value": "57",
         "statLabel": "TKL"
       },
       {
@@ -2037,8 +2037,8 @@
         "position": "CB",
         "jersey": "47",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4379778.png",
-        "line": "41",
-        "value": "41",
+        "line": "43",
+        "value": "43",
         "statLabel": "TKL"
       },
       {
@@ -2047,8 +2047,8 @@
         "position": "DT",
         "jersey": "96",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4831989.png",
-        "line": "38",
-        "value": "38",
+        "line": "42",
+        "value": "42",
         "statLabel": "TKL"
       },
       {
@@ -2067,11 +2067,11 @@
         "position": "LB",
         "jersey": "99",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870886.png",
-        "line": "5",
-        "value": "5",
+        "line": "5.5",
+        "value": "5.5",
         "statLabel": "SACK"
       }
     ]
   },
-  "qbRating": 92.4
+  "qbRating": 94.9
 }

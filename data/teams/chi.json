@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:49:10.311360-05:00",
+  "generatedAt": "2026-12-20T05:44:41.861000-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -48,7 +48,7 @@
     "+2 GB OF THE CUT LINE",
     "NEXT FRI VS GB",
     "BYE WEEK 7",
-    "PASSER RATING 91.8"
+    "PASSER RATING 93.7"
   ],
   "narrative": {
     "kicker": "Inside the NFC field",
@@ -130,43 +130,43 @@
     {
       "stat": "PA",
       "label": "Points allowed",
-      "value": "20.3",
+      "value": "21.3",
       "hint": "Per game. Lower is the whole defense"
     },
     {
       "stat": "YPG",
       "label": "Yards / game",
-      "value": "389.8",
+      "value": "398.1",
       "hint": "Total offense, pass plus rush"
     },
     {
       "stat": "YPG",
       "label": "Yards allowed",
-      "value": "347.4",
+      "value": "355.8",
       "hint": "What the defense is giving up"
     },
     {
       "stat": "TO",
       "label": "Turnover margin",
-      "value": "-1",
+      "value": "0",
       "hint": "Takeaways minus giveaways"
     },
     {
       "stat": "3rd",
       "label": "Third down",
       "value": "44%",
-      "hint": "79-181 \u00b7 around 40% is average"
+      "hint": "85-192 \u00b7 around 40% is average"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "56%",
+      "value": "59%",
       "hint": "Trips inside the 20 that become touchdowns"
     },
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "+9",
+      "value": "+7",
       "hint": "Sacks recorded minus sacks allowed"
     },
     {
@@ -193,35 +193,35 @@
     {
       "stat": "PPG",
       "label": "Scoring margin / game",
-      "value": "+7.2",
-      "detail": "27.5 scored, 20.3 allowed.",
+      "value": "+6.2",
+      "detail": "27.5 scored, 21.3 allowed.",
       "direction": "up"
     },
     {
       "stat": "3rd",
       "label": "Third down",
       "value": "44%",
-      "detail": "79-181",
+      "detail": "85-192",
       "direction": "up"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "56%",
+      "value": "59%",
       "detail": "Touchdown rate inside the opponent 20.",
       "direction": "up"
     },
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "+9",
+      "value": "+7",
       "detail": "Pass rush minus pass protection.",
       "direction": "up"
     },
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "32:42",
+      "value": "32:34",
       "detail": "Per game. Thirty minutes is a split clock.",
       "direction": "up"
     }
@@ -306,9 +306,9 @@
       "home": "6-1",
       "road": "5-2",
       "gr": 3,
-      "ypg": 389.8,
-      "yapg": 347.4,
-      "to": -1,
+      "ypg": 398.1,
+      "yapg": 355.8,
+      "to": 0,
       "playoffPct": 99.22,
       "powerRank": 5,
       "gb": "+2",
@@ -848,9 +848,9 @@
       "home": "6-1",
       "road": "5-2",
       "gr": 3,
-      "ypg": 389.8,
-      "yapg": 347.4,
-      "to": -1,
+      "ypg": 398.1,
+      "yapg": 355.8,
+      "to": 0,
       "playoffPct": 99.22,
       "powerRank": 5,
       "gb": "\u2014",
@@ -1028,9 +1028,9 @@
       "home": "6-1",
       "road": "5-2",
       "gr": 3,
-      "ypg": 389.8,
-      "yapg": 347.4,
-      "to": -1,
+      "ypg": 398.1,
+      "yapg": 355.8,
+      "to": 0,
       "playoffPct": 99.22,
       "powerRank": 5
     },
@@ -1121,9 +1121,9 @@
       "home": "6-1",
       "road": "5-2",
       "gr": 3,
-      "ypg": 389.8,
-      "yapg": 347.4,
-      "to": -1,
+      "ypg": 398.1,
+      "yapg": 355.8,
+      "to": 0,
       "playoffPct": 99.22,
       "powerRank": 5
     },
@@ -1999,8 +1999,8 @@
         "position": "QB",
         "jersey": "18",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-        "line": "209/321, 2528 YDS, 17 TD, 7 INT",
-        "value": "97.7",
+        "line": "235/357, 2919 YDS, 18 TD, 7 INT",
+        "value": "99.6",
         "statLabel": "RTG"
       }
     ],
@@ -2011,8 +2011,8 @@
         "position": "WR",
         "jersey": "15",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431299.png",
-        "line": "51 REC, 852 YDS, 5 TD",
-        "value": "852",
+        "line": "56 REC, 954 YDS, 5 TD",
+        "value": "954",
         "statLabel": "YDS"
       },
       {
@@ -2021,8 +2021,8 @@
         "position": "WR",
         "jersey": "10",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685278.png",
-        "line": "61 REC, 794 YDS, 5 TD",
-        "value": "794",
+        "line": "67 REC, 886 YDS, 6 TD",
+        "value": "886",
         "statLabel": "YDS"
       },
       {
@@ -2031,8 +2031,8 @@
         "position": "RB",
         "jersey": "4",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4259545.png",
-        "line": "189 CAR, 727 YDS, 11 TD",
-        "value": "727",
+        "line": "198 CAR, 752 YDS, 12 TD",
+        "value": "752",
         "statLabel": "YDS"
       },
       {
@@ -2041,8 +2041,18 @@
         "position": "RB",
         "jersey": "25",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4608686.png",
-        "line": "109 CAR, 494 YDS, 6 TD",
-        "value": "494",
+        "line": "118 CAR, 536 YDS, 7 TD",
+        "value": "536",
+        "statLabel": "YDS"
+      },
+      {
+        "id": "2973405",
+        "name": "Kalif Raymond",
+        "position": "WR",
+        "jersey": "14",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2973405.png",
+        "line": "45 REC, 433 YDS, 2 TD",
+        "value": "433",
         "statLabel": "YDS"
       },
       {
@@ -2056,13 +2066,13 @@
         "statLabel": "YDS"
       },
       {
-        "id": "2973405",
-        "name": "Kalif Raymond",
-        "position": "WR",
-        "jersey": "14",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2973405.png",
-        "line": "42 REC, 387 YDS, 2 TD",
-        "value": "387",
+        "id": "4685504",
+        "name": "Sam Roush",
+        "position": "TE",
+        "jersey": "87",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685504.png",
+        "line": "15 REC, 156 YDS",
+        "value": "156",
         "statLabel": "YDS"
       },
       {
@@ -2071,18 +2081,8 @@
         "position": "WR",
         "jersey": "13",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4869748.png",
-        "line": "11 REC, 149 YDS, 1 TD",
-        "value": "149",
-        "statLabel": "YDS"
-      },
-      {
-        "id": "4685504",
-        "name": "Sam Roush",
-        "position": "TE",
-        "jersey": "87",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685504.png",
-        "line": "12 REC, 134 YDS",
-        "value": "134",
+        "line": "12 REC, 155 YDS, 1 TD",
+        "value": "155",
         "statLabel": "YDS"
       }
     ],
@@ -2093,8 +2093,8 @@
         "position": "S",
         "jersey": "31",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4954445.png",
-        "line": "92 \u00b7 3 INT",
-        "value": "92",
+        "line": "97 \u00b7 4 INT",
+        "value": "97",
         "statLabel": "TKL"
       },
       {
@@ -2123,8 +2123,8 @@
         "position": "LB",
         "jersey": "53",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3121544.png",
-        "line": "48 \u00b7 1 INT",
-        "value": "48",
+        "line": "53 \u00b7 1 INT",
+        "value": "53",
         "statLabel": "TKL"
       },
       {
@@ -2133,8 +2133,8 @@
         "position": "CB",
         "jersey": "1",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4243253.png",
-        "line": "45 \u00b7 3 INT",
-        "value": "45",
+        "line": "47 \u00b7 3 INT",
+        "value": "47",
         "statLabel": "TKL"
       },
       {
@@ -2148,6 +2148,16 @@
         "statLabel": "TKL"
       },
       {
+        "id": "3134690",
+        "name": "Montez Sweat",
+        "position": "DE",
+        "jersey": "98",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3134690.png",
+        "line": "6",
+        "value": "6",
+        "statLabel": "SACK"
+      },
+      {
         "id": "4035369",
         "name": "Jeffery Simmons",
         "position": "DT",
@@ -2156,18 +2166,8 @@
         "line": "6",
         "value": "6",
         "statLabel": "SACK"
-      },
-      {
-        "id": "3134690",
-        "name": "Montez Sweat",
-        "position": "DE",
-        "jersey": "98",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3134690.png",
-        "line": "4",
-        "value": "4",
-        "statLabel": "SACK"
       }
     ]
   },
-  "qbRating": 91.8
+  "qbRating": 93.7
 }
