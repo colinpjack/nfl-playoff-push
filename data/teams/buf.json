@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:59:01.812430-05:00",
+  "generatedAt": "2026-12-19T23:49:10.311360-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -39,26 +39,26 @@
     "rootingBlurb": "Who needs to lose for the division or the cut line to get closer. Not a betting line, and not a live in-game number."
   },
   "ticker": [
-    "BUF 11-2",
+    "BUF 12-2",
     "AFC NO. 1",
-    "POWER NO. 7",
-    "W1",
-    "POINT DIFF +109",
+    "POWER NO. 6",
+    "W2",
+    "POINT DIFF +115",
     "\u2014 GB OF BUF IN THE EAST",
-    "+3 GB OF THE CUT LINE",
-    "NEXT SAT VS CHI",
+    "+3.5 GB OF THE CUT LINE",
+    "NEXT FRI @ DEN",
     "BYE WEEK 5",
     "PASSER RATING 92.4"
   ],
   "narrative": {
     "kicker": "Inside the AFC field",
     "headline": "Holding the No. 1 seed",
-    "blurb": "The Bills are 11-2 and currently in. The cushion on the cut line is three games."
+    "blurb": "The Bills are 12-2 and currently in. The cushion on the cut line is 3.5 games."
   },
   "chips": [
     {
       "label": "Record",
-      "value": "11-2"
+      "value": "12-2"
     },
     {
       "label": "AFC seed",
@@ -66,23 +66,23 @@
     },
     {
       "label": "Power rank",
-      "value": "No. 7"
+      "value": "No. 6"
     },
     {
       "label": "Streak",
-      "value": "W1"
+      "value": "W2"
     },
     {
       "label": "Next",
-      "value": "Sat vs CHI"
+      "value": "Fri @ DEN"
     },
     {
       "label": "Point diff",
-      "value": "+109"
+      "value": "+115"
     },
     {
       "label": "Projected wins",
-      "value": "13.6"
+      "value": "13.9"
     }
   ],
   "meters": {
@@ -91,12 +91,12 @@
       "value": "#1",
       "sub": "Inside the field of seven",
       "heatLabel": "Season left",
-      "heat": 24,
-      "heatText": "4 left"
+      "heat": 18,
+      "heatText": "3 left"
     },
     "third": {
       "label": "Magic number to win the East",
-      "value": "1",
+      "value": "0",
       "sub": "BUF wins + NE losses",
       "note": "The Patriots are the team to catch. Elimination number vs the Patriots is 9."
     }
@@ -105,20 +105,20 @@
     "percent": 100.0,
     "sims": 5000,
     "note": "Division title in 100.0% of sims, wild card in 0.0%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 99.98,
-    "wildcardPercent": 0.02
+    "divisionPercent": 100.0,
+    "wildcardPercent": 0.0
   },
   "kpis": [
     {
       "stat": "W-L",
       "label": "Record",
-      "value": "11-2",
-      "hint": "W1"
+      "value": "12-2",
+      "hint": "W2"
     },
     {
       "stat": "DIFF",
       "label": "Point diff",
-      "value": "+109",
+      "value": "+115",
       "hint": "Points scored minus points allowed"
     },
     {
@@ -186,7 +186,7 @@
     {
       "stat": "DIFF",
       "label": "Point differential",
-      "value": "+109",
+      "value": "+115",
       "detail": "The cleanest 'are they actually this good?' check.",
       "direction": "up"
     },
@@ -230,7 +230,7 @@
     "division": {
       "title": "AFC East",
       "value": "IN",
-      "detail": "The Bills lead at 11-2. The Bills are 2-2 inside the division. Win the East and the seed is automatic.",
+      "detail": "The Bills lead at 12-2. The Bills are 2-2 inside the division. Win the East and the seed is automatic.",
       "in": true
     },
     "wildcard": {
@@ -254,29 +254,29 @@
       "conference": "AFC",
       "division": "AFC East",
       "seed": 1,
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0,
-      "record": "11-2",
-      "pct": 0.846,
-      "pf": 390,
-      "pa": 281,
-      "diff": 109,
-      "ppg": 30.0,
-      "papg": 21.6,
-      "streak": "W1",
+      "record": "12-2",
+      "pct": 0.857,
+      "pf": 424,
+      "pa": 309,
+      "diff": 115,
+      "ppg": 30.3,
+      "papg": 22.1,
+      "streak": "W2",
       "divisionRecord": "2-2",
       "conferenceRecord": "7-2",
-      "home": "5-1",
+      "home": "6-1",
       "road": "6-1",
-      "gr": 4,
+      "gr": 3,
       "ypg": 386.2,
       "yapg": 340.2,
       "to": -6,
       "playoffPct": 100.0,
-      "powerRank": 7,
-      "gb": "+3",
-      "gbValue": -3.0,
+      "powerRank": 6,
+      "gb": "+3.5",
+      "gbValue": -3.5,
       "path": "East champ",
       "inField": true,
       "isFocus": true,
@@ -309,7 +309,7 @@
       "ypg": 302.5,
       "yapg": 350.1,
       "to": 2,
-      "playoffPct": 99.32,
+      "playoffPct": 99.6,
       "powerRank": 13,
       "gb": "+2",
       "gbValue": -2.0,
@@ -345,8 +345,8 @@
       "ypg": 357.4,
       "yapg": 322.5,
       "to": 3,
-      "playoffPct": 99.76,
-      "powerRank": 4,
+      "playoffPct": 99.74,
+      "powerRank": 3,
       "gb": "+1",
       "gbValue": -1.0,
       "path": "South champ",
@@ -381,7 +381,7 @@
       "ypg": 376.4,
       "yapg": 363.1,
       "to": 4,
-      "playoffPct": 96.94,
+      "playoffPct": 96.86,
       "powerRank": 11,
       "gb": "+1",
       "gbValue": -1.0,
@@ -417,7 +417,7 @@
       "ypg": 386.6,
       "yapg": 308.9,
       "to": 4,
-      "playoffPct": 98.66,
+      "playoffPct": 98.78,
       "powerRank": 12,
       "gb": "+1",
       "gbValue": -1.0,
@@ -453,7 +453,7 @@
       "ypg": 348.3,
       "yapg": 336.5,
       "to": 0,
-      "playoffPct": 70.54,
+      "playoffPct": 70.8,
       "powerRank": 9,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -489,7 +489,7 @@
       "ypg": 327.5,
       "yapg": 320.5,
       "to": 9,
-      "playoffPct": 80.6,
+      "playoffPct": 81.4,
       "powerRank": 14,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,7 +525,7 @@
       "ypg": 352.2,
       "yapg": 356.8,
       "to": -6,
-      "playoffPct": 51.54,
+      "playoffPct": 50.44,
       "powerRank": 8,
       "gb": "1",
       "gbValue": 1.0,
@@ -561,7 +561,7 @@
       "ypg": 359.7,
       "yapg": 348.7,
       "to": 3,
-      "playoffPct": 2.2,
+      "playoffPct": 1.8,
       "powerRank": 15,
       "gb": "3",
       "gbValue": 3.0,
@@ -597,7 +597,7 @@
       "ypg": 334.5,
       "yapg": 390.4,
       "to": 5,
-      "playoffPct": 0.32,
+      "playoffPct": 0.58,
       "powerRank": 27,
       "gb": "3",
       "gbValue": 3.0,
@@ -633,7 +633,7 @@
       "ypg": 336.8,
       "yapg": 339.7,
       "to": 5,
-      "playoffPct": 0.02,
+      "playoffPct": 0.0,
       "powerRank": 18,
       "gb": "4",
       "gbValue": 4.0,
@@ -669,7 +669,7 @@
       "ypg": 358.6,
       "yapg": 351.2,
       "to": -9,
-      "playoffPct": 0.04,
+      "playoffPct": 0.0,
       "powerRank": 23,
       "gb": "4",
       "gbValue": 4.0,
@@ -705,7 +705,7 @@
       "ypg": 308.8,
       "yapg": 358.2,
       "to": -11,
-      "playoffPct": 0.06,
+      "playoffPct": 0.0,
       "powerRank": 22,
       "gb": "4",
       "gbValue": 4.0,
@@ -832,27 +832,27 @@
       "conference": "AFC",
       "division": "AFC East",
       "seed": 1,
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0,
-      "record": "11-2",
-      "pct": 0.846,
-      "pf": 390,
-      "pa": 281,
-      "diff": 109,
-      "ppg": 30.0,
-      "papg": 21.6,
-      "streak": "W1",
+      "record": "12-2",
+      "pct": 0.857,
+      "pf": 424,
+      "pa": 309,
+      "diff": 115,
+      "ppg": 30.3,
+      "papg": 22.1,
+      "streak": "W2",
       "divisionRecord": "2-2",
       "conferenceRecord": "7-2",
-      "home": "5-1",
+      "home": "6-1",
       "road": "6-1",
-      "gr": 4,
+      "gr": 3,
       "ypg": 386.2,
       "yapg": 340.2,
       "to": -6,
       "playoffPct": 100.0,
-      "powerRank": 7,
+      "powerRank": 6,
       "gb": "\u2014",
       "gbValue": 0.0,
       "path": "East champ",
@@ -888,10 +888,10 @@
       "ypg": 352.2,
       "yapg": 356.8,
       "to": -6,
-      "playoffPct": 51.54,
+      "playoffPct": 50.44,
       "powerRank": 8,
-      "gb": "4",
-      "gbValue": 4.0,
+      "gb": "4.5",
+      "gbValue": 4.5,
       "path": "Outside",
       "inField": false,
       "isFocus": false,
@@ -925,10 +925,10 @@
       "ypg": 336.8,
       "yapg": 339.7,
       "to": 5,
-      "playoffPct": 0.02,
+      "playoffPct": 0.0,
       "powerRank": 18,
-      "gb": "7",
-      "gbValue": 7.0,
+      "gb": "7.5",
+      "gbValue": 7.5,
       "path": "Outside",
       "inField": false,
       "isFocus": false,
@@ -964,8 +964,8 @@
       "to": -1,
       "playoffPct": 0.0,
       "powerRank": 32,
-      "gb": "10",
-      "gbValue": 10.0,
+      "gb": "10.5",
+      "gbValue": 10.5,
       "path": "Outside",
       "inField": false,
       "isFocus": false,
@@ -982,27 +982,27 @@
       "conference": "AFC",
       "division": "AFC East",
       "seed": 1,
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0,
-      "record": "11-2",
-      "pct": 0.846,
-      "pf": 390,
-      "pa": 281,
-      "diff": 109,
-      "ppg": 30.0,
-      "papg": 21.6,
-      "streak": "W1",
+      "record": "12-2",
+      "pct": 0.857,
+      "pf": 424,
+      "pa": 309,
+      "diff": 115,
+      "ppg": 30.3,
+      "papg": 22.1,
+      "streak": "W2",
       "divisionRecord": "2-2",
       "conferenceRecord": "7-2",
-      "home": "5-1",
+      "home": "6-1",
       "road": "6-1",
-      "gr": 4,
+      "gr": 3,
       "ypg": 386.2,
       "yapg": 340.2,
       "to": -6,
       "playoffPct": 100.0,
-      "powerRank": 7
+      "powerRank": 6
     },
     {
       "abbr": "CIN",
@@ -1031,7 +1031,7 @@
       "ypg": 376.4,
       "yapg": 363.1,
       "to": 4,
-      "playoffPct": 96.94,
+      "playoffPct": 96.86,
       "powerRank": 11
     },
     {
@@ -1061,8 +1061,8 @@
       "ypg": 357.4,
       "yapg": 322.5,
       "to": 3,
-      "playoffPct": 99.76,
-      "powerRank": 4
+      "playoffPct": 99.74,
+      "powerRank": 3
     },
     {
       "abbr": "DEN",
@@ -1091,7 +1091,7 @@
       "ypg": 302.5,
       "yapg": 350.1,
       "to": 2,
-      "playoffPct": 99.32,
+      "playoffPct": 99.6,
       "powerRank": 13
     }
   ],
@@ -1105,27 +1105,27 @@
       "conference": "AFC",
       "division": "AFC East",
       "seed": 1,
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0,
-      "record": "11-2",
-      "pct": 0.846,
-      "pf": 390,
-      "pa": 281,
-      "diff": 109,
-      "ppg": 30.0,
-      "papg": 21.6,
-      "streak": "W1",
+      "record": "12-2",
+      "pct": 0.857,
+      "pf": 424,
+      "pa": 309,
+      "diff": 115,
+      "ppg": 30.3,
+      "papg": 22.1,
+      "streak": "W2",
       "divisionRecord": "2-2",
       "conferenceRecord": "7-2",
-      "home": "5-1",
+      "home": "6-1",
       "road": "6-1",
-      "gr": 4,
+      "gr": 3,
       "ypg": 386.2,
       "yapg": 340.2,
       "to": -6,
       "playoffPct": 100.0,
-      "powerRank": 7
+      "powerRank": 6
     },
     {
       "abbr": "NE",
@@ -1154,7 +1154,7 @@
       "ypg": 352.2,
       "yapg": 356.8,
       "to": -6,
-      "playoffPct": 51.54,
+      "playoffPct": 50.44,
       "powerRank": 8
     },
     {
@@ -1184,7 +1184,7 @@
       "ypg": 336.8,
       "yapg": 339.7,
       "to": 5,
-      "playoffPct": 0.02,
+      "playoffPct": 0.0,
       "powerRank": 18
     },
     {
@@ -1219,42 +1219,14 @@
     }
   ],
   "remaining": {
-    "games": 4,
-    "home": 2,
+    "games": 3,
+    "home": 1,
     "away": 2,
     "division": 2,
     "bye": 5,
-    "sos": 0.5
+    "sos": 0.385
   },
   "schedule": [
-    {
-      "id": "401873126",
-      "date": "2026-12-20T01:20Z",
-      "week": 15,
-      "isHome": true,
-      "opponent": {
-        "abbr": "CHI",
-        "name": "Chicago Bears",
-        "nickname": "Bears",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-        "record": "11-2",
-        "pct": 0.8461538461538461
-      },
-      "divisionGame": false,
-      "conferenceGame": false,
-      "venue": "Highmark Stadium",
-      "broadcast": "CBS",
-      "detail": "12/19 - 8:20 PM EST",
-      "live": false,
-      "final": false,
-      "winPct": 54,
-      "homeAbbr": "BUF",
-      "awayAbbr": "CHI",
-      "homeScore": null,
-      "awayScore": null,
-      "usScore": null,
-      "themScore": null
-    },
     {
       "id": "401873142",
       "date": "2026-12-25T21:30Z",
@@ -1342,17 +1314,6 @@
   ],
   "rooting": [
     {
-      "date": "2026-12-20T01:20Z",
-      "homeAbbr": "BUF",
-      "awayAbbr": "CHI",
-      "homeWinPct": 54,
-      "awayWinPct": 46,
-      "interest": "Bills game",
-      "tagClass": "jays",
-      "note": "The Bills are at home against the Bears.",
-      "live": false
-    },
-    {
       "date": "2026-12-20T18:00Z",
       "homeAbbr": "GB",
       "awayAbbr": "MIA",
@@ -1427,6 +1388,17 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Broncos hold the No. 2 seed. A loss helps the cut line.",
+      "live": false
+    },
+    {
+      "date": "2026-12-22T01:15Z",
+      "homeAbbr": "KC",
+      "awayAbbr": "NE",
+      "homeWinPct": 67,
+      "awayWinPct": 33,
+      "interest": "Need a loss",
+      "tagClass": "need",
+      "note": "A Patriots loss helps the East race. The Chiefs hold the No. 5 seed. A loss helps the cut line.",
       "live": false
     }
   ],
@@ -1807,13 +1779,42 @@
       "usScore": "40",
       "themScore": "37",
       "result": "W"
+    },
+    {
+      "id": "401873126",
+      "date": "2026-12-20T01:20Z",
+      "week": 15,
+      "isHome": true,
+      "opponent": {
+        "abbr": "CHI",
+        "name": "Chicago Bears",
+        "nickname": "Bears",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+        "record": "11-3",
+        "pct": 0.7857142857142857
+      },
+      "divisionGame": false,
+      "conferenceGame": false,
+      "venue": "Highmark Stadium",
+      "broadcast": "CBS",
+      "detail": "Final",
+      "live": false,
+      "final": true,
+      "winPct": null,
+      "homeAbbr": "BUF",
+      "awayAbbr": "CHI",
+      "homeScore": "34",
+      "awayScore": "28",
+      "usScore": "34",
+      "themScore": "28",
+      "result": "W"
     }
   ],
   "recentBlurb": "The games already in the book.",
   "tiebreak": {
     "division": "2-2",
     "conference": "7-2",
-    "diff": "+109",
+    "diff": "+115",
     "headToHead": "Head-to-head inside the East: L 26\u201329 vs NE; W 31\u201312 @ NYJ; W 26\u20139 vs MIA; L 24\u201326 @ NE.",
     "detail": "If the East finishes level, the NFL starts with head-to-head, then division record, then common games, then conference record. Point differential is the eye test. It is not the first tiebreaker.",
     "elimination": 9,
@@ -1839,6 +1840,12 @@
       "detail": ""
     },
     {
+      "name": "Landon Jackson",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jalon Kilgore",
       "position": "S",
       "status": "Out",
@@ -1847,7 +1854,7 @@
     {
       "name": "Greg Rousseau",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
