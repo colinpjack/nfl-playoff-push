@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYJ",
@@ -1350,7 +1350,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Dolphins loss helps the East race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Steelers hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Browns hold the No. 6 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1394,7 +1394,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Jaguars hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:05Z",
@@ -1821,9 +1821,39 @@
   },
   "injuries": [
     {
+      "name": "Tim Patrick",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jelani Woods",
+      "position": "TE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jack Heflin",
+      "position": "DT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jaden Keller",
+      "position": "LB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Kiko Mauigoa",
       "position": "LB",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Trevin Wallace",
+      "position": "LB",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1860,12 +1890,6 @@
       "name": "Braiden McGregor",
       "position": "DE",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Max Mitchell",
-      "position": "OT",
-      "status": "Questionable",
       "detail": ""
     },
     {

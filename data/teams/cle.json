@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CLE",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "MetLife Stadium",
       "broadcast": "CBS",
-      "detail": "12/20 - 1:00 PM EST",
-      "live": false,
+      "detail": "5:52 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 49,
       "homeAbbr": "NYG",
@@ -1350,7 +1350,7 @@
       "interest": "Browns game",
       "tagClass": "jays",
       "note": "The Browns are on the road against the Giants.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Ravens loss helps the North race. A Steelers loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Bengals loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Jaguars hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:25Z",
@@ -1821,8 +1821,26 @@
   },
   "injuries": [
     {
-      "name": "Denzel Boston",
+      "name": "Isaiah Bond",
       "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Parker Brailsford",
+      "position": "C",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Taylen Green",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Tytus Howard",
+      "position": "OT",
       "status": "Questionable",
       "detail": ""
     },
@@ -1835,6 +1853,18 @@
     {
       "name": "Mike Hall Jr.",
       "position": "DT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Justin Jefferson",
+      "position": "LB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Toriano Pride Jr.",
+      "position": "CB",
       "status": "Out",
       "detail": ""
     },

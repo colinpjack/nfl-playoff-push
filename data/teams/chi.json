@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -1322,7 +1322,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Packers loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1333,7 +1333,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1344,7 +1344,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Panthers hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1355,7 +1355,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Giants hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:25Z",
@@ -1945,12 +1945,6 @@
       "name": "Cole Kmet",
       "position": "TE",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Hayden Large",
-      "position": "TE",
-      "status": "IR",
       "detail": ""
     },
     {

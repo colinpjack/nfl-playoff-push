@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BAL",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Acrisure Stadium",
       "broadcast": "CBS",
-      "detail": "12/20 - 1:00 PM EST",
-      "live": false,
+      "detail": "10:07 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 37,
       "homeAbbr": "PIT",
@@ -1350,7 +1350,7 @@
       "interest": "Ravens game",
       "tagClass": "jays",
       "note": "The Ravens are on the road against the Steelers.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Bengals loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Browns loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Jaguars hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:25Z",
@@ -1827,6 +1827,12 @@
       "detail": ""
     },
     {
+      "name": "Emery Jones Jr.",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Gerad Lichtenhan",
       "position": "OT",
       "status": "Out",
@@ -1839,14 +1845,32 @@
       "detail": ""
     },
     {
-      "name": "Mike Green",
-      "position": "LB",
-      "status": "Questionable",
+      "name": "Adam Randall",
+      "position": "RB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "John Jenkins",
+      "position": "DT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Rayshawn Jenkins",
+      "position": "S",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Keyon Martin",
       "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Aeneas Peebles",
+      "position": "DT",
       "status": "Out",
       "detail": ""
     },
@@ -1878,12 +1902,6 @@
       "name": "Bilhal Kone",
       "position": "CB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Tyler Loop",
-      "position": "PK",
-      "status": "Questionable",
       "detail": ""
     },
     {

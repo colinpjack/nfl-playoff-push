@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TEN",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Nissan Stadium",
       "broadcast": "CBS",
-      "detail": "12/20 - 1:00 PM EST",
-      "live": false,
+      "detail": "10:54 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 48,
       "homeAbbr": "TEN",
@@ -1350,7 +1350,7 @@
       "interest": "Titans game",
       "tagClass": "jays",
       "note": "The Titans are at home against the Colts.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Jaguars loss helps the South race. A Texans loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Steelers hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1394,7 +1394,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Browns hold the No. 6 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:25Z",
@@ -1827,14 +1827,38 @@
       "detail": ""
     },
     {
-      "name": "JC Latham",
-      "position": "OT",
-      "status": "Questionable",
+      "name": "Carnell Tate",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Chandler Zavala",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Tatum Bethune",
+      "position": "LB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "DeMonte Capehart",
+      "position": "DT",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Truman Jones",
       "position": "DE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Corey Thornton",
+      "position": "CB",
       "status": "Out",
       "detail": ""
     },
@@ -1860,12 +1884,6 @@
       "name": "Wan'Dale Robinson",
       "position": "WR",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Peter Skoronski",
-      "position": "G",
-      "status": "Questionable",
       "detail": ""
     },
     {

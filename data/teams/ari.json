@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ARI",
@@ -1350,7 +1350,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Panthers hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Giants hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:05Z",
@@ -1821,9 +1821,9 @@
   },
   "injuries": [
     {
-      "name": "Carson Beck",
+      "name": "Joey Aguilar",
       "position": "QB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1833,15 +1833,39 @@
       "detail": ""
     },
     {
+      "name": "Hayden Conner",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Josh Johnson",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Teagan Quitoriano",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jared Harrison-Hunte",
+      "position": "DE",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Wydett Williams Jr.",
       "position": "S",
-      "status": "Questionable",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Riley Wilson",
+      "position": "LB",
+      "status": "Out",
       "detail": ""
     },
     {

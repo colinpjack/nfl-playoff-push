@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "MetLife Stadium",
       "broadcast": "CBS",
-      "detail": "12/20 - 1:00 PM EST",
-      "live": false,
+      "detail": "5:52 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 51,
       "homeAbbr": "NYG",
@@ -1350,7 +1350,7 @@
       "interest": "Giants game",
       "tagClass": "jays",
       "note": "The Giants are at home against the Browns.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Commanders loss helps the East race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Panthers hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:25Z",
@@ -1821,6 +1821,12 @@
   },
   "injuries": [
     {
+      "name": "J.C. Davis",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Francis Mauigoa",
       "position": "OT",
       "status": "Out",
@@ -1829,6 +1835,30 @@
     {
       "name": "Darnell Mooney",
       "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Deonte Banks",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jevon Holland",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Von Miller",
+      "position": "LB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Dominic Zvada",
+      "position": "PK",
       "status": "Out",
       "detail": ""
     },
@@ -1925,7 +1955,7 @@
     {
       "name": "Tavierre Thomas",
       "position": "S",
-      "status": "IR",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -2008,10 +2038,10 @@
       },
       {
         "id": "4040761",
-        "name": "Player",
-        "position": "",
-        "jersey": "",
-        "headshot": "",
+        "name": "Devin Singletary",
+        "position": "RB",
+        "jersey": "26",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4040761.png",
         "line": "61 CAR, 182 YDS, 1 TD",
         "value": "182",
         "statLabel": "YDS"

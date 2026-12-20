@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "GB",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Lambeau Field",
       "broadcast": "Fox",
-      "detail": "12/20 - 1:00 PM EST",
-      "live": false,
+      "detail": "7:07 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 73,
       "homeAbbr": "GB",
@@ -1350,7 +1350,7 @@
       "interest": "Packers game",
       "tagClass": "jays",
       "note": "The Packers are at home against the Dolphins.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Panthers hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Giants hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:25Z",
@@ -1821,27 +1821,39 @@
   },
   "injuries": [
     {
-      "name": "Aaron Banks",
-      "position": "G",
-      "status": "Questionable",
+      "name": "Tanner Arkin",
+      "position": "TE",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Skyy Moore",
-      "position": "WR",
-      "status": "Questionable",
+      "name": "Aaron Banks",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jager Burton",
+      "position": "C",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Donovan Jennings",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "MarShawn Lloyd",
+      "position": "RB",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Brandon Cisse",
       "position": "CB",
       "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Kamal Hadden",
-      "position": "CB",
-      "status": "Questionable",
       "detail": ""
     },
     {

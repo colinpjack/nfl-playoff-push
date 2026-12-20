@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "WSH",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Northwest Stadium",
       "broadcast": "Fox",
-      "detail": "12/20 - 1:00 PM EST",
-      "live": false,
+      "detail": "4:25 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 63,
       "homeAbbr": "WSH",
@@ -1350,7 +1350,7 @@
       "interest": "Commanders game",
       "tagClass": "jays",
       "note": "The Commanders are at home against the Falcons.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Giants loss helps the East race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Panthers hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:25Z",
@@ -1821,9 +1821,15 @@
   },
   "injuries": [
     {
-      "name": "Sam Cosmi",
-      "position": "G",
-      "status": "Questionable",
+      "name": "Robert Henry Jr.",
+      "position": "RB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Athan Kaliakmanis",
+      "position": "QB",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1833,15 +1839,27 @@
       "detail": ""
     },
     {
-      "name": "Antonio Williams",
-      "position": "WR",
-      "status": "Questionable",
+      "name": "Esa Pole",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Tanoa Togiai",
+      "position": "G",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Javontae Jean-Baptiste",
       "position": "LB",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Fabian Moreau",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     },
     {

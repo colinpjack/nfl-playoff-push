@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Northwest Stadium",
       "broadcast": "Fox",
-      "detail": "12/20 - 1:00 PM EST",
-      "live": false,
+      "detail": "4:25 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 37,
       "homeAbbr": "WSH",
@@ -1350,7 +1350,7 @@
       "interest": "Falcons game",
       "tagClass": "jays",
       "note": "The Falcons are on the road against the Commanders.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Panthers loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Saints loss helps the South race. A Buccaneers loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Giants hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1394,7 +1394,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:25Z",
@@ -1821,33 +1821,51 @@
   },
   "injuries": [
     {
+      "name": "Drake London",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jam Miller",
+      "position": "RB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jack Strand",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Cameron Williams",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Olamide Zaccheaus",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Billy Bowman Jr.",
       "position": "CB",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "DeMarcco Hellams",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "LaCale London",
-      "position": "DE",
-      "status": "Questionable",
+      "name": "Robert Longerbeam",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Jalon Walker",
       "position": "LB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Josh Woods",
-      "position": "LB",
-      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1890,12 +1908,6 @@
       "name": "Michael Penix Jr.",
       "position": "QB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Brian Robinson Jr.",
-      "position": "RB",
-      "status": "IR",
       "detail": ""
     },
     {

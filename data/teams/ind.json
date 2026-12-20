@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Nissan Stadium",
       "broadcast": "CBS",
-      "detail": "12/20 - 1:00 PM EST",
-      "live": false,
+      "detail": "10:54 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 52,
       "homeAbbr": "TEN",
@@ -1350,7 +1350,7 @@
       "interest": "Colts game",
       "tagClass": "jays",
       "note": "The Colts are on the road against the Titans.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Jaguars loss helps the South race. A Texans loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Steelers hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1394,7 +1394,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Browns hold the No. 6 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:25Z",
@@ -1821,14 +1821,32 @@
   },
   "injuries": [
     {
+      "name": "Shane Buechele",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Easton Kilty",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Wanya Morris",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Drew Ogletree",
       "position": "TE",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "Johnathan Edwards",
-      "position": "CB",
+      "name": "CJ Allen",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1836,6 +1854,24 @@
       "name": "Arden Key",
       "position": "DE",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Tim Smith",
+      "position": "DT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Grover Stewart",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Justin Walley",
+      "position": "CB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1848,12 +1884,6 @@
       "name": "Jaylon Carlies",
       "position": "LB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Micheal Clemons",
-      "position": "DE",
-      "status": "IR",
       "detail": ""
     },
     {
@@ -1896,6 +1926,12 @@
       "name": "Carson Towt",
       "position": "TE",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Kenneth Harris",
+      "position": "CB",
+      "status": "Out",
       "detail": ""
     }
   ],

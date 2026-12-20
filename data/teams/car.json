@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:04:39.889727-05:00",
+  "generatedAt": "2026-12-20T14:59:11.484250-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CAR",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Bank of America Stadium",
       "broadcast": "Fox",
-      "detail": "12/20 - 1:00 PM EST",
-      "live": false,
+      "detail": "14:55 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 43,
       "homeAbbr": "CAR",
@@ -1350,7 +1350,7 @@
       "interest": "Panthers game",
       "tagClass": "jays",
       "note": "The Panthers are at home against the Bengals.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1361,7 +1361,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Falcons loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1372,7 +1372,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Saints loss helps the South race. A Buccaneers loss helps the South race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1383,7 +1383,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Giants hold the No. 3 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T18:00Z",
@@ -1394,7 +1394,7 @@
       "interest": "NFC game",
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-20T21:25Z",
@@ -1821,15 +1821,27 @@
   },
   "injuries": [
     {
-      "name": "Damien Lewis",
-      "position": "G",
-      "status": "Questionable",
+      "name": "Sam Hecht",
+      "position": "C",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Haynes King",
+      "position": "QB",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Darren Waller",
       "position": "TE",
-      "status": "Doubtful",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "TeRah Edwards",
+      "position": "DT",
+      "status": "Out",
       "detail": ""
     },
     {
