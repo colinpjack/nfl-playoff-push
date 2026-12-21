@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -1830,7 +1830,7 @@
     {
       "name": "Kameron Johnson",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1840,15 +1840,9 @@
       "detail": ""
     },
     {
-      "name": "Easton Stick",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Elijah Roberts",
-      "position": "DE",
-      "status": "Out",
+      "name": "Tristan Wirfs",
+      "position": "OT",
+      "status": "Questionable",
       "detail": ""
     },
     {

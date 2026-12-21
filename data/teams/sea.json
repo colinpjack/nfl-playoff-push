@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -1817,32 +1817,8 @@
       "detail": ""
     },
     {
-      "name": "Bobby Hart",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Chase Lundt",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Nick Mullens",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Terrion Arnold",
       "position": "CB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Deven Eastern",
-      "position": "DT",
       "status": "Out",
       "detail": ""
     },

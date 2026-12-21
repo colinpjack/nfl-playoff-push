@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CIN",
@@ -1822,27 +1822,9 @@
   },
   "injuries": [
     {
-      "name": "Jacob Bayer",
-      "position": "C",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Chase Brown",
       "position": "RB",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Brian Parker II",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Mitchell Tinsley",
-      "position": "WR",
-      "status": "Out",
       "detail": ""
     },
     {
@@ -1855,18 +1837,6 @@
       "name": "Swayze Bozeman",
       "position": "LB",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jalen Davis",
-      "position": "CB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Landon Robinson",
-      "position": "DT",
-      "status": "Out",
       "detail": ""
     },
     {

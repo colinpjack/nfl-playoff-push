@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1842,18 +1842,6 @@
     {
       "name": "Cole Van Lanen",
       "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "CJ Williams",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jalen Huskey",
-      "position": "S",
       "status": "Out",
       "detail": ""
     },
@@ -1866,18 +1854,6 @@
     {
       "name": "Kaevon Merriweather",
       "position": "S",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Albert Regis",
-      "position": "DT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Bryan Thomas Jr.",
-      "position": "DE",
       "status": "Out",
       "detail": ""
     },

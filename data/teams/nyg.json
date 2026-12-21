@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1822,12 +1822,6 @@
   },
   "injuries": [
     {
-      "name": "J.C. Davis",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Francis Mauigoa",
       "position": "OT",
       "status": "Out",
@@ -1840,21 +1834,15 @@
       "detail": ""
     },
     {
-      "name": "Deonte Banks",
-      "position": "CB",
+      "name": "Jon Runyan",
+      "position": "G",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Von Miller",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Dominic Zvada",
-      "position": "PK",
-      "status": "Out",
+      "name": "Deonte Banks",
+      "position": "CB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1950,7 +1938,7 @@
     {
       "name": "Tavierre Thomas",
       "position": "S",
-      "status": "Out",
+      "status": "IR",
       "detail": ""
     },
     {

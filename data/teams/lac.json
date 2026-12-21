@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAC",
@@ -1828,18 +1828,6 @@
       "detail": ""
     },
     {
-      "name": "Jake Browning",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Alex Harkey",
-      "position": "G",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Tre' Harris",
       "position": "WR",
       "status": "Out",
@@ -1864,12 +1852,6 @@
       "detail": ""
     },
     {
-      "name": "Kyu Blu Kelly",
-      "position": "CB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "RJ Mickens",
       "position": "S",
       "status": "Questionable",
@@ -1879,12 +1861,6 @@
       "name": "Rodney Shelley",
       "position": "CB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Isas Waxter",
-      "position": "CB",
-      "status": "Out",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TEN",
@@ -1834,24 +1834,6 @@
       "detail": ""
     },
     {
-      "name": "Chandler Zavala",
-      "position": "G",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Tatum Bethune",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "DeMonte Capehart",
-      "position": "DT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "John Franklin-Myers",
       "position": "DE",
       "status": "Questionable",
@@ -1860,12 +1842,6 @@
     {
       "name": "Truman Jones",
       "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Corey Thornton",
-      "position": "CB",
       "status": "Out",
       "detail": ""
     },

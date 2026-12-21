@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PIT",
@@ -1822,38 +1822,20 @@
   },
   "injuries": [
     {
-      "name": "Drew Allar",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Eli Heidenreich",
-      "position": "RB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Mason Rudolph",
       "position": "QB",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Kaden Wetjen",
-      "position": "WR",
-      "status": "Out",
+      "name": "Keeanu Benton",
+      "position": "DT",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Sean Murphy-Bunting",
       "position": "CB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Esezi Otomewo",
-      "position": "DT",
       "status": "Out",
       "detail": ""
     },

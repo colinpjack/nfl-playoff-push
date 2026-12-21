@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -1800,18 +1800,6 @@
   },
   "injuries": [
     {
-      "name": "Salvon Ahmed",
-      "position": "RB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Case Keenum",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Colston Loveland",
       "position": "TE",
       "status": "Out",
@@ -1851,12 +1839,6 @@
       "name": "Dillon Thieneman",
       "position": "S",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jordan van den Berg",
-      "position": "DT",
-      "status": "Out",
       "detail": ""
     },
     {

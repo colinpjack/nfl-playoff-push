@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1834,12 +1834,6 @@
       "detail": ""
     },
     {
-      "name": "Ajani Cornelius",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Dallas Goedert",
       "position": "TE",
       "status": "Out",
@@ -1849,12 +1843,6 @@
       "name": "Joe Milton III",
       "position": "QB",
       "status": "Doubtful",
-      "detail": ""
-    },
-    {
-      "name": "Cole Payton",
-      "position": "QB",
-      "status": "Out",
       "detail": ""
     },
     {

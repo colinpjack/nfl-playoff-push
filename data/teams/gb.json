@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "GB",
@@ -1800,20 +1800,8 @@
   },
   "injuries": [
     {
-      "name": "Tanner Arkin",
-      "position": "TE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Aaron Banks",
       "position": "G",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jager Burton",
-      "position": "C",
       "status": "Out",
       "detail": ""
     },
@@ -1821,18 +1809,6 @@
       "name": "Josh Jacobs",
       "position": "RB",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Donovan Jennings",
-      "position": "G",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "MarShawn Lloyd",
-      "position": "RB",
-      "status": "Out",
       "detail": ""
     },
     {

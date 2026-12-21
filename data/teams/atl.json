@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1828,43 +1828,13 @@
       "detail": ""
     },
     {
-      "name": "Jam Miller",
-      "position": "RB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Bijan Robinson",
       "position": "RB",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Jack Strand",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Cameron Williams",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Olamide Zaccheaus",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Billy Bowman Jr.",
-      "position": "CB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Robert Longerbeam",
       "position": "CB",
       "status": "Out",
       "detail": ""

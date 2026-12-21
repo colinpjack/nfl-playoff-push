@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIN",
@@ -1800,38 +1800,8 @@
   },
   "injuries": [
     {
-      "name": "Max Brosmer",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jeshaun Jones",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Carson Wentz",
       "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Keshawn Banks",
-      "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Josh Ross",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jakobe Thomas",
-      "position": "S",
       "status": "Out",
       "detail": ""
     },

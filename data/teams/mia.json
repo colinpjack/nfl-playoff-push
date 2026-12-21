@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1822,20 +1822,8 @@
   },
   "injuries": [
     {
-      "name": "Brady Cook",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Ollie Gordon II",
       "position": "RB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Christian Haynes",
-      "position": "G",
       "status": "Out",
       "detail": ""
     },
@@ -1852,15 +1840,9 @@
       "detail": ""
     },
     {
-      "name": "Zayne Anderson",
-      "position": "S",
+      "name": "Jaylen Wright",
+      "position": "RB",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Marcellas Dial Jr.",
-      "position": "CB",
-      "status": "Out",
       "detail": ""
     },
     {

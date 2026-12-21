@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:41:09.711182-05:00",
+  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1822,24 +1822,6 @@
   },
   "injuries": [
     {
-      "name": "Shane Buechele",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Easton Kilty",
-      "position": "G",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Wanya Morris",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Drew Ogletree",
       "position": "TE",
       "status": "Out",
@@ -1848,7 +1830,7 @@
     {
       "name": "CJ Allen",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {
@@ -1858,15 +1840,9 @@
       "detail": ""
     },
     {
-      "name": "Tim Smith",
-      "position": "DT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Grover Stewart",
       "position": "DT",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {
@@ -1927,12 +1903,6 @@
       "name": "Carson Towt",
       "position": "TE",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Kenneth Harris",
-      "position": "CB",
-      "status": "Out",
       "detail": ""
     }
   ],
