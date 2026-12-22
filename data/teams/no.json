@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:46:54.342643-05:00",
+  "generatedAt": "2026-12-22T11:39:44.040870-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NO",
@@ -309,7 +309,7 @@
       "ypg": 398.1,
       "yapg": 355.8,
       "to": 0,
-      "playoffPct": 98.46,
+      "playoffPct": 98.5,
       "powerRank": 5,
       "gb": "+2",
       "gbValue": -2.0,
@@ -345,7 +345,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 91.82,
+      "playoffPct": 92.06,
       "powerRank": 26,
       "gb": "0.5",
       "gbValue": 0.5,
@@ -417,7 +417,7 @@
       "ypg": 404.4,
       "yapg": 355.6,
       "to": 6,
-      "playoffPct": 99.98,
+      "playoffPct": 100.0,
       "powerRank": 8,
       "gb": "+2",
       "gbValue": -2.0,
@@ -453,7 +453,7 @@
       "ypg": 317.2,
       "yapg": 305.4,
       "to": 5,
-      "playoffPct": 99.1,
+      "playoffPct": 99.02,
       "powerRank": 10,
       "gb": "+1",
       "gbValue": -1.0,
@@ -489,7 +489,7 @@
       "ypg": 347.3,
       "yapg": 271.1,
       "to": 2,
-      "playoffPct": 77.38,
+      "playoffPct": 77.66,
       "powerRank": 1,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,7 +525,7 @@
       "ypg": 381.4,
       "yapg": 305.4,
       "to": 0,
-      "playoffPct": 18.1,
+      "playoffPct": 18.02,
       "powerRank": 16,
       "gb": "1",
       "gbValue": 1.0,
@@ -561,7 +561,7 @@
       "ypg": 357.6,
       "yapg": 337.9,
       "to": 7,
-      "playoffPct": 6.98,
+      "playoffPct": 6.8,
       "powerRank": 6,
       "gb": "1",
       "gbValue": 1.0,
@@ -597,7 +597,7 @@
       "ypg": 338.1,
       "yapg": 362.7,
       "to": 11,
-      "playoffPct": 5.92,
+      "playoffPct": 5.6,
       "powerRank": 20,
       "gb": "2.5",
       "gbValue": 2.5,
@@ -669,7 +669,7 @@
       "ypg": 375.6,
       "yapg": 396.5,
       "to": -6,
-      "playoffPct": 2.26,
+      "playoffPct": 2.34,
       "powerRank": 27,
       "gb": "4",
       "gbValue": 4.0,
@@ -1001,7 +1001,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 91.82,
+      "playoffPct": 92.06,
       "powerRank": 26
     },
     {
@@ -1031,7 +1031,7 @@
       "ypg": 398.1,
       "yapg": 355.8,
       "to": 0,
-      "playoffPct": 98.46,
+      "playoffPct": 98.5,
       "powerRank": 5
     },
     {
@@ -1824,7 +1824,7 @@
     {
       "name": "Barion Brown",
       "position": "WR",
-      "status": "Out",
+      "status": "Doubtful",
       "detail": ""
     },
     {
@@ -1842,13 +1842,13 @@
     {
       "name": "Martin Emerson Jr.",
       "position": "CB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Pete Werner",
       "position": "LB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {

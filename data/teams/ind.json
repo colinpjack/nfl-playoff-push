@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:46:54.342643-05:00",
+  "generatedAt": "2026-12-22T11:39:44.040870-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -381,7 +381,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 94.34,
+      "playoffPct": 94.44,
       "powerRank": 23,
       "gb": "+1",
       "gbValue": -1.0,
@@ -417,7 +417,7 @@
       "ypg": 378.3,
       "yapg": 313.4,
       "to": 5,
-      "playoffPct": 98.36,
+      "playoffPct": 98.22,
       "powerRank": 13,
       "gb": "+1",
       "gbValue": -1.0,
@@ -453,7 +453,7 @@
       "ypg": 324.6,
       "yapg": 315.7,
       "to": 8,
-      "playoffPct": 57.9,
+      "playoffPct": 58.12,
       "powerRank": 19,
       "gb": "+0.5",
       "gbValue": -0.5,
@@ -489,7 +489,7 @@
       "ypg": 353.6,
       "yapg": 350.6,
       "to": -7,
-      "playoffPct": 87.22,
+      "playoffPct": 87.08,
       "powerRank": 14,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,7 +525,7 @@
       "ypg": 345.3,
       "yapg": 333.6,
       "to": -3,
-      "playoffPct": 61.92,
+      "playoffPct": 61.98,
       "powerRank": 12,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -561,7 +561,7 @@
       "ypg": 352.9,
       "yapg": 341.0,
       "to": 1,
-      "playoffPct": 0.22,
+      "playoffPct": 0.14,
       "powerRank": 18,
       "gb": "3",
       "gbValue": 3.0,
@@ -633,7 +633,7 @@
       "ypg": 343.4,
       "yapg": 341.6,
       "to": 5,
-      "playoffPct": 0.04,
+      "playoffPct": 0.02,
       "powerRank": 11,
       "gb": "3",
       "gbValue": 3.0,
@@ -888,7 +888,7 @@
       "ypg": 352.9,
       "yapg": 341.0,
       "to": 1,
-      "playoffPct": 0.22,
+      "playoffPct": 0.14,
       "powerRank": 18,
       "gb": "5",
       "gbValue": 5.0,
@@ -1031,7 +1031,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 94.34,
+      "playoffPct": 94.44,
       "powerRank": 23
     },
     {
@@ -1154,7 +1154,7 @@
       "ypg": 352.9,
       "yapg": 341.0,
       "to": 1,
-      "playoffPct": 0.22,
+      "playoffPct": 0.14,
       "powerRank": 18
     },
     {
@@ -1824,25 +1824,25 @@
     {
       "name": "Drew Ogletree",
       "position": "TE",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "CJ Allen",
       "position": "LB",
-      "status": "Doubtful",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
       "name": "Arden Key",
       "position": "DE",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Grover Stewart",
       "position": "DT",
-      "status": "Doubtful",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
