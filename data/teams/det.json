@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:04:38.852549-05:00",
+  "generatedAt": "2026-12-22T03:46:54.342643-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DET",
@@ -102,11 +102,11 @@
     }
   },
   "playoffOdds": {
-    "percent": 100.0,
+    "percent": 99.98,
     "sims": 5000,
-    "note": "Division title in 54.7% of sims, wild card in 45.3%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 54.7,
-    "wildcardPercent": 45.3
+    "note": "Division title in 55.8% of sims, wild card in 44.2%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "divisionPercent": 55.82,
+    "wildcardPercent": 44.16
   },
   "kpis": [
     {
@@ -309,7 +309,7 @@
       "ypg": 398.1,
       "yapg": 355.8,
       "to": 0,
-      "playoffPct": 98.6,
+      "playoffPct": 98.46,
       "powerRank": 5,
       "gb": "+2",
       "gbValue": -2.0,
@@ -345,7 +345,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 93.2,
+      "playoffPct": 91.82,
       "powerRank": 26,
       "gb": "0.5",
       "gbValue": 0.5,
@@ -381,7 +381,7 @@
       "ypg": 399.2,
       "yapg": 376.1,
       "to": 8,
-      "playoffPct": 99.64,
+      "playoffPct": 99.6,
       "powerRank": 7,
       "gb": "1",
       "gbValue": 1.0,
@@ -417,7 +417,7 @@
       "ypg": 404.4,
       "yapg": 355.6,
       "to": 6,
-      "playoffPct": 100.0,
+      "playoffPct": 99.98,
       "powerRank": 8,
       "gb": "+2",
       "gbValue": -2.0,
@@ -453,8 +453,8 @@
       "ypg": 317.2,
       "yapg": 305.4,
       "to": 5,
-      "playoffPct": 99.0,
-      "powerRank": 11,
+      "playoffPct": 99.1,
+      "powerRank": 10,
       "gb": "+1",
       "gbValue": -1.0,
       "path": "Wild card",
@@ -489,7 +489,7 @@
       "ypg": 347.3,
       "yapg": 271.1,
       "to": 2,
-      "playoffPct": 77.4,
+      "playoffPct": 77.38,
       "powerRank": 1,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,7 +525,7 @@
       "ypg": 381.4,
       "yapg": 305.4,
       "to": 0,
-      "playoffPct": 18.18,
+      "playoffPct": 18.1,
       "powerRank": 16,
       "gb": "1",
       "gbValue": 1.0,
@@ -561,7 +561,7 @@
       "ypg": 357.6,
       "yapg": 337.9,
       "to": 7,
-      "playoffPct": 6.82,
+      "playoffPct": 6.98,
       "powerRank": 6,
       "gb": "1",
       "gbValue": 1.0,
@@ -597,7 +597,7 @@
       "ypg": 338.1,
       "yapg": 362.7,
       "to": 11,
-      "playoffPct": 5.04,
+      "playoffPct": 5.92,
       "powerRank": 20,
       "gb": "2.5",
       "gbValue": 2.5,
@@ -633,7 +633,7 @@
       "ypg": 336.1,
       "yapg": 333.6,
       "to": 4,
-      "playoffPct": 0.36,
+      "playoffPct": 0.4,
       "powerRank": 17,
       "gb": "4",
       "gbValue": 4.0,
@@ -669,7 +669,7 @@
       "ypg": 375.6,
       "yapg": 396.5,
       "to": -6,
-      "playoffPct": 1.76,
+      "playoffPct": 2.26,
       "powerRank": 27,
       "gb": "4",
       "gbValue": 4.0,
@@ -851,7 +851,7 @@
       "ypg": 398.1,
       "yapg": 355.8,
       "to": 0,
-      "playoffPct": 98.6,
+      "playoffPct": 98.46,
       "powerRank": 5,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -888,7 +888,7 @@
       "ypg": 404.4,
       "yapg": 355.6,
       "to": 6,
-      "playoffPct": 100.0,
+      "playoffPct": 99.98,
       "powerRank": 8,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -925,8 +925,8 @@
       "ypg": 317.2,
       "yapg": 305.4,
       "to": 5,
-      "playoffPct": 99.0,
-      "powerRank": 11,
+      "playoffPct": 99.1,
+      "powerRank": 10,
       "gb": "1",
       "gbValue": 1.0,
       "path": "Wild card",
@@ -962,7 +962,7 @@
       "ypg": 357.6,
       "yapg": 337.9,
       "to": 7,
-      "playoffPct": 6.82,
+      "playoffPct": 6.98,
       "powerRank": 6,
       "gb": "3",
       "gbValue": 3.0,
@@ -1001,7 +1001,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 93.2,
+      "playoffPct": 91.82,
       "powerRank": 26
     },
     {
@@ -1031,7 +1031,7 @@
       "ypg": 398.1,
       "yapg": 355.8,
       "to": 0,
-      "playoffPct": 98.6,
+      "playoffPct": 98.46,
       "powerRank": 5
     },
     {
@@ -1061,7 +1061,7 @@
       "ypg": 399.2,
       "yapg": 376.1,
       "to": 8,
-      "playoffPct": 99.64,
+      "playoffPct": 99.6,
       "powerRank": 7
     },
     {
@@ -1124,7 +1124,7 @@
       "ypg": 398.1,
       "yapg": 355.8,
       "to": 0,
-      "playoffPct": 98.6,
+      "playoffPct": 98.46,
       "powerRank": 5
     },
     {
@@ -1154,7 +1154,7 @@
       "ypg": 404.4,
       "yapg": 355.6,
       "to": 6,
-      "playoffPct": 100.0,
+      "playoffPct": 99.98,
       "powerRank": 8
     },
     {
@@ -1184,8 +1184,8 @@
       "ypg": 317.2,
       "yapg": 305.4,
       "to": 5,
-      "playoffPct": 99.0,
-      "powerRank": 11
+      "playoffPct": 99.1,
+      "powerRank": 10
     },
     {
       "abbr": "GB",
@@ -1214,7 +1214,7 @@
       "ypg": 357.6,
       "yapg": 337.9,
       "to": 7,
-      "playoffPct": 6.82,
+      "playoffPct": 6.98,
       "powerRank": 6
     }
   ],
@@ -1361,8 +1361,8 @@
       "date": "2026-12-27T21:25Z",
       "homeAbbr": "KC",
       "awayAbbr": "SF",
-      "homeWinPct": 51,
-      "awayWinPct": 49,
+      "homeWinPct": 50,
+      "awayWinPct": 50,
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The 49ers hold the No. 1 seed. A loss helps the cut line.",
@@ -1377,6 +1377,28 @@
       "interest": "Lions game",
       "tagClass": "jays",
       "note": "The Lions are at home against the Giants.",
+      "live": false
+    },
+    {
+      "date": "2027-01-03T05:00Z",
+      "homeAbbr": "TB",
+      "awayAbbr": "LAR",
+      "homeWinPct": 44,
+      "awayWinPct": 56,
+      "interest": "NFC game",
+      "tagClass": "race",
+      "note": "Two clubs still in the NFC picture.",
+      "live": false
+    },
+    {
+      "date": "2027-01-03T05:00Z",
+      "homeAbbr": "JAX",
+      "awayAbbr": "WSH",
+      "homeWinPct": 74,
+      "awayWinPct": 26,
+      "interest": "NFC game",
+      "tagClass": "race",
+      "note": "Two clubs still in the NFC picture.",
       "live": false
     }
   ],
@@ -1623,8 +1645,8 @@
         "name": "New England Patriots",
         "nickname": "Patriots",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-        "record": "7-6",
-        "pct": 0.5384615384615384
+        "record": "8-6",
+        "pct": 0.5714285714285714
       },
       "divisionGame": false,
       "conferenceGame": false,

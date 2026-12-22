@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:04:38.852549-05:00",
+  "generatedAt": "2026-12-22T03:46:54.342643-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -39,86 +39,86 @@
     "rootingBlurb": "Who needs to lose for the division or the cut line to get closer. Not a betting line, and not a live in-game number."
   },
   "ticker": [
-    "NE 7-6",
-    "AFC NO. 8",
-    "POWER NO. 10",
-    "L1",
-    "POINT DIFF +5",
-    "4.5 GB OF BUF IN THE EAST",
-    "0.5 GB OF THE CUT LINE",
-    "NEXT MON @ KC",
+    "NE 8-6",
+    "AFC NO. 7",
+    "POWER NO. 14",
+    "W1",
+    "POINT DIFF +8",
+    "4 GB OF BUF IN THE EAST",
+    "\u2014 GB OF THE CUT LINE",
+    "NEXT SUN @ NYJ",
     "BYE WEEK 11",
-    "PASSER RATING 92.4"
+    "PASSER RATING 93.3"
   ],
   "narrative": {
-    "kicker": "AFC playoff race",
-    "headline": "A half-game off the cut line",
-    "blurb": "The Patriots are 7-6 with a +5 point differential, a half-game behind the last AFC playoff spot, and 4.5 games back of the Bills in the East. 4 games left, starting Monday at the Chiefs."
+    "kicker": "Inside the AFC field",
+    "headline": "Holding the No. 7 seed",
+    "blurb": "The Patriots are 8-6 and currently in, sitting on the cut line."
   },
   "chips": [
     {
       "label": "Record",
-      "value": "7-6"
+      "value": "8-6"
     },
     {
       "label": "AFC seed",
-      "value": "No. 8"
+      "value": "No. 7"
     },
     {
       "label": "Power rank",
-      "value": "No. 10"
+      "value": "No. 14"
     },
     {
       "label": "Streak",
-      "value": "L1"
+      "value": "W1"
     },
     {
       "label": "Next",
-      "value": "Mon @ KC"
+      "value": "Sun @ NYJ"
     },
     {
       "label": "Point diff",
-      "value": "+5"
+      "value": "+8"
     },
     {
       "label": "Projected wins",
-      "value": "9.0"
+      "value": "9.5"
     }
   ],
   "meters": {
     "primary": {
-      "label": "Games back of the cut line",
-      "value": "0.5",
-      "sub": "of the No. 7 seed \u00b7 CLE 8-6",
+      "label": "AFC playoff seed",
+      "value": "#7",
+      "sub": "Inside the field of seven",
       "heatLabel": "Season left",
-      "heat": 24,
-      "heatText": "4 left"
+      "heat": 18,
+      "heatText": "3 left"
     },
     "third": {
       "label": "Magic number to win the East",
-      "value": "9",
+      "value": "8",
       "sub": "NE wins + BUF losses",
       "note": "The Bills are the team to catch. Elimination number vs the Bills is 0."
     }
   },
   "playoffOdds": {
-    "percent": 65.28,
+    "percent": 87.22,
     "sims": 5000,
-    "note": "Division title in 0.0% of sims, wild card in 65.3%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "note": "Division title in 0.0% of sims, wild card in 87.2%. Point differential, shrunk toward average, plus home field. Not a betting line.",
     "divisionPercent": 0.0,
-    "wildcardPercent": 65.28
+    "wildcardPercent": 87.22
   },
   "kpis": [
     {
       "stat": "W-L",
       "label": "Record",
-      "value": "7-6",
-      "hint": "L1"
+      "value": "8-6",
+      "hint": "W1"
     },
     {
       "stat": "DIFF",
       "label": "Point diff",
-      "value": "+5",
+      "value": "+8",
       "hint": "Points scored minus points allowed"
     },
     {
@@ -130,32 +130,32 @@
     {
       "stat": "PA",
       "label": "Points allowed",
-      "value": "22.0",
+      "value": "21.9",
       "hint": "Per game. Lower is the whole defense"
     },
     {
       "stat": "YPG",
       "label": "Yards / game",
-      "value": "352.2",
+      "value": "353.6",
       "hint": "Total offense, pass plus rush"
     },
     {
       "stat": "YPG",
       "label": "Yards allowed",
-      "value": "356.8",
+      "value": "350.6",
       "hint": "What the defense is giving up"
     },
     {
       "stat": "TO",
       "label": "Turnover margin",
-      "value": "-6",
+      "value": "-7",
       "hint": "Takeaways minus giveaways"
     },
     {
       "stat": "3rd",
       "label": "Third down",
-      "value": "38%",
-      "hint": "61-159 \u00b7 around 40% is average"
+      "value": "40%",
+      "hint": "70-176 \u00b7 around 40% is average"
     },
     {
       "stat": "RZ",
@@ -166,7 +166,7 @@
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "-5",
+      "value": "-7",
       "hint": "Sacks recorded minus sacks allowed"
     },
     {
@@ -178,7 +178,7 @@
     {
       "stat": "CONF",
       "label": "Conference",
-      "value": "7-1",
+      "value": "8-1",
       "hint": "AFC record. Matters once division record is tied"
     }
   ],
@@ -186,22 +186,22 @@
     {
       "stat": "DIFF",
       "label": "Point differential",
-      "value": "+5",
+      "value": "+8",
       "detail": "The cleanest 'are they actually this good?' check.",
       "direction": "up"
     },
     {
       "stat": "PPG",
       "label": "Scoring margin / game",
-      "value": "+0.4",
-      "detail": "22.4 scored, 22.0 allowed.",
+      "value": "+0.6",
+      "detail": "22.4 scored, 21.9 allowed.",
       "direction": "up"
     },
     {
       "stat": "3rd",
       "label": "Third down",
-      "value": "38%",
-      "detail": "61-159",
+      "value": "40%",
+      "detail": "70-176",
       "direction": "flat"
     },
     {
@@ -214,30 +214,30 @@
     {
       "stat": "SACK",
       "label": "Sack margin",
-      "value": "-5",
+      "value": "-7",
       "detail": "Pass rush minus pass protection.",
       "direction": "down"
     },
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "29:59",
+      "value": "30:04",
       "detail": "Per game. Thirty minutes is a split clock.",
-      "direction": "flat"
+      "direction": "up"
     }
   ],
   "paths": {
     "division": {
       "title": "AFC East",
-      "value": "4.5 GB",
+      "value": "4 GB",
       "detail": "The Bills lead at 12-2. The Patriots are 4-0 inside the division. Win the East and the seed is automatic.",
       "in": false
     },
     "wildcard": {
       "title": "Wild card",
-      "value": "0.5 GB",
-      "detail": "The Browns hold the last berth at 8-6. Three wild cards get in after the four division winners.",
-      "in": false
+      "value": "IN",
+      "detail": "The Patriots hold the last berth at 8-6. Three wild cards get in after the four division winners.",
+      "in": true
     }
   },
   "tableBlurb": "Seven AFC clubs play on: four division winners and three wild cards. The line under the seventh seed is the whole race.",
@@ -381,7 +381,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 96.82,
+      "playoffPct": 94.34,
       "powerRank": 23,
       "gb": "+1",
       "gbValue": -1.0,
@@ -399,28 +399,28 @@
       "division": "AFC West",
       "seed": 5,
       "wins": 9,
-      "losses": 4,
+      "losses": 5,
       "ties": 0,
-      "record": "9-4",
-      "pct": 0.692,
-      "pf": 318,
-      "pa": 216,
-      "diff": 102,
-      "ppg": 24.5,
-      "papg": 16.6,
-      "streak": "L1",
+      "record": "9-5",
+      "pct": 0.643,
+      "pf": 338,
+      "pa": 239,
+      "diff": 99,
+      "ppg": 24.1,
+      "papg": 17.1,
+      "streak": "L2",
       "divisionRecord": "3-1",
-      "conferenceRecord": "6-3",
-      "home": "5-0",
+      "conferenceRecord": "6-4",
+      "home": "5-1",
       "road": "4-4",
-      "gr": 4,
-      "ypg": 386.6,
-      "yapg": 308.9,
-      "to": 4,
-      "playoffPct": 99.36,
+      "gr": 3,
+      "ypg": 378.3,
+      "yapg": 313.4,
+      "to": 5,
+      "playoffPct": 98.36,
       "powerRank": 13,
-      "gb": "+1.5",
-      "gbValue": -1.5,
+      "gb": "+1",
+      "gbValue": -1.0,
       "path": "Wild card",
       "inField": true,
       "isFocus": false,
@@ -453,7 +453,7 @@
       "ypg": 324.6,
       "yapg": 315.7,
       "to": 8,
-      "playoffPct": 67.52,
+      "playoffPct": 57.9,
       "powerRank": 19,
       "gb": "+0.5",
       "gbValue": -0.5,
@@ -463,13 +463,49 @@
       "isCut": false
     },
     {
+      "abbr": "NE",
+      "name": "New England Patriots",
+      "nickname": "Patriots",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+      "conference": "AFC",
+      "division": "AFC East",
+      "seed": 7,
+      "wins": 8,
+      "losses": 6,
+      "ties": 0,
+      "record": "8-6",
+      "pct": 0.571,
+      "pf": 314,
+      "pa": 306,
+      "diff": 8,
+      "ppg": 22.4,
+      "papg": 21.9,
+      "streak": "W1",
+      "divisionRecord": "4-0",
+      "conferenceRecord": "8-1",
+      "home": "4-2",
+      "road": "4-4",
+      "gr": 3,
+      "ypg": 353.6,
+      "yapg": 350.6,
+      "to": -7,
+      "playoffPct": 87.22,
+      "powerRank": 14,
+      "gb": "\u2014",
+      "gbValue": 0.0,
+      "path": "Wild card",
+      "inField": true,
+      "isFocus": true,
+      "isCut": true
+    },
+    {
       "abbr": "CLE",
       "name": "Cleveland Browns",
       "nickname": "Browns",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
       "conference": "AFC",
       "division": "AFC North",
-      "seed": 7,
+      "seed": 8,
       "wins": 8,
       "losses": 6,
       "ties": 0,
@@ -489,49 +525,13 @@
       "ypg": 345.3,
       "yapg": 333.6,
       "to": -3,
-      "playoffPct": 70.66,
-      "powerRank": 14,
+      "playoffPct": 61.92,
+      "powerRank": 12,
       "gb": "\u2014",
       "gbValue": 0.0,
-      "path": "Wild card",
-      "inField": true,
-      "isFocus": false,
-      "isCut": true
-    },
-    {
-      "abbr": "NE",
-      "name": "New England Patriots",
-      "nickname": "Patriots",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-      "conference": "AFC",
-      "division": "AFC East",
-      "seed": 8,
-      "wins": 7,
-      "losses": 6,
-      "ties": 0,
-      "record": "7-6",
-      "pct": 0.538,
-      "pf": 291,
-      "pa": 286,
-      "diff": 5,
-      "ppg": 22.4,
-      "papg": 22.0,
-      "streak": "L1",
-      "divisionRecord": "4-0",
-      "conferenceRecord": "7-1",
-      "home": "4-2",
-      "road": "3-4",
-      "gr": 4,
-      "ypg": 352.2,
-      "yapg": 356.8,
-      "to": -6,
-      "playoffPct": 65.28,
-      "powerRank": 10,
-      "gb": "0.5",
-      "gbValue": 0.5,
       "path": "Outside",
       "inField": false,
-      "isFocus": true,
+      "isFocus": false,
       "isCut": false
     },
     {
@@ -561,7 +561,7 @@
       "ypg": 352.9,
       "yapg": 341.0,
       "to": 1,
-      "playoffPct": 0.26,
+      "playoffPct": 0.22,
       "powerRank": 18,
       "gb": "3",
       "gbValue": 3.0,
@@ -597,7 +597,7 @@
       "ypg": 339.4,
       "yapg": 390.9,
       "to": 6,
-      "playoffPct": 0.02,
+      "playoffPct": 0.0,
       "powerRank": 28,
       "gb": "3",
       "gbValue": 3.0,
@@ -633,8 +633,8 @@
       "ypg": 343.4,
       "yapg": 341.6,
       "to": 5,
-      "playoffPct": 0.08,
-      "powerRank": 12,
+      "playoffPct": 0.04,
+      "powerRank": 11,
       "gb": "3",
       "gbValue": 3.0,
       "path": "Outside",
@@ -868,32 +868,32 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
       "conference": "AFC",
       "division": "AFC East",
-      "seed": 8,
-      "wins": 7,
+      "seed": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0,
-      "record": "7-6",
-      "pct": 0.538,
-      "pf": 291,
-      "pa": 286,
-      "diff": 5,
+      "record": "8-6",
+      "pct": 0.571,
+      "pf": 314,
+      "pa": 306,
+      "diff": 8,
       "ppg": 22.4,
-      "papg": 22.0,
-      "streak": "L1",
+      "papg": 21.9,
+      "streak": "W1",
       "divisionRecord": "4-0",
-      "conferenceRecord": "7-1",
+      "conferenceRecord": "8-1",
       "home": "4-2",
-      "road": "3-4",
-      "gr": 4,
-      "ypg": 352.2,
-      "yapg": 356.8,
-      "to": -6,
-      "playoffPct": 65.28,
-      "powerRank": 10,
-      "gb": "4.5",
-      "gbValue": 4.5,
-      "path": "Outside",
-      "inField": false,
+      "road": "4-4",
+      "gr": 3,
+      "ypg": 353.6,
+      "yapg": 350.6,
+      "to": -7,
+      "playoffPct": 87.22,
+      "powerRank": 14,
+      "gb": "4",
+      "gbValue": 4.0,
+      "path": "Wild card",
+      "inField": true,
       "isFocus": true,
       "isCut": false,
       "divisionCut": false
@@ -925,8 +925,8 @@
       "ypg": 343.4,
       "yapg": 341.6,
       "to": 5,
-      "playoffPct": 0.08,
-      "powerRank": 12,
+      "playoffPct": 0.04,
+      "powerRank": 11,
       "gb": "7",
       "gbValue": 7.0,
       "path": "Outside",
@@ -1031,7 +1031,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 96.82,
+      "playoffPct": 94.34,
       "powerRank": 23
     },
     {
@@ -1134,28 +1134,28 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
       "conference": "AFC",
       "division": "AFC East",
-      "seed": 8,
-      "wins": 7,
+      "seed": 7,
+      "wins": 8,
       "losses": 6,
       "ties": 0,
-      "record": "7-6",
-      "pct": 0.538,
-      "pf": 291,
-      "pa": 286,
-      "diff": 5,
+      "record": "8-6",
+      "pct": 0.571,
+      "pf": 314,
+      "pa": 306,
+      "diff": 8,
       "ppg": 22.4,
-      "papg": 22.0,
-      "streak": "L1",
+      "papg": 21.9,
+      "streak": "W1",
       "divisionRecord": "4-0",
-      "conferenceRecord": "7-1",
+      "conferenceRecord": "8-1",
       "home": "4-2",
-      "road": "3-4",
-      "gr": 4,
-      "ypg": 352.2,
-      "yapg": 356.8,
-      "to": -6,
-      "playoffPct": 65.28,
-      "powerRank": 10
+      "road": "4-4",
+      "gr": 3,
+      "ypg": 353.6,
+      "yapg": 350.6,
+      "to": -7,
+      "playoffPct": 87.22,
+      "powerRank": 14
     },
     {
       "abbr": "NYJ",
@@ -1184,8 +1184,8 @@
       "ypg": 343.4,
       "yapg": 341.6,
       "to": 5,
-      "playoffPct": 0.08,
-      "powerRank": 12
+      "playoffPct": 0.04,
+      "powerRank": 11
     },
     {
       "abbr": "MIA",
@@ -1219,42 +1219,14 @@
     }
   ],
   "remaining": {
-    "games": 4,
+    "games": 3,
     "home": 2,
-    "away": 2,
+    "away": 1,
     "division": 2,
     "bye": 11,
-    "sos": 0.477
+    "sos": 0.405
   },
   "schedule": [
-    {
-      "id": "401873139",
-      "date": "2026-12-22T01:15Z",
-      "week": 15,
-      "isHome": false,
-      "opponent": {
-        "abbr": "KC",
-        "name": "Kansas City Chiefs",
-        "nickname": "Chiefs",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-        "record": "9-4",
-        "pct": 0.6923076923076923
-      },
-      "divisionGame": false,
-      "conferenceGame": true,
-      "venue": "Arrowhead Stadium",
-      "broadcast": "ESPN, ABC",
-      "detail": "8:55 - 2nd",
-      "live": true,
-      "final": false,
-      "winPct": 33,
-      "homeAbbr": "KC",
-      "awayAbbr": "NE",
-      "homeScore": null,
-      "awayScore": null,
-      "usScore": null,
-      "themScore": null
-    },
     {
       "id": "401873151",
       "date": "2026-12-27T18:00Z",
@@ -1275,7 +1247,7 @@
       "detail": "12/27 - 1:00 PM EST",
       "live": false,
       "final": false,
-      "winPct": 51,
+      "winPct": 52,
       "homeAbbr": "NYJ",
       "awayAbbr": "NE",
       "homeScore": null,
@@ -1342,17 +1314,6 @@
   ],
   "rooting": [
     {
-      "date": "2026-12-22T01:15Z",
-      "homeAbbr": "KC",
-      "awayAbbr": "NE",
-      "homeWinPct": 67,
-      "awayWinPct": 33,
-      "interest": "Patriots game",
-      "tagClass": "jays",
-      "note": "The Patriots are on the road against the Chiefs.",
-      "live": true
-    },
-    {
       "date": "2026-12-25T01:15Z",
       "homeAbbr": "PHI",
       "awayAbbr": "HOU",
@@ -1389,8 +1350,8 @@
       "date": "2026-12-27T18:00Z",
       "homeAbbr": "NYJ",
       "awayAbbr": "NE",
-      "homeWinPct": 49,
-      "awayWinPct": 51,
+      "homeWinPct": 48,
+      "awayWinPct": 52,
       "interest": "Patriots game",
       "tagClass": "jays",
       "note": "The Patriots are on the road against the Jets.",
@@ -1409,17 +1370,6 @@
     },
     {
       "date": "2026-12-27T18:00Z",
-      "homeAbbr": "BAL",
-      "awayAbbr": "CLE",
-      "homeWinPct": 48,
-      "awayWinPct": 52,
-      "interest": "Need a loss",
-      "tagClass": "need",
-      "note": "The Browns hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
-    },
-    {
-      "date": "2026-12-27T18:00Z",
       "homeAbbr": "PIT",
       "awayAbbr": "CAR",
       "homeWinPct": 52,
@@ -1427,6 +1377,28 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Steelers hold the No. 6 seed. A loss helps the cut line.",
+      "live": false
+    },
+    {
+      "date": "2026-12-27T18:00Z",
+      "homeAbbr": "BAL",
+      "awayAbbr": "CLE",
+      "homeWinPct": 48,
+      "awayWinPct": 52,
+      "interest": "AFC game",
+      "tagClass": "race",
+      "note": "Two clubs still in the AFC picture.",
+      "live": false
+    },
+    {
+      "date": "2026-12-27T21:05Z",
+      "homeAbbr": "LV",
+      "awayAbbr": "TEN",
+      "homeWinPct": 57,
+      "awayWinPct": 43,
+      "interest": "AFC game",
+      "tagClass": "race",
+      "note": "Two clubs still in the AFC picture.",
       "live": false
     }
   ],
@@ -1807,13 +1779,42 @@
       "usScore": "9",
       "themScore": "10",
       "result": "L"
+    },
+    {
+      "id": "401873139",
+      "date": "2026-12-22T01:15Z",
+      "week": 15,
+      "isHome": false,
+      "opponent": {
+        "abbr": "KC",
+        "name": "Kansas City Chiefs",
+        "nickname": "Chiefs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+        "record": "9-5",
+        "pct": 0.6428571428571429
+      },
+      "divisionGame": false,
+      "conferenceGame": true,
+      "venue": "Arrowhead Stadium",
+      "broadcast": "ESPN, ABC",
+      "detail": "Final",
+      "live": false,
+      "final": true,
+      "winPct": null,
+      "homeAbbr": "KC",
+      "awayAbbr": "NE",
+      "homeScore": "20",
+      "awayScore": "23",
+      "usScore": "23",
+      "themScore": "20",
+      "result": "W"
     }
   ],
   "recentBlurb": "The games already in the book.",
   "tiebreak": {
     "division": "4-0",
-    "conference": "7-1",
-    "diff": "+5",
+    "conference": "8-1",
+    "diff": "+8",
     "headToHead": "Head-to-head inside the East: W 29\u201326 @ BUF; W 26\u201319 vs NYJ; W 24\u201319 @ MIA; W 26\u201324 vs BUF.",
     "detail": "If the East finishes level, the NFL starts with head-to-head, then division record, then common games, then conference record. Point differential is the eye test. It is not the first tiebreaker.",
     "elimination": 0,
@@ -1824,6 +1825,12 @@
       "name": "Dametrious Crownover",
       "position": "OT",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Reggie Gilliam",
+      "position": "FB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1920,8 +1927,8 @@
         "position": "RB",
         "jersey": "38",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4569173.png",
-        "line": "156 CAR, 638 YDS, 5 TD",
-        "value": "638",
+        "line": "179 CAR, 719 YDS, 5 TD",
+        "value": "719",
         "statLabel": "YDS"
       },
       {
@@ -1930,8 +1937,8 @@
         "position": "WR",
         "jersey": "3",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427095.png",
-        "line": "42 REC, 583 YDS, 4 TD",
-        "value": "583",
+        "line": "44 REC, 608 YDS, 4 TD",
+        "value": "608",
         "statLabel": "YDS"
       },
       {
@@ -1940,18 +1947,8 @@
         "position": "TE",
         "jersey": "85",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3046439.png",
-        "line": "44 REC, 497 YDS, 3 TD",
-        "value": "497",
-        "statLabel": "YDS"
-      },
-      {
-        "id": "2991662",
-        "name": "Mack Hollins",
-        "position": "WR",
-        "jersey": "13",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2991662.png",
-        "line": "33 REC, 381 YDS, 2 TD",
-        "value": "381",
+        "line": "49 REC, 537 YDS, 4 TD",
+        "value": "537",
         "statLabel": "YDS"
       },
       {
@@ -1960,8 +1957,18 @@
         "position": "TE",
         "jersey": "82",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4831959.png",
-        "line": "22 REC, 361 YDS, 3 TD",
-        "value": "361",
+        "line": "25 REC, 436 YDS, 4 TD",
+        "value": "436",
+        "statLabel": "YDS"
+      },
+      {
+        "id": "2991662",
+        "name": "Mack Hollins",
+        "position": "WR",
+        "jersey": "13",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2991662.png",
+        "line": "38 REC, 414 YDS, 2 TD",
+        "value": "414",
         "statLabel": "YDS"
       },
       {
@@ -1970,8 +1977,8 @@
         "position": "WR",
         "jersey": "87",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361432.png",
-        "line": "19 REC, 344 YDS, 3 TD",
-        "value": "344",
+        "line": "22 REC, 371 YDS, 3 TD",
+        "value": "371",
         "statLabel": "YDS"
       },
       {
@@ -1980,8 +1987,8 @@
         "position": "RB",
         "jersey": "9",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431431.png",
-        "line": "78 CAR, 324 YDS, 1 TD",
-        "value": "324",
+        "line": "83 CAR, 346 YDS, 1 TD",
+        "value": "346",
         "statLabel": "YDS"
       },
       {
@@ -2002,8 +2009,8 @@
         "position": "LB",
         "jersey": "53",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4245273.png",
-        "line": "103",
-        "value": "103",
+        "line": "112",
+        "value": "112",
         "statLabel": "TKL"
       },
       {
@@ -2012,8 +2019,8 @@
         "position": "LB",
         "jersey": "14",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3129446.png",
-        "line": "85",
-        "value": "85",
+        "line": "92",
+        "value": "92",
         "statLabel": "TKL"
       },
       {
@@ -2022,8 +2029,8 @@
         "position": "S",
         "jersey": "31",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2574056.png",
-        "line": "72 \u00b7 2 INT",
-        "value": "72",
+        "line": "76 \u00b7 2 INT",
+        "value": "76",
         "statLabel": "TKL"
       },
       {
@@ -2032,8 +2039,8 @@
         "position": "CB",
         "jersey": "25",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241720.png",
-        "line": "60 \u00b7 2 INT",
-        "value": "60",
+        "line": "65 \u00b7 2 INT",
+        "value": "65",
         "statLabel": "TKL"
       },
       {
@@ -2042,8 +2049,8 @@
         "position": "S",
         "jersey": "4",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4428930.png",
-        "line": "57 \u00b7 2 INT",
-        "value": "57",
+        "line": "63 \u00b7 2 INT",
+        "value": "63",
         "statLabel": "TKL"
       },
       {
@@ -2052,8 +2059,8 @@
         "position": "CB",
         "jersey": "0",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686772.png",
-        "line": "49",
-        "value": "49",
+        "line": "51",
+        "value": "51",
         "statLabel": "TKL"
       },
       {
@@ -2062,21 +2069,21 @@
         "position": "LB",
         "jersey": "91",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4688432.png",
-        "line": "8.5",
-        "value": "8.5",
+        "line": "9.5",
+        "value": "9.5",
         "statLabel": "SACK"
       },
       {
-        "id": "4372030",
-        "name": "Player",
-        "position": "",
-        "jersey": "",
-        "headshot": "",
-        "line": "4.5",
-        "value": "4.5",
+        "id": "4837244",
+        "name": "Gabe Jacas",
+        "position": "LB",
+        "jersey": "50",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4837244.png",
+        "line": "5.5",
+        "value": "5.5",
         "statLabel": "SACK"
       }
     ]
   },
-  "qbRating": 92.4
+  "qbRating": 93.3
 }
