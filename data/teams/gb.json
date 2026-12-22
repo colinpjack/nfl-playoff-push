@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:39:44.040870-05:00",
+  "generatedAt": "2026-12-22T16:53:32.063040-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "GB",
@@ -1389,6 +1389,17 @@
       "tagClass": "race",
       "note": "Two clubs still in the NFC picture.",
       "live": false
+    },
+    {
+      "date": "2027-01-03T18:00Z",
+      "homeAbbr": "NYJ",
+      "awayAbbr": "MIN",
+      "homeWinPct": 42,
+      "awayWinPct": 58,
+      "interest": "Need a loss",
+      "tagClass": "need",
+      "note": "A Vikings loss helps the North race.",
+      "live": false
     }
   ],
   "recent": [
@@ -1819,6 +1830,12 @@
     {
       "name": "Josh Jacobs",
       "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Christian Watson",
+      "position": "WR",
       "status": "Questionable",
       "detail": ""
     },

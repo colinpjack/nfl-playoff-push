@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:39:44.040870-05:00",
+  "generatedAt": "2026-12-22T16:53:32.063040-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1828,21 +1828,15 @@
       "detail": ""
     },
     {
-      "name": "CJ Allen",
-      "position": "LB",
-      "status": "Injured Reserve",
+      "name": "Micheal Clemons",
+      "position": "DE",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Arden Key",
       "position": "DE",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Grover Stewart",
-      "position": "DT",
-      "status": "Injured Reserve",
       "detail": ""
     },
     {
@@ -1854,6 +1848,12 @@
     {
       "name": "Mo Alie-Cox",
       "position": "TE",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "CJ Allen",
+      "position": "LB",
       "status": "Injured Reserve",
       "detail": ""
     },
@@ -1896,6 +1896,12 @@
     {
       "name": "Alec Pierce",
       "position": "WR",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Grover Stewart",
+      "position": "DT",
       "status": "Injured Reserve",
       "detail": ""
     },
