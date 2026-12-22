@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
+  "generatedAt": "2026-12-21T21:04:38.852549-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1834,9 +1834,21 @@
       "detail": ""
     },
     {
+      "name": "Landon Dickerson",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Dallas Goedert",
       "position": "TE",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Drew Kendall",
+      "position": "C",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1848,6 +1860,36 @@
     {
       "name": "Will Shipley",
       "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DeVonta Smith",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Eli Stowers",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jihaad Campbell",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jalen Carter",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jonathan Jones",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1864,9 +1906,21 @@
       "detail": ""
     },
     {
+      "name": "Jeremiah Trotter Jr.",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Riq Woolen",
       "position": "CB",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Byron Young",
+      "position": "DT",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1915,12 +1969,6 @@
       "name": "Johnny Wilson",
       "position": "WR",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Uar Bernard",
-      "position": "DT",
-      "status": "Out",
       "detail": ""
     }
   ],

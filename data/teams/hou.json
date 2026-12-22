@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
+  "generatedAt": "2026-12-21T21:04:38.852549-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1322,7 +1322,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Chiefs hold the No. 5 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-25T01:15Z",
@@ -1822,6 +1822,18 @@
   },
   "injuries": [
     {
+      "name": "Tank Dell",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Ed Ingram",
       "position": "G",
       "status": "Out",
@@ -1840,26 +1852,44 @@
       "detail": ""
     },
     {
+      "name": "Will Anderson Jr.",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Reed Blankenship",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jadeveon Clowney",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Logan Hall",
       "position": "DE",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "Jake Hansen",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Dominique Robinson",
-      "position": "DE",
+      "name": "Derek Stingley Jr.",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Henry To'oTo'o",
       "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Tommy Togiai",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
@@ -1938,6 +1968,12 @@
     {
       "name": "K.C. Ossai",
       "position": "LB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Dominique Robinson",
+      "position": "DE",
       "status": "Injured Reserve",
       "detail": ""
     },

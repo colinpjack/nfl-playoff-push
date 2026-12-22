@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
+  "generatedAt": "2026-12-21T21:04:38.852549-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "WSH",
@@ -1822,6 +1822,12 @@
   },
   "injuries": [
     {
+      "name": "Treylon Burks",
+      "position": "WR",
+      "status": "Doubtful",
+      "detail": ""
+    },
+    {
       "name": "Jaylin Lane",
       "position": "WR",
       "status": "Injured Reserve",
@@ -1831,6 +1837,12 @@
       "name": "Javontae Jean-Baptiste",
       "position": "LB",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Quan Martin",
+      "position": "S",
+      "status": "Doubtful",
       "detail": ""
     },
     {
@@ -1884,6 +1896,12 @@
     {
       "name": "Daron Payne",
       "position": "DT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Drew Stevens",
+      "position": "PK",
       "status": "Injured Reserve",
       "detail": ""
     },

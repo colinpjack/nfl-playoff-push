@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:47:10.475444-05:00",
+  "generatedAt": "2026-12-21T21:04:38.852549-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIN",
@@ -1803,6 +1803,18 @@
       "name": "Carson Wentz",
       "position": "QB",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "James Pierre",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Kyle Van Noy",
+      "position": "LB",
+      "status": "Doubtful",
       "detail": ""
     },
     {
