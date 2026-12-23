@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:53:32.063040-05:00",
+  "generatedAt": "2026-12-22T21:12:15.145015-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -1828,6 +1828,12 @@
       "detail": ""
     },
     {
+      "name": "Quenton Nelson",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Terrion Arnold",
       "position": "CB",
       "status": "Out",
@@ -1835,30 +1841,6 @@
     },
     {
       "name": "Josh Jobe",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Tyrice Knight",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "DeMarcus Lawrence",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Ty Okada",
-      "position": "S",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Nehemiah Pritchett",
       "position": "CB",
       "status": "Questionable",
       "detail": ""

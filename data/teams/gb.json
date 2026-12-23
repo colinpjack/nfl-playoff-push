@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:53:32.063040-05:00",
+  "generatedAt": "2026-12-22T21:12:15.145015-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "GB",
@@ -1822,12 +1822,6 @@
   },
   "injuries": [
     {
-      "name": "Aaron Banks",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Josh Jacobs",
       "position": "RB",
       "status": "Questionable",
@@ -1843,6 +1837,18 @@
       "name": "Brandon Cisse",
       "position": "CB",
       "status": "Doubtful",
+      "detail": ""
+    },
+    {
+      "name": "Kamal Hadden",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Lukas Van Ness",
+      "position": "DE",
+      "status": "Questionable",
       "detail": ""
     },
     {
