@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:30:18.968308-05:00",
+  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -1822,30 +1822,6 @@
   },
   "injuries": [
     {
-      "name": "Jonah Jackson",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Colston Loveland",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Zavier Scott",
-      "position": "RB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Austin Booker",
-      "position": "DE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Kyler Gordon",
       "position": "CB",
       "status": "Doubtful",
@@ -1860,12 +1836,6 @@
     {
       "name": "Buddy Johnson",
       "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Cam Lewis",
-      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1950,6 +1920,12 @@
     {
       "name": "Dayo Odeyingbo",
       "position": "DE",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Zavier Scott",
+      "position": "RB",
       "status": "Injured Reserve",
       "detail": ""
     },

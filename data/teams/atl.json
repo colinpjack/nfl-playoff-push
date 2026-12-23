@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:30:18.968308-05:00",
+  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1822,8 +1822,20 @@
   },
   "injuries": [
     {
+      "name": "Chris Lindstrom",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Drake London",
       "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Kyle Pitts Sr.",
+      "position": "TE",
       "status": "Questionable",
       "detail": ""
     },
@@ -1834,8 +1846,26 @@
       "detail": ""
     },
     {
-      "name": "Billy Bowman Jr.",
-      "position": "CB",
+      "name": "Olamide Zaccheaus",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Kendal Daniels",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Gervon Dexter Sr.",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DeMarcco Hellams",
+      "position": "S",
       "status": "Questionable",
       "detail": ""
     },

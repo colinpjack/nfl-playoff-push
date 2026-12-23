@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:30:18.968308-05:00",
+  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -1822,15 +1822,39 @@
   },
   "injuries": [
     {
+      "name": "Tommy DeVito",
+      "position": "QB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DeMario Douglas",
+      "position": "WR",
+      "status": "Active",
+      "detail": ""
+    },
+    {
       "name": "Reggie Gilliam",
       "position": "FB",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {
       "name": "Drake Maye",
       "position": "QB",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Morgan Moses",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Rhamondre Stevenson",
+      "position": "RB",
+      "status": "Questionable",
       "detail": ""
     },
     {

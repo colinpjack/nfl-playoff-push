@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:30:18.968308-05:00",
+  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ARI",
@@ -1828,12 +1828,6 @@
       "detail": ""
     },
     {
-      "name": "Hjalte Froholdt",
-      "position": "C",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Isaac Seumalo",
       "position": "G",
       "status": "Questionable",
@@ -1843,18 +1837,6 @@
       "name": "Kedon Slovis",
       "position": "QB",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jayden Williams",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "L.J. Collier",
-      "position": "DE",
-      "status": "Out",
       "detail": ""
     },
     {
@@ -1906,8 +1888,20 @@
       "detail": ""
     },
     {
+      "name": "L.J. Collier",
+      "position": "DE",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
       "name": "James Conner",
       "position": "RB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Hjalte Froholdt",
+      "position": "C",
       "status": "Injured Reserve",
       "detail": ""
     },
@@ -1963,6 +1957,12 @@
       "name": "Xavier Weaver",
       "position": "WR",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jayden Williams",
+      "position": "OT",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {

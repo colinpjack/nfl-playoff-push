@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:30:18.968308-05:00",
+  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1828,14 +1828,44 @@
       "detail": ""
     },
     {
+      "name": "Quinn Ewers",
+      "position": "QB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Daniel Faalele",
       "position": "G",
       "status": "Questionable",
       "detail": ""
     },
     {
+      "name": "Travis Hunter",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Trevor Lawrence",
       "position": "QB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Bhayshul Tuten",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Antonio Johnson",
+      "position": "S",
       "status": "Questionable",
       "detail": ""
     },
