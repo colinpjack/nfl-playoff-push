@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:24:26.194470-05:00",
+  "generatedAt": "2026-12-24T16:28:38.287671-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1822,15 +1822,9 @@
   },
   "injuries": [
     {
-      "name": "Anthony Gould",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Justin Walley",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

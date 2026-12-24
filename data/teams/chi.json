@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:24:26.194470-05:00",
+  "generatedAt": "2026-12-24T16:28:38.287671-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -1824,25 +1824,25 @@
     {
       "name": "Kyler Gordon",
       "position": "CB",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Elijah Hicks",
       "position": "S",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Buddy Johnson",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Clark Phillips III",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
