@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
+  "generatedAt": "2026-12-23T20:50:53.505694-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CIN",
@@ -1852,14 +1852,20 @@
       "detail": ""
     },
     {
+      "name": "Kyle Dugger",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Cedric Johnson",
       "position": "DE",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "PJ Jules",
-      "position": "S",
+      "name": "Boye Mafe",
+      "position": "DE",
       "status": "Questionable",
       "detail": ""
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
+  "generatedAt": "2026-12-23T20:50:53.505694-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIN",
@@ -1822,20 +1822,8 @@
   },
   "injuries": [
     {
-      "name": "T.J. Hockenson",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Aaron Jones Sr.",
       "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Carson Wentz",
-      "position": "QB",
       "status": "Questionable",
       "detail": ""
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
+  "generatedAt": "2026-12-23T20:50:53.505694-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1822,20 +1822,8 @@
   },
   "injuries": [
     {
-      "name": "Saquon Barkley",
-      "position": "RB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
       "name": "Darius Cooper",
       "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Joe Milton III",
-      "position": "QB",
       "status": "Out",
       "detail": ""
     },
@@ -1870,8 +1858,8 @@
       "detail": ""
     },
     {
-      "name": "Byron Young",
-      "position": "DT",
+      "name": "Saquon Barkley",
+      "position": "RB",
       "status": "Injured Reserve",
       "detail": ""
     },
@@ -1906,6 +1894,12 @@
       "detail": ""
     },
     {
+      "name": "Joe Milton III",
+      "position": "QB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
       "name": "Andre' Sam",
       "position": "S",
       "status": "Injured Reserve",
@@ -1920,6 +1914,12 @@
     {
       "name": "Johnny Wilson",
       "position": "WR",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Byron Young",
+      "position": "DT",
       "status": "Injured Reserve",
       "detail": ""
     }

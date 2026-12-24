@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
+  "generatedAt": "2026-12-23T20:50:53.505694-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1830,13 +1830,13 @@
     {
       "name": "Ed Ingram",
       "position": "G",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Marlin Klein",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1846,21 +1846,15 @@
       "detail": ""
     },
     {
-      "name": "Logan Hall",
-      "position": "DE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Henry To'oTo'o",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Tommy Togiai",
       "position": "DT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

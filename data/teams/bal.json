@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
+  "generatedAt": "2026-12-23T20:50:53.505694-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BAL",
@@ -1828,6 +1828,12 @@
       "detail": ""
     },
     {
+      "name": "Josh Cuevas",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jovaughn Gwyn",
       "position": "G",
       "status": "Injured Reserve",
@@ -1848,6 +1854,42 @@
     {
       "name": "Roger Rosengarten",
       "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Ethan Burke",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Calais Campbell",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Mike Green",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Kyle Hamilton",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Marlon Humphrey",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Keondre Jackson",
+      "position": "S",
       "status": "Questionable",
       "detail": ""
     },

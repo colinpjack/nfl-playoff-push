@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:31:10.363441-05:00",
+  "generatedAt": "2026-12-23T20:50:53.505694-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NO",
@@ -1834,6 +1834,12 @@
       "detail": ""
     },
     {
+      "name": "Jordyn Tyson",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Kaden Elliss",
       "position": "LB",
       "status": "Questionable",
@@ -1842,6 +1848,18 @@
     {
       "name": "Martin Emerson Jr.",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Anfernee Jennings",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jonas Sanker",
+      "position": "S",
       "status": "Questionable",
       "detail": ""
     },
