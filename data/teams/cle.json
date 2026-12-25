@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:29:28.859789-05:00",
+  "generatedAt": "2026-12-25T16:33:40.181135-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CLE",
@@ -102,11 +102,11 @@
     }
   },
   "playoffOdds": {
-    "percent": 63.06,
+    "percent": 63.64,
     "sims": 5000,
-    "note": "Division title in 23.7% of sims, wild card in 39.3%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 23.72,
-    "wildcardPercent": 39.34
+    "note": "Division title in 23.2% of sims, wild card in 40.5%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "divisionPercent": 23.18,
+    "wildcardPercent": 40.46
   },
   "kpis": [
     {
@@ -274,7 +274,7 @@
       "yapg": 352.0,
       "to": -7,
       "playoffPct": 100.0,
-      "powerRank": 9,
+      "powerRank": 7,
       "gb": "+4",
       "gbValue": -4.0,
       "path": "East champ",
@@ -381,7 +381,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 93.86,
+      "playoffPct": 94.16,
       "powerRank": 23,
       "gb": "+1",
       "gbValue": -1.0,
@@ -453,7 +453,7 @@
       "ypg": 324.6,
       "yapg": 315.7,
       "to": 8,
-      "playoffPct": 58.62,
+      "playoffPct": 57.36,
       "powerRank": 19,
       "gb": "+0.5",
       "gbValue": -0.5,
@@ -489,7 +489,7 @@
       "ypg": 353.6,
       "yapg": 350.6,
       "to": -7,
-      "playoffPct": 85.74,
+      "playoffPct": 86.08,
       "powerRank": 14,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,7 +525,7 @@
       "ypg": 345.3,
       "yapg": 333.6,
       "to": -3,
-      "playoffPct": 63.06,
+      "playoffPct": 63.64,
       "powerRank": 12,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -561,7 +561,7 @@
       "ypg": 346.4,
       "yapg": 333.9,
       "to": 2,
-      "playoffPct": 0.26,
+      "playoffPct": 0.32,
       "powerRank": 15,
       "gb": "2.5",
       "gbValue": 2.5,
@@ -633,8 +633,8 @@
       "ypg": 343.4,
       "yapg": 341.6,
       "to": 5,
-      "playoffPct": 0.04,
-      "powerRank": 11,
+      "playoffPct": 0.02,
+      "powerRank": 9,
       "gb": "3",
       "gbValue": 3.0,
       "path": "Outside",
@@ -851,7 +851,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 93.86,
+      "playoffPct": 94.16,
       "powerRank": 23,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -888,7 +888,7 @@
       "ypg": 324.6,
       "yapg": 315.7,
       "to": 8,
-      "playoffPct": 58.62,
+      "playoffPct": 57.36,
       "powerRank": 19,
       "gb": "0.5",
       "gbValue": 0.5,
@@ -925,7 +925,7 @@
       "ypg": 345.3,
       "yapg": 333.6,
       "to": -3,
-      "playoffPct": 63.06,
+      "playoffPct": 63.64,
       "powerRank": 12,
       "gb": "1",
       "gbValue": 1.0,
@@ -1002,7 +1002,7 @@
       "yapg": 352.0,
       "to": -7,
       "playoffPct": 100.0,
-      "powerRank": 9
+      "powerRank": 7
     },
     {
       "abbr": "CIN",
@@ -1031,7 +1031,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 93.86,
+      "playoffPct": 94.16,
       "powerRank": 23
     },
     {
@@ -1124,7 +1124,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 93.86,
+      "playoffPct": 94.16,
       "powerRank": 23
     },
     {
@@ -1154,7 +1154,7 @@
       "ypg": 324.6,
       "yapg": 315.7,
       "to": 8,
-      "playoffPct": 58.62,
+      "playoffPct": 57.36,
       "powerRank": 19
     },
     {
@@ -1184,7 +1184,7 @@
       "ypg": 345.3,
       "yapg": 333.6,
       "to": -3,
-      "playoffPct": 63.06,
+      "playoffPct": 63.64,
       "powerRank": 12
     },
     {
@@ -1822,79 +1822,25 @@
   },
   "injuries": [
     {
-      "name": "KC Concepcion",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Malachi Corley",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Tytus Howard",
       "position": "OT",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Elgton Jenkins",
-      "position": "C",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Quinshon Judkins",
-      "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Tyson Campbell",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Maliek Collins",
-      "position": "DT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Mike Hall Jr.",
       "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Myles Harden",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Emmanuel McNeil-Warren",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jared Verse",
-      "position": "DE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Quincy Williams",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Sam Williams",
       "position": "LB",
       "status": "Questionable",
       "detail": ""

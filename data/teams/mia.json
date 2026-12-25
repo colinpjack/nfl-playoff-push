@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:29:28.859789-05:00",
+  "generatedAt": "2026-12-25T16:33:40.181135-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -274,7 +274,7 @@
       "yapg": 352.0,
       "to": -7,
       "playoffPct": 100.0,
-      "powerRank": 9,
+      "powerRank": 7,
       "gb": "+4",
       "gbValue": -4.0,
       "path": "East champ",
@@ -381,7 +381,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 93.86,
+      "playoffPct": 94.16,
       "powerRank": 23,
       "gb": "+1",
       "gbValue": -1.0,
@@ -453,7 +453,7 @@
       "ypg": 324.6,
       "yapg": 315.7,
       "to": 8,
-      "playoffPct": 58.62,
+      "playoffPct": 57.36,
       "powerRank": 19,
       "gb": "+0.5",
       "gbValue": -0.5,
@@ -489,7 +489,7 @@
       "ypg": 353.6,
       "yapg": 350.6,
       "to": -7,
-      "playoffPct": 85.74,
+      "playoffPct": 86.08,
       "powerRank": 14,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,7 +525,7 @@
       "ypg": 345.3,
       "yapg": 333.6,
       "to": -3,
-      "playoffPct": 63.06,
+      "playoffPct": 63.64,
       "powerRank": 12,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -561,7 +561,7 @@
       "ypg": 346.4,
       "yapg": 333.9,
       "to": 2,
-      "playoffPct": 0.26,
+      "playoffPct": 0.32,
       "powerRank": 15,
       "gb": "2.5",
       "gbValue": 2.5,
@@ -633,8 +633,8 @@
       "ypg": 343.4,
       "yapg": 341.6,
       "to": 5,
-      "playoffPct": 0.04,
-      "powerRank": 11,
+      "playoffPct": 0.02,
+      "powerRank": 9,
       "gb": "3",
       "gbValue": 3.0,
       "path": "Outside",
@@ -852,7 +852,7 @@
       "yapg": 352.0,
       "to": -7,
       "playoffPct": 100.0,
-      "powerRank": 9,
+      "powerRank": 7,
       "gb": "\u2014",
       "gbValue": 0.0,
       "path": "East champ",
@@ -888,7 +888,7 @@
       "ypg": 353.6,
       "yapg": 350.6,
       "to": -7,
-      "playoffPct": 85.74,
+      "playoffPct": 86.08,
       "powerRank": 14,
       "gb": "4",
       "gbValue": 4.0,
@@ -925,8 +925,8 @@
       "ypg": 343.4,
       "yapg": 341.6,
       "to": 5,
-      "playoffPct": 0.04,
-      "powerRank": 11,
+      "playoffPct": 0.02,
+      "powerRank": 9,
       "gb": "7",
       "gbValue": 7.0,
       "path": "Outside",
@@ -1002,7 +1002,7 @@
       "yapg": 352.0,
       "to": -7,
       "playoffPct": 100.0,
-      "powerRank": 9
+      "powerRank": 7
     },
     {
       "abbr": "CIN",
@@ -1031,7 +1031,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 93.86,
+      "playoffPct": 94.16,
       "powerRank": 23
     },
     {
@@ -1125,7 +1125,7 @@
       "yapg": 352.0,
       "to": -7,
       "playoffPct": 100.0,
-      "powerRank": 9
+      "powerRank": 7
     },
     {
       "abbr": "NE",
@@ -1154,7 +1154,7 @@
       "ypg": 353.6,
       "yapg": 350.6,
       "to": -7,
-      "playoffPct": 85.74,
+      "playoffPct": 86.08,
       "powerRank": 14
     },
     {
@@ -1184,8 +1184,8 @@
       "ypg": 343.4,
       "yapg": 341.6,
       "to": 5,
-      "playoffPct": 0.04,
-      "powerRank": 11
+      "playoffPct": 0.02,
+      "powerRank": 9
     },
     {
       "abbr": "MIA",
@@ -1761,8 +1761,8 @@
         "name": "Chicago Bears",
         "nickname": "Bears",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-        "record": "11-3",
-        "pct": 0.7857142857142857
+        "record": "12-3",
+        "pct": 0.8
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1790,8 +1790,8 @@
         "name": "Green Bay Packers",
         "nickname": "Packers",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-        "record": "8-6",
-        "pct": 0.5714285714285714
+        "record": "8-7",
+        "pct": 0.5333333333333333
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1822,12 +1822,6 @@
   },
   "injuries": [
     {
-      "name": "Ollie Gordon II",
-      "position": "RB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Jalen Reagor",
       "position": "WR",
       "status": "Doubtful",
@@ -1836,12 +1830,6 @@
     {
       "name": "Jonah Savaiinaea",
       "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jaylen Wright",
-      "position": "RB",
       "status": "Questionable",
       "detail": ""
     },
