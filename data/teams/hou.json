@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:28:38.287671-05:00",
+  "generatedAt": "2026-12-24T20:44:40.006298-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Lincoln Financial Field",
       "broadcast": "Prime Video",
-      "detail": "12/24 - 8:15 PM EST",
-      "live": false,
+      "detail": "2:10 - 1st",
+      "live": true,
       "final": false,
       "winPct": 64,
       "homeAbbr": "PHI",
@@ -1322,7 +1322,7 @@
       "interest": "Texans game",
       "tagClass": "jays",
       "note": "The Texans are on the road against the Eagles.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-25T21:30Z",
@@ -1824,7 +1824,7 @@
     {
       "name": "Tank Dell",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1843,6 +1843,18 @@
       "name": "Jaylin Noel",
       "position": "WR",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Wyatt Teller",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jaden Crumedy",
+      "position": "DT",
+      "status": "Out",
       "detail": ""
     },
     {

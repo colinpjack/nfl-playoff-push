@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:28:38.287671-05:00",
+  "generatedAt": "2026-12-24T20:44:40.006298-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1244,8 +1244,8 @@
       "conferenceGame": false,
       "venue": "Lincoln Financial Field",
       "broadcast": "Prime Video",
-      "detail": "12/24 - 8:15 PM EST",
-      "live": false,
+      "detail": "2:10 - 1st",
+      "live": true,
       "final": false,
       "winPct": 36,
       "homeAbbr": "PHI",
@@ -1322,7 +1322,7 @@
       "interest": "Eagles game",
       "tagClass": "jays",
       "note": "The Eagles are at home against the Texans.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-25T18:00Z",
@@ -1822,8 +1822,20 @@
   },
   "injuries": [
     {
+      "name": "Grant Calcaterra",
+      "position": "TE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Darius Cooper",
       "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Ajani Cornelius",
+      "position": "OT",
       "status": "Out",
       "detail": ""
     },
@@ -1834,20 +1846,14 @@
       "detail": ""
     },
     {
-      "name": "Jalen Carter",
-      "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Jonathan Jones",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Kelee Ringo",
-      "position": "CB",
+      "name": "Moro Ojomo",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },

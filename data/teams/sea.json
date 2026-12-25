@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:28:38.287671-05:00",
+  "generatedAt": "2026-12-24T20:44:40.006298-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -1834,12 +1834,6 @@
       "detail": ""
     },
     {
-      "name": "Quenton Nelson",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Terrion Arnold",
       "position": "CB",
       "status": "Out",
@@ -1848,7 +1842,7 @@
     {
       "name": "Josh Jobe",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

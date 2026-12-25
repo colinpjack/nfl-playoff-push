@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:28:38.287671-05:00",
+  "generatedAt": "2026-12-24T20:44:40.006298-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1322,7 +1322,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Eagles loss helps the East race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-25T18:00Z",
@@ -1822,8 +1822,8 @@
   },
   "injuries": [
     {
-      "name": "Francis Mauigoa",
-      "position": "OT",
+      "name": "Chris Manhertz",
+      "position": "TE",
       "status": "Questionable",
       "detail": ""
     },
@@ -1848,6 +1848,12 @@
     {
       "name": "Deonte Banks",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Kayvon Thibodeaux",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },
