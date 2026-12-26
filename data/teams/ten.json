@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:44:10.064627-05:00",
+  "generatedAt": "2026-12-26T03:33:02.317722-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TEN",
@@ -221,9 +221,9 @@
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "28:08",
+      "value": "27:28",
       "detail": "Per game. Thirty minutes is a split clock.",
-      "direction": "flat"
+      "direction": "down"
     }
   ],
   "paths": {
@@ -381,7 +381,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 94.24,
+      "playoffPct": 94.48,
       "powerRank": 23,
       "gb": "+1",
       "gbValue": -1.0,
@@ -417,7 +417,7 @@
       "ypg": 378.3,
       "yapg": 313.4,
       "to": 5,
-      "playoffPct": 98.4,
+      "playoffPct": 98.58,
       "powerRank": 12,
       "gb": "+1",
       "gbValue": -1.0,
@@ -453,7 +453,7 @@
       "ypg": 324.6,
       "yapg": 315.7,
       "to": 8,
-      "playoffPct": 57.68,
+      "playoffPct": 57.28,
       "powerRank": 19,
       "gb": "+0.5",
       "gbValue": -0.5,
@@ -489,7 +489,7 @@
       "ypg": 353.6,
       "yapg": 350.6,
       "to": -7,
-      "playoffPct": 85.78,
+      "playoffPct": 87.3,
       "powerRank": 14,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,7 +525,7 @@
       "ypg": 345.3,
       "yapg": 333.6,
       "to": -3,
-      "playoffPct": 63.56,
+      "playoffPct": 62.1,
       "powerRank": 11,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -561,7 +561,7 @@
       "ypg": 346.4,
       "yapg": 333.9,
       "to": 2,
-      "playoffPct": 0.32,
+      "playoffPct": 0.24,
       "powerRank": 15,
       "gb": "2.5",
       "gbValue": 2.5,
@@ -888,7 +888,7 @@
       "ypg": 346.4,
       "yapg": 333.9,
       "to": 2,
-      "playoffPct": 0.32,
+      "playoffPct": 0.24,
       "powerRank": 15,
       "gb": "4.5",
       "gbValue": 4.5,
@@ -1031,7 +1031,7 @@
       "ypg": 376.3,
       "yapg": 373.6,
       "to": 3,
-      "playoffPct": 94.24,
+      "playoffPct": 94.48,
       "powerRank": 23
     },
     {
@@ -1154,7 +1154,7 @@
       "ypg": 346.4,
       "yapg": 333.9,
       "to": 2,
-      "playoffPct": 0.32,
+      "playoffPct": 0.24,
       "powerRank": 15
     },
     {
