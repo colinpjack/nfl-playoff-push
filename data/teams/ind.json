@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:40:28.576312-05:00",
+  "generatedAt": "2026-12-26T18:36:46.783085-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Lucas Oil Stadium",
       "broadcast": "NFL Net",
-      "detail": "12/26 - 4:30 PM EST",
-      "live": false,
+      "detail": "5:24 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 37,
       "homeAbbr": "IND",
@@ -1322,7 +1322,7 @@
       "interest": "Colts game",
       "tagClass": "jays",
       "note": "The Colts are at home against the Bengals.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-27T18:00Z",
@@ -1822,6 +1822,36 @@
   },
   "injuries": [
     {
+      "name": "Shane Buechele",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Easton Kilty",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Will Mallory",
+      "position": "TE",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Wanya Morris",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "C.J. Ravenell",
+      "position": "DE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Justin Walley",
       "position": "CB",
       "status": "Out",
@@ -1854,12 +1884,6 @@
     {
       "name": "Sauce Gardner",
       "position": "CB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Will Mallory",
-      "position": "TE",
       "status": "Injured Reserve",
       "detail": ""
     },

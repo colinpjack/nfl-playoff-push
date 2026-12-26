@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:40:28.576312-05:00",
+  "generatedAt": "2026-12-26T18:36:46.783085-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -1294,7 +1294,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-27T18:00Z",

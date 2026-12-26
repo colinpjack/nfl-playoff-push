@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:40:28.576312-05:00",
+  "generatedAt": "2026-12-26T18:36:46.783085-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BAL",
@@ -1322,7 +1322,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "A Bengals loss helps the North race.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-27T18:00Z",
@@ -1846,12 +1846,6 @@
       "detail": ""
     },
     {
-      "name": "Mike Green",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Kyle Hamilton",
       "position": "S",
       "status": "Questionable",
@@ -1885,6 +1879,12 @@
       "name": "Nate Wiggins",
       "position": "CB",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Mike Green",
+      "position": "LB",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {

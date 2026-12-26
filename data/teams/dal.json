@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:40:28.576312-05:00",
+  "generatedAt": "2026-12-26T18:36:46.783085-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DAL",
@@ -1822,9 +1822,9 @@
   },
   "injuries": [
     {
-      "name": "Camden Brown",
-      "position": "WR",
-      "status": "Injured Reserve",
+      "name": "Tyler Goodson",
+      "position": "RB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1842,6 +1842,12 @@
     {
       "name": "DaRon Bland",
       "position": "CB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Camden Brown",
+      "position": "WR",
       "status": "Injured Reserve",
       "detail": ""
     },
@@ -1867,12 +1873,6 @@
       "name": "Kelvin Gilliam Jr.",
       "position": "DT",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Tyler Goodson",
-      "position": "RB",
-      "status": "Questionable",
       "detail": ""
     },
     {

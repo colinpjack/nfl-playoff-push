@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:40:28.576312-05:00",
+  "generatedAt": "2026-12-26T18:36:46.783085-05:00",
   "season": 2026,
   "week": 16,
   "weekLabel": "Week 16 \u00b7 2026",
@@ -3284,8 +3284,8 @@
       "id": "401873145",
       "date": "2026-12-26T21:30Z",
       "week": 16,
-      "status": "Sat, Dec 26 \u00b7 4:30 PM",
-      "live": false,
+      "status": "5:24 - 3rd",
+      "live": true,
       "completed": false,
       "venue": "Lucas Oil Stadium",
       "broadcast": "NFL Net",
