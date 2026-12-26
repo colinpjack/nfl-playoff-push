@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:33:40.181135-05:00",
+  "generatedAt": "2026-12-25T20:44:10.064627-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -41,7 +41,7 @@
   "ticker": [
     "CHI 12-3",
     "NFC NO. 2",
-    "POWER NO. 11",
+    "POWER NO. 10",
     "W1",
     "POINT DIFF +89",
     "\u2014 GB OF CHI IN THE NORTH",
@@ -66,7 +66,7 @@
     },
     {
       "label": "Power rank",
-      "value": "No. 11"
+      "value": "No. 10"
     },
     {
       "label": "Streak",
@@ -104,9 +104,9 @@
   "playoffOdds": {
     "percent": 100.0,
     "sims": 5000,
-    "note": "Division title in 41.9% of sims, wild card in 58.1%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 41.94,
-    "wildcardPercent": 58.06
+    "note": "Division title in 42.0% of sims, wild card in 58.0%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "divisionPercent": 42.04,
+    "wildcardPercent": 57.96
   },
   "kpis": [
     {
@@ -310,7 +310,7 @@
       "yapg": 352.9,
       "to": 1,
       "playoffPct": 100.0,
-      "powerRank": 11,
+      "powerRank": 10,
       "gb": "+2.5",
       "gbValue": -2.5,
       "path": "North champ",
@@ -345,7 +345,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 92.4,
+      "playoffPct": 92.66,
       "powerRank": 26,
       "gb": "0.5",
       "gbValue": 0.5,
@@ -381,7 +381,7 @@
       "ypg": 399.2,
       "yapg": 376.1,
       "to": 8,
-      "playoffPct": 99.62,
+      "playoffPct": 99.66,
       "powerRank": 5,
       "gb": "1",
       "gbValue": 1.0,
@@ -454,7 +454,7 @@
       "yapg": 305.4,
       "to": 5,
       "playoffPct": 100.0,
-      "powerRank": 8,
+      "powerRank": 7,
       "gb": "+1",
       "gbValue": -1.0,
       "path": "Wild card",
@@ -489,7 +489,7 @@
       "ypg": 347.3,
       "yapg": 271.1,
       "to": 2,
-      "playoffPct": 81.16,
+      "playoffPct": 81.54,
       "powerRank": 1,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,7 +525,7 @@
       "ypg": 381.4,
       "yapg": 305.4,
       "to": 0,
-      "playoffPct": 18.84,
+      "playoffPct": 18.46,
       "powerRank": 17,
       "gb": "1",
       "gbValue": 1.0,
@@ -562,7 +562,7 @@
       "yapg": 331.6,
       "to": 6,
       "playoffPct": 0.0,
-      "powerRank": 10,
+      "powerRank": 9,
       "gb": "1.5",
       "gbValue": 1.5,
       "path": "Outside",
@@ -597,7 +597,7 @@
       "ypg": 338.1,
       "yapg": 362.7,
       "to": 11,
-      "playoffPct": 5.4,
+      "playoffPct": 5.24,
       "powerRank": 20,
       "gb": "2.5",
       "gbValue": 2.5,
@@ -633,7 +633,7 @@
       "ypg": 336.1,
       "yapg": 333.6,
       "to": 4,
-      "playoffPct": 0.38,
+      "playoffPct": 0.34,
       "powerRank": 18,
       "gb": "4",
       "gbValue": 4.0,
@@ -669,7 +669,7 @@
       "ypg": 375.6,
       "yapg": 396.5,
       "to": -6,
-      "playoffPct": 2.2,
+      "playoffPct": 2.1,
       "powerRank": 27,
       "gb": "4",
       "gbValue": 4.0,
@@ -852,7 +852,7 @@
       "yapg": 352.9,
       "to": 1,
       "playoffPct": 100.0,
-      "powerRank": 11,
+      "powerRank": 10,
       "gb": "\u2014",
       "gbValue": 0.0,
       "path": "North champ",
@@ -926,7 +926,7 @@
       "yapg": 305.4,
       "to": 5,
       "playoffPct": 100.0,
-      "powerRank": 8,
+      "powerRank": 7,
       "gb": "1.5",
       "gbValue": 1.5,
       "path": "Wild card",
@@ -963,7 +963,7 @@
       "yapg": 331.6,
       "to": 6,
       "playoffPct": 0.0,
-      "powerRank": 10,
+      "powerRank": 9,
       "gb": "4",
       "gbValue": 4.0,
       "path": "Outside",
@@ -1001,7 +1001,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 92.4,
+      "playoffPct": 92.66,
       "powerRank": 26
     },
     {
@@ -1032,7 +1032,7 @@
       "yapg": 352.9,
       "to": 1,
       "playoffPct": 100.0,
-      "powerRank": 11
+      "powerRank": 10
     },
     {
       "abbr": "CAR",
@@ -1061,7 +1061,7 @@
       "ypg": 399.2,
       "yapg": 376.1,
       "to": 8,
-      "playoffPct": 99.62,
+      "playoffPct": 99.66,
       "powerRank": 5
     },
     {
@@ -1125,7 +1125,7 @@
       "yapg": 352.9,
       "to": 1,
       "playoffPct": 100.0,
-      "powerRank": 11
+      "powerRank": 10
     },
     {
       "abbr": "DET",
@@ -1185,7 +1185,7 @@
       "yapg": 305.4,
       "to": 5,
       "playoffPct": 100.0,
-      "powerRank": 8
+      "powerRank": 7
     },
     {
       "abbr": "GB",
@@ -1215,7 +1215,7 @@
       "yapg": 331.6,
       "to": 6,
       "playoffPct": 0.0,
-      "powerRank": 10
+      "powerRank": 9
     }
   ],
   "remaining": {
@@ -1294,7 +1294,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Seahawks hold the No. 7 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-27T01:00Z",
@@ -1762,8 +1762,8 @@
         "name": "Buffalo Bills",
         "nickname": "Bills",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-        "record": "12-2",
-        "pct": 0.8571428571428571
+        "record": "13-2",
+        "pct": 0.8666666666666667
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1843,7 +1843,7 @@
     {
       "name": "Kyle Monangai",
       "position": "RB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
