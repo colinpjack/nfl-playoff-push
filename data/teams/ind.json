@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:36:46.783085-05:00",
+  "generatedAt": "2026-12-26T21:51:39.897007-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -39,16 +39,16 @@
     "rootingBlurb": "Who needs to lose for the division or the cut line to get closer. Not a betting line, and not a live in-game number."
   },
   "ticker": [
-    "IND 4-10",
+    "IND 4-11",
     "AFC NO. 13",
-    "POWER NO. 16",
-    "L1",
-    "POINT DIFF -69",
-    "6 GB OF JAX IN THE SOUTH",
-    "4 GB OF THE CUT LINE",
-    "NEXT SAT VS CIN",
+    "POWER NO. 21",
+    "L2",
+    "POINT DIFF -87",
+    "6.5 GB OF JAX IN THE SOUTH",
+    "4.5 GB OF THE CUT LINE",
+    "NEXT SUN @ CLE",
     "BYE WEEK 13",
-    "PASSER RATING 68.8"
+    "PASSER RATING 66.3"
   ],
   "narrative": {
     "kicker": "Mathematically out",
@@ -58,7 +58,7 @@
   "chips": [
     {
       "label": "Record",
-      "value": "4-10"
+      "value": "4-11"
     },
     {
       "label": "AFC seed",
@@ -66,23 +66,23 @@
     },
     {
       "label": "Power rank",
-      "value": "No. 16"
+      "value": "No. 21"
     },
     {
       "label": "Streak",
-      "value": "L1"
+      "value": "L2"
     },
     {
       "label": "Next",
-      "value": "Sat vs CIN"
+      "value": "Sun @ CLE"
     },
     {
       "label": "Point diff",
-      "value": "-69"
+      "value": "-87"
     },
     {
       "label": "Projected wins",
-      "value": "5.2"
+      "value": "4.8"
     }
   ],
   "meters": {
@@ -91,8 +91,8 @@
       "value": "OUT",
       "sub": "Cannot catch the field",
       "heatLabel": "Season left",
-      "heat": 18,
-      "heatText": "3 left"
+      "heat": 12,
+      "heatText": "2 left"
     },
     "third": {
       "label": "Elimination",
@@ -112,55 +112,55 @@
     {
       "stat": "W-L",
       "label": "Record",
-      "value": "4-10",
-      "hint": "L1"
+      "value": "4-11",
+      "hint": "L2"
     },
     {
       "stat": "DIFF",
       "label": "Point diff",
-      "value": "-69",
+      "value": "-87",
       "hint": "Points scored minus points allowed"
     },
     {
       "stat": "PPG",
       "label": "Points / game",
-      "value": "20.1",
+      "value": "20.3",
       "hint": "League average sits near 22"
     },
     {
       "stat": "PA",
       "label": "Points allowed",
-      "value": "25.1",
+      "value": "26.1",
       "hint": "Per game. Lower is the whole defense"
     },
     {
       "stat": "YPG",
       "label": "Yards / game",
-      "value": "305.8",
+      "value": "311.3",
       "hint": "Total offense, pass plus rush"
     },
     {
       "stat": "YPG",
       "label": "Yards allowed",
-      "value": "361.1",
+      "value": "357.9",
       "hint": "What the defense is giving up"
     },
     {
       "stat": "TO",
       "label": "Turnover margin",
-      "value": "-12",
+      "value": "-17",
       "hint": "Takeaways minus giveaways"
     },
     {
       "stat": "3rd",
       "label": "Third down",
       "value": "35%",
-      "hint": "65-185 \u00b7 around 40% is average"
+      "hint": "67-191 \u00b7 around 40% is average"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "57%",
+      "value": "58%",
       "hint": "Trips inside the 20 that become touchdowns"
     },
     {
@@ -178,7 +178,7 @@
     {
       "stat": "CONF",
       "label": "Conference",
-      "value": "2-7",
+      "value": "2-8",
       "hint": "AFC record. Matters once division record is tied"
     }
   ],
@@ -186,28 +186,28 @@
     {
       "stat": "DIFF",
       "label": "Point differential",
-      "value": "-69",
+      "value": "-87",
       "detail": "The cleanest 'are they actually this good?' check.",
       "direction": "down"
     },
     {
       "stat": "PPG",
       "label": "Scoring margin / game",
-      "value": "-4.9",
-      "detail": "20.1 scored, 25.1 allowed.",
+      "value": "-5.8",
+      "detail": "20.3 scored, 26.1 allowed.",
       "direction": "down"
     },
     {
       "stat": "3rd",
       "label": "Third down",
       "value": "35%",
-      "detail": "65-185",
+      "detail": "67-191",
       "direction": "flat"
     },
     {
       "stat": "RZ",
       "label": "Red zone TDs",
-      "value": "57%",
+      "value": "58%",
       "detail": "Touchdown rate inside the opponent 20.",
       "direction": "up"
     },
@@ -221,7 +221,7 @@
     {
       "stat": "TOP",
       "label": "Time of possession",
-      "value": "31:00",
+      "value": "30:45",
       "detail": "Per game. Thirty minutes is a split clock.",
       "direction": "up"
     }
@@ -229,13 +229,13 @@
   "paths": {
     "division": {
       "title": "AFC South",
-      "value": "6 GB",
+      "value": "6.5 GB",
       "detail": "The Jaguars lead at 10-4. The Colts are 1-4 inside the division. Win the South and the seed is automatic.",
       "in": false
     },
     "wildcard": {
       "title": "Wild card",
-      "value": "4 GB",
+      "value": "4.5 GB",
       "detail": "The Patriots hold the last berth at 8-6. Three wild cards get in after the four division winners.",
       "in": false
     }
@@ -310,7 +310,7 @@
       "yapg": 355.1,
       "to": 2,
       "playoffPct": 100.0,
-      "powerRank": 13,
+      "powerRank": 14,
       "gb": "+2.5",
       "gbValue": -2.5,
       "path": "West champ",
@@ -362,29 +362,29 @@
       "conference": "AFC",
       "division": "AFC North",
       "seed": 4,
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0,
-      "record": "9-5",
-      "pct": 0.643,
-      "pf": 377,
-      "pa": 316,
-      "diff": 61,
-      "ppg": 26.9,
+      "record": "10-5",
+      "pct": 0.667,
+      "pf": 418,
+      "pa": 339,
+      "diff": 79,
+      "ppg": 27.9,
       "papg": 22.6,
-      "streak": "L1",
+      "streak": "W1",
       "divisionRecord": "2-2",
-      "conferenceRecord": "6-3",
+      "conferenceRecord": "7-3",
       "home": "5-1",
-      "road": "4-4",
-      "gr": 3,
-      "ypg": 376.3,
-      "yapg": 373.6,
-      "to": 3,
-      "playoffPct": 94.48,
-      "powerRank": 23,
-      "gb": "+1",
-      "gbValue": -1.0,
+      "road": "5-4",
+      "gr": 2,
+      "ypg": 372.1,
+      "yapg": 374.5,
+      "to": 8,
+      "playoffPct": 97.44,
+      "powerRank": 12,
+      "gb": "+1.5",
+      "gbValue": -1.5,
       "path": "North champ",
       "inField": true,
       "isFocus": false,
@@ -417,8 +417,8 @@
       "ypg": 378.3,
       "yapg": 313.4,
       "to": 5,
-      "playoffPct": 98.58,
-      "powerRank": 12,
+      "playoffPct": 98.32,
+      "powerRank": 13,
       "gb": "+1",
       "gbValue": -1.0,
       "path": "Wild card",
@@ -453,7 +453,7 @@
       "ypg": 324.6,
       "yapg": 315.7,
       "to": 8,
-      "playoffPct": 57.28,
+      "playoffPct": 56.56,
       "powerRank": 19,
       "gb": "+0.5",
       "gbValue": -0.5,
@@ -489,8 +489,8 @@
       "ypg": 353.6,
       "yapg": 350.6,
       "to": -7,
-      "playoffPct": 87.3,
-      "powerRank": 14,
+      "playoffPct": 86.44,
+      "powerRank": 15,
       "gb": "\u2014",
       "gbValue": 0.0,
       "path": "Wild card",
@@ -525,7 +525,7 @@
       "ypg": 345.3,
       "yapg": 333.6,
       "to": -3,
-      "playoffPct": 62.1,
+      "playoffPct": 60.9,
       "powerRank": 11,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -561,8 +561,8 @@
       "ypg": 346.4,
       "yapg": 333.9,
       "to": 2,
-      "playoffPct": 0.24,
-      "powerRank": 15,
+      "playoffPct": 0.3,
+      "powerRank": 16,
       "gb": "2.5",
       "gbValue": 2.5,
       "path": "Outside",
@@ -633,7 +633,7 @@
       "ypg": 343.4,
       "yapg": 341.6,
       "to": 5,
-      "playoffPct": 0.02,
+      "playoffPct": 0.04,
       "powerRank": 8,
       "gb": "3",
       "gbValue": 3.0,
@@ -670,7 +670,7 @@
       "yapg": 346.6,
       "to": -8,
       "playoffPct": 0.0,
-      "powerRank": 21,
+      "powerRank": 22,
       "gb": "3.5",
       "gbValue": 3.5,
       "path": "Outside",
@@ -687,28 +687,28 @@
       "division": "AFC South",
       "seed": 13,
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "record": "4-10",
-      "pct": 0.286,
-      "pf": 282,
-      "pa": 351,
-      "diff": -69,
-      "ppg": 20.1,
-      "papg": 25.1,
-      "streak": "L1",
+      "record": "4-11",
+      "pct": 0.267,
+      "pf": 305,
+      "pa": 392,
+      "diff": -87,
+      "ppg": 20.3,
+      "papg": 26.1,
+      "streak": "L2",
       "divisionRecord": "1-4",
-      "conferenceRecord": "2-7",
-      "home": "2-4",
+      "conferenceRecord": "2-8",
+      "home": "2-5",
       "road": "2-6",
-      "gr": 3,
-      "ypg": 305.8,
-      "yapg": 361.1,
-      "to": -12,
+      "gr": 2,
+      "ypg": 311.3,
+      "yapg": 357.9,
+      "to": -17,
       "playoffPct": 0.0,
-      "powerRank": 16,
-      "gb": "4",
-      "gbValue": 4.0,
+      "powerRank": 21,
+      "gb": "4.5",
+      "gbValue": 4.5,
       "path": "Outside",
       "inField": false,
       "isFocus": true,
@@ -742,7 +742,7 @@
       "yapg": 392.6,
       "to": 0,
       "playoffPct": 0.0,
-      "powerRank": 22,
+      "powerRank": 23,
       "gb": "5",
       "gbValue": 5.0,
       "path": "Outside",
@@ -888,8 +888,8 @@
       "ypg": 346.4,
       "yapg": 333.9,
       "to": 2,
-      "playoffPct": 0.24,
-      "powerRank": 15,
+      "playoffPct": 0.3,
+      "powerRank": 16,
       "gb": "4.5",
       "gbValue": 4.5,
       "path": "Outside",
@@ -907,28 +907,28 @@
       "division": "AFC South",
       "seed": 13,
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "record": "4-10",
-      "pct": 0.286,
-      "pf": 282,
-      "pa": 351,
-      "diff": -69,
-      "ppg": 20.1,
-      "papg": 25.1,
-      "streak": "L1",
+      "record": "4-11",
+      "pct": 0.267,
+      "pf": 305,
+      "pa": 392,
+      "diff": -87,
+      "ppg": 20.3,
+      "papg": 26.1,
+      "streak": "L2",
       "divisionRecord": "1-4",
-      "conferenceRecord": "2-7",
-      "home": "2-4",
+      "conferenceRecord": "2-8",
+      "home": "2-5",
       "road": "2-6",
-      "gr": 3,
-      "ypg": 305.8,
-      "yapg": 361.1,
-      "to": -12,
+      "gr": 2,
+      "ypg": 311.3,
+      "yapg": 357.9,
+      "to": -17,
       "playoffPct": 0.0,
-      "powerRank": 16,
-      "gb": "6",
-      "gbValue": 6.0,
+      "powerRank": 21,
+      "gb": "6.5",
+      "gbValue": 6.5,
       "path": "Outside",
       "inField": false,
       "isFocus": true,
@@ -963,7 +963,7 @@
       "yapg": 392.6,
       "to": 0,
       "playoffPct": 0.0,
-      "powerRank": 22,
+      "powerRank": 23,
       "gb": "7",
       "gbValue": 7.0,
       "path": "Outside",
@@ -1012,27 +1012,27 @@
       "conference": "AFC",
       "division": "AFC North",
       "seed": 4,
-      "wins": 9,
+      "wins": 10,
       "losses": 5,
       "ties": 0,
-      "record": "9-5",
-      "pct": 0.643,
-      "pf": 377,
-      "pa": 316,
-      "diff": 61,
-      "ppg": 26.9,
+      "record": "10-5",
+      "pct": 0.667,
+      "pf": 418,
+      "pa": 339,
+      "diff": 79,
+      "ppg": 27.9,
       "papg": 22.6,
-      "streak": "L1",
+      "streak": "W1",
       "divisionRecord": "2-2",
-      "conferenceRecord": "6-3",
+      "conferenceRecord": "7-3",
       "home": "5-1",
-      "road": "4-4",
-      "gr": 3,
-      "ypg": 376.3,
-      "yapg": 373.6,
-      "to": 3,
-      "playoffPct": 94.48,
-      "powerRank": 23
+      "road": "5-4",
+      "gr": 2,
+      "ypg": 372.1,
+      "yapg": 374.5,
+      "to": 8,
+      "playoffPct": 97.44,
+      "powerRank": 12
     },
     {
       "abbr": "JAX",
@@ -1092,7 +1092,7 @@
       "yapg": 355.1,
       "to": 2,
       "playoffPct": 100.0,
-      "powerRank": 13
+      "powerRank": 14
     }
   ],
   "compareTitle": "AFC South",
@@ -1154,8 +1154,8 @@
       "ypg": 346.4,
       "yapg": 333.9,
       "to": 2,
-      "playoffPct": 0.24,
-      "powerRank": 15
+      "playoffPct": 0.3,
+      "powerRank": 16
     },
     {
       "abbr": "IND",
@@ -1166,26 +1166,26 @@
       "division": "AFC South",
       "seed": 13,
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0,
-      "record": "4-10",
-      "pct": 0.286,
-      "pf": 282,
-      "pa": 351,
-      "diff": -69,
-      "ppg": 20.1,
-      "papg": 25.1,
-      "streak": "L1",
+      "record": "4-11",
+      "pct": 0.267,
+      "pf": 305,
+      "pa": 392,
+      "diff": -87,
+      "ppg": 20.3,
+      "papg": 26.1,
+      "streak": "L2",
       "divisionRecord": "1-4",
-      "conferenceRecord": "2-7",
-      "home": "2-4",
+      "conferenceRecord": "2-8",
+      "home": "2-5",
       "road": "2-6",
-      "gr": 3,
-      "ypg": 305.8,
-      "yapg": 361.1,
-      "to": -12,
+      "gr": 2,
+      "ypg": 311.3,
+      "yapg": 357.9,
+      "to": -17,
       "playoffPct": 0.0,
-      "powerRank": 16
+      "powerRank": 21
     },
     {
       "abbr": "TEN",
@@ -1215,46 +1215,18 @@
       "yapg": 392.6,
       "to": 0,
       "playoffPct": 0.0,
-      "powerRank": 22
+      "powerRank": 23
     }
   ],
   "remaining": {
-    "games": 3,
-    "home": 2,
+    "games": 2,
+    "home": 1,
     "away": 1,
     "division": 1,
     "bye": 13,
     "sos": 0.643
   },
   "schedule": [
-    {
-      "id": "401873145",
-      "date": "2026-12-26T21:30Z",
-      "week": 16,
-      "isHome": true,
-      "opponent": {
-        "abbr": "CIN",
-        "name": "Cincinnati Bengals",
-        "nickname": "Bengals",
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-        "record": "9-5",
-        "pct": 0.6428571428571429
-      },
-      "divisionGame": false,
-      "conferenceGame": true,
-      "venue": "Lucas Oil Stadium",
-      "broadcast": "NFL Net",
-      "detail": "5:24 - 3rd",
-      "live": true,
-      "final": false,
-      "winPct": 37,
-      "homeAbbr": "IND",
-      "awayAbbr": "CIN",
-      "homeScore": null,
-      "awayScore": null,
-      "usScore": null,
-      "themScore": null
-    },
     {
       "id": "401873162",
       "date": "2027-01-03T18:00Z",
@@ -1275,7 +1247,7 @@
       "detail": "1/3 - 1:00 PM EST",
       "live": false,
       "final": false,
-      "winPct": 40,
+      "winPct": 38,
       "homeAbbr": "CLE",
       "awayAbbr": "IND",
       "homeScore": null,
@@ -1303,7 +1275,7 @@
       "detail": "TBD",
       "live": false,
       "final": false,
-      "winPct": 26,
+      "winPct": 24,
       "homeAbbr": "IND",
       "awayAbbr": "JAX",
       "homeScore": null,
@@ -1313,17 +1285,6 @@
     }
   ],
   "rooting": [
-    {
-      "date": "2026-12-26T21:30Z",
-      "homeAbbr": "IND",
-      "awayAbbr": "CIN",
-      "homeWinPct": 37,
-      "awayWinPct": 63,
-      "interest": "Colts game",
-      "tagClass": "jays",
-      "note": "The Colts are at home against the Bengals.",
-      "live": true
-    },
     {
       "date": "2026-12-27T18:00Z",
       "homeAbbr": "NYJ",
@@ -1394,11 +1355,22 @@
       "date": "2027-01-01T01:15Z",
       "homeAbbr": "CIN",
       "awayAbbr": "BAL",
-      "homeWinPct": 67,
-      "awayWinPct": 33,
+      "homeWinPct": 69,
+      "awayWinPct": 31,
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Bengals hold the No. 4 seed. A loss helps the cut line.",
+      "live": false
+    },
+    {
+      "date": "2027-01-02T21:30Z",
+      "homeAbbr": "JAX",
+      "awayAbbr": "WSH",
+      "homeWinPct": 74,
+      "awayWinPct": 26,
+      "interest": "Need a loss",
+      "tagClass": "need",
+      "note": "A Jaguars loss helps the South race.",
       "live": false
     }
   ],
@@ -1808,13 +1780,42 @@
       "usScore": "14",
       "themScore": "20",
       "result": "L"
+    },
+    {
+      "id": "401873145",
+      "date": "2026-12-26T21:30Z",
+      "week": 16,
+      "isHome": true,
+      "opponent": {
+        "abbr": "CIN",
+        "name": "Cincinnati Bengals",
+        "nickname": "Bengals",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+        "record": "10-5",
+        "pct": 0.6666666666666666
+      },
+      "divisionGame": false,
+      "conferenceGame": true,
+      "venue": "Lucas Oil Stadium",
+      "broadcast": "NFL Net",
+      "detail": "Final",
+      "live": false,
+      "final": true,
+      "winPct": null,
+      "homeAbbr": "IND",
+      "awayAbbr": "CIN",
+      "homeScore": "23",
+      "awayScore": "41",
+      "usScore": "23",
+      "themScore": "41",
+      "result": "L"
     }
   ],
   "recentBlurb": "The games already in the book.",
   "tiebreak": {
     "division": "1-4",
-    "conference": "2-7",
-    "diff": "-69",
+    "conference": "2-8",
+    "diff": "-87",
     "headToHead": "Head-to-head inside the South: W 19\u201317 vs HOU; L 20\u201326 vs TEN; L 7\u201342 @ JAX; L 3\u201326 @ HOU; L 14\u201320 @ TEN.",
     "detail": "If the South finishes level, the NFL starts with head-to-head, then division record, then common games, then conference record. Point differential is the eye test. It is not the first tiebreaker.",
     "elimination": 0,
@@ -1843,6 +1844,12 @@
       "name": "Wanya Morris",
       "position": "OT",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Bernhard Raimann",
+      "position": "OT",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1933,8 +1940,8 @@
         "position": "RB",
         "jersey": "28",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4242335.png",
-        "line": "251 CAR, 1016 YDS, 10 TD",
-        "value": "1016",
+        "line": "264 CAR, 1078 YDS, 11 TD",
+        "value": "1078",
         "statLabel": "YDS"
       },
       {
@@ -1943,8 +1950,18 @@
         "position": "TE",
         "jersey": "84",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4431459.png",
-        "line": "58 REC, 460 YDS, 2 TD",
-        "value": "460",
+        "line": "65 REC, 543 YDS, 3 TD",
+        "value": "543",
+        "statLabel": "YDS"
+      },
+      {
+        "id": "4686468",
+        "name": "Seth McGowan",
+        "position": "RB",
+        "jersey": "20",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686468.png",
+        "line": "67 CAR, 368 YDS, 3 TD",
+        "value": "368",
         "statLabel": "YDS"
       },
       {
@@ -1958,6 +1975,16 @@
         "statLabel": "YDS"
       },
       {
+        "id": "3051889",
+        "name": "Laquon Treadwell",
+        "position": "WR",
+        "jersey": "13",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3051889.png",
+        "line": "28 REC, 352 YDS, 1 TD",
+        "value": "352",
+        "statLabel": "YDS"
+      },
+      {
         "id": "15818",
         "name": "Player",
         "position": "",
@@ -1968,33 +1995,13 @@
         "statLabel": "YDS"
       },
       {
-        "id": "4686468",
-        "name": "Seth McGowan",
-        "position": "RB",
-        "jersey": "20",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4686468.png",
-        "line": "62 CAR, 347 YDS, 3 TD",
-        "value": "347",
-        "statLabel": "YDS"
-      },
-      {
-        "id": "3051889",
-        "name": "Laquon Treadwell",
-        "position": "WR",
-        "jersey": "13",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3051889.png",
-        "line": "26 REC, 319 YDS, 1 TD",
-        "value": "319",
-        "statLabel": "YDS"
-      },
-      {
         "id": "4429684",
         "name": "Anthony Gould",
         "position": "WR",
         "jersey": "6",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429684.png",
-        "line": "11 REC, 203 YDS, 1 TD",
-        "value": "203",
+        "line": "16 REC, 256 YDS, 1 TD",
+        "value": "256",
         "statLabel": "YDS"
       },
       {
@@ -2003,8 +2010,8 @@
         "position": "QB",
         "jersey": "5",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429084.png",
-        "line": "33 CAR, 166 YDS, 2 TD",
-        "value": "166",
+        "line": "43 CAR, 249 YDS, 3 TD",
+        "value": "249",
         "statLabel": "YDS"
       }
     ],
@@ -2015,8 +2022,8 @@
         "position": "LB",
         "jersey": "50",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/5088571.png",
-        "line": "78",
-        "value": "78",
+        "line": "88",
+        "value": "88",
         "statLabel": "TKL"
       },
       {
@@ -2025,8 +2032,18 @@
         "position": "S",
         "jersey": "25",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4905664.png",
-        "line": "69 \u00b7 3 INT",
-        "value": "69",
+        "line": "78 \u00b7 3 INT",
+        "value": "78",
+        "statLabel": "TKL"
+      },
+      {
+        "id": "3917142",
+        "name": "Akeem Davis-Gaither",
+        "position": "LB",
+        "jersey": "51",
+        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917142.png",
+        "line": "67",
+        "value": "67",
         "statLabel": "TKL"
       },
       {
@@ -2037,16 +2054,6 @@
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4870598.png",
         "line": "66 \u00b7 3.5 SACK",
         "value": "66",
-        "statLabel": "TKL"
-      },
-      {
-        "id": "3917142",
-        "name": "Akeem Davis-Gaither",
-        "position": "LB",
-        "jersey": "51",
-        "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3917142.png",
-        "line": "65",
-        "value": "65",
         "statLabel": "TKL"
       },
       {
@@ -2065,8 +2072,8 @@
         "position": "S",
         "jersey": "0",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4035861.png",
-        "line": "51 \u00b7 1 INT",
-        "value": "51",
+        "line": "54 \u00b7 1 INT",
+        "value": "54",
         "statLabel": "TKL"
       },
       {
@@ -2075,8 +2082,8 @@
         "position": "DT",
         "jersey": "95",
         "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4427635.png",
-        "line": "7",
-        "value": "7",
+        "line": "8",
+        "value": "8",
         "statLabel": "SACK"
       },
       {
@@ -2091,5 +2098,5 @@
       }
     ]
   },
-  "qbRating": 68.8
+  "qbRating": 66.3
 }

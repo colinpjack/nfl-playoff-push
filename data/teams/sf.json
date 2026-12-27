@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:36:46.783085-05:00",
+  "generatedAt": "2026-12-26T21:51:39.897007-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SF",
@@ -345,7 +345,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 92.2,
+      "playoffPct": 92.66,
       "powerRank": 26,
       "gb": "1",
       "gbValue": 1.0,
@@ -381,7 +381,7 @@
       "ypg": 399.2,
       "yapg": 376.1,
       "to": 8,
-      "playoffPct": 99.64,
+      "playoffPct": 99.54,
       "powerRank": 5,
       "gb": "1.5",
       "gbValue": 1.5,
@@ -597,7 +597,7 @@
       "ypg": 338.1,
       "yapg": 362.7,
       "to": 11,
-      "playoffPct": 6.04,
+      "playoffPct": 5.42,
       "powerRank": 20,
       "gb": "3",
       "gbValue": 3.0,
@@ -633,7 +633,7 @@
       "ypg": 336.1,
       "yapg": 333.6,
       "to": 4,
-      "playoffPct": 0.36,
+      "playoffPct": 0.46,
       "powerRank": 18,
       "gb": "4.5",
       "gbValue": 4.5,
@@ -669,7 +669,7 @@
       "ypg": 375.6,
       "yapg": 396.5,
       "to": -6,
-      "playoffPct": 1.76,
+      "playoffPct": 1.92,
       "powerRank": 27,
       "gb": "4.5",
       "gbValue": 4.5,
@@ -1001,7 +1001,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 92.2,
+      "playoffPct": 92.66,
       "powerRank": 26
     },
     {
@@ -1061,7 +1061,7 @@
       "ypg": 399.2,
       "yapg": 376.1,
       "to": 8,
-      "playoffPct": 99.64,
+      "playoffPct": 99.54,
       "powerRank": 5
     },
     {
@@ -1322,7 +1322,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Vikings hold the No. 6 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-27T18:00Z",

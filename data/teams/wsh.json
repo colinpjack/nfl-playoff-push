@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:36:46.783085-05:00",
+  "generatedAt": "2026-12-26T21:51:39.897007-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "WSH",
@@ -102,10 +102,10 @@
     }
   },
   "playoffOdds": {
-    "percent": 6.04,
+    "percent": 5.42,
     "sims": 5000,
-    "note": "Division title in 6.0% of sims, wild card in 0.0%. Point differential, shrunk toward average, plus home field. Not a betting line.",
-    "divisionPercent": 6.04,
+    "note": "Division title in 5.4% of sims, wild card in 0.0%. Point differential, shrunk toward average, plus home field. Not a betting line.",
+    "divisionPercent": 5.42,
     "wildcardPercent": 0.0
   },
   "kpis": [
@@ -345,7 +345,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 92.2,
+      "playoffPct": 92.66,
       "powerRank": 26,
       "gb": "1",
       "gbValue": 1.0,
@@ -381,7 +381,7 @@
       "ypg": 399.2,
       "yapg": 376.1,
       "to": 8,
-      "playoffPct": 99.64,
+      "playoffPct": 99.54,
       "powerRank": 5,
       "gb": "1.5",
       "gbValue": 1.5,
@@ -597,7 +597,7 @@
       "ypg": 338.1,
       "yapg": 362.7,
       "to": 11,
-      "playoffPct": 6.04,
+      "playoffPct": 5.42,
       "powerRank": 20,
       "gb": "3",
       "gbValue": 3.0,
@@ -633,7 +633,7 @@
       "ypg": 336.1,
       "yapg": 333.6,
       "to": 4,
-      "playoffPct": 0.36,
+      "playoffPct": 0.46,
       "powerRank": 18,
       "gb": "4.5",
       "gbValue": 4.5,
@@ -669,7 +669,7 @@
       "ypg": 375.6,
       "yapg": 396.5,
       "to": -6,
-      "playoffPct": 1.76,
+      "playoffPct": 1.92,
       "powerRank": 27,
       "gb": "4.5",
       "gbValue": 4.5,
@@ -851,7 +851,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 92.2,
+      "playoffPct": 92.66,
       "powerRank": 26,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -888,7 +888,7 @@
       "ypg": 338.1,
       "yapg": 362.7,
       "to": 11,
-      "playoffPct": 6.04,
+      "playoffPct": 5.42,
       "powerRank": 20,
       "gb": "2",
       "gbValue": 2.0,
@@ -925,7 +925,7 @@
       "ypg": 375.6,
       "yapg": 396.5,
       "to": -6,
-      "playoffPct": 1.76,
+      "playoffPct": 1.92,
       "powerRank": 27,
       "gb": "3.5",
       "gbValue": 3.5,
@@ -1001,7 +1001,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 92.2,
+      "playoffPct": 92.66,
       "powerRank": 26
     },
     {
@@ -1061,7 +1061,7 @@
       "ypg": 399.2,
       "yapg": 376.1,
       "to": 8,
-      "playoffPct": 99.64,
+      "playoffPct": 99.54,
       "powerRank": 5
     },
     {
@@ -1124,7 +1124,7 @@
       "ypg": 337.2,
       "yapg": 338.9,
       "to": -1,
-      "playoffPct": 92.2,
+      "playoffPct": 92.66,
       "powerRank": 26
     },
     {
@@ -1154,7 +1154,7 @@
       "ypg": 338.1,
       "yapg": 362.7,
       "to": 11,
-      "playoffPct": 6.04,
+      "playoffPct": 5.42,
       "powerRank": 20
     },
     {
@@ -1184,7 +1184,7 @@
       "ypg": 375.6,
       "yapg": 396.5,
       "to": -6,
-      "playoffPct": 1.76,
+      "playoffPct": 1.92,
       "powerRank": 27
     },
     {
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "U.S. Bank Stadium",
       "broadcast": "NFL Net",
-      "detail": "12/26 - 8:00 PM EST",
-      "live": false,
+      "detail": "10:50 - 3rd",
+      "live": true,
       "final": false,
       "winPct": 37,
       "homeAbbr": "MIN",
@@ -1322,7 +1322,7 @@
       "interest": "Commanders game",
       "tagClass": "jays",
       "note": "The Commanders are on the road against the Vikings.",
-      "live": false
+      "live": true
     },
     {
       "date": "2026-12-27T18:00Z",
@@ -1500,8 +1500,8 @@
         "name": "Indianapolis Colts",
         "nickname": "Colts",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-        "record": "4-10",
-        "pct": 0.2857142857142857
+        "record": "4-11",
+        "pct": 0.26666666666666666
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1674,8 +1674,8 @@
         "name": "Cincinnati Bengals",
         "nickname": "Bengals",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-        "record": "9-5",
-        "pct": 0.6428571428571429
+        "record": "10-5",
+        "pct": 0.6666666666666666
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1828,21 +1828,39 @@
       "detail": ""
     },
     {
+      "name": "Robert Henry Jr.",
+      "position": "RB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Athan Kaliakmanis",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Jaylin Lane",
       "position": "WR",
       "status": "Injured Reserve",
       "detail": ""
     },
     {
-      "name": "Javontae Jean-Baptiste",
-      "position": "LB",
-      "status": "Injured Reserve",
+      "name": "Esa Pole",
+      "position": "OT",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Frankie Luvu",
+      "name": "Tanoa Togiai",
+      "position": "G",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Javontae Jean-Baptiste",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
@@ -1855,6 +1873,12 @@
       "name": "Charles Omenihu",
       "position": "DE",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Deatrich Wise Jr.",
+      "position": "DE",
+      "status": "Questionable",
       "detail": ""
     },
     {
