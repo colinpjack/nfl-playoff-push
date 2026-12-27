@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:06:01.974379-05:00",
+  "generatedAt": "2026-12-27T11:57:01.937353-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CAR",
@@ -1822,21 +1822,33 @@
   },
   "injuries": [
     {
-      "name": "Jalen Coker",
-      "position": "WR",
-      "status": "Questionable",
+      "name": "Ikem Ekwonu",
+      "position": "OT",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Ikem Ekwonu",
-      "position": "OT",
-      "status": "Questionable",
+      "name": "Sam Hecht",
+      "position": "C",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Haynes King",
+      "position": "QB",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Darren Waller",
       "position": "TE",
-      "status": "Doubtful",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "TeRah Edwards",
+      "position": "DT",
+      "status": "Out",
       "detail": ""
     },
     {

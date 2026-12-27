@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:06:01.974379-05:00",
+  "generatedAt": "2026-12-27T11:57:01.937353-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1822,6 +1822,12 @@
   },
   "injuries": [
     {
+      "name": "Austin Hooper",
+      "position": "TE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Drake London",
       "position": "WR",
       "status": "Out",
@@ -1834,6 +1840,18 @@
       "detail": ""
     },
     {
+      "name": "Jack Strand",
+      "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Cameron Williams",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Billy Bowman Jr.",
       "position": "CB",
       "status": "Out",
@@ -1842,7 +1860,7 @@
     {
       "name": "C.J. Henderson",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

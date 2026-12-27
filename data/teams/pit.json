@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:06:01.974379-05:00",
+  "generatedAt": "2026-12-27T11:57:01.937353-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PIT",
@@ -1828,8 +1828,32 @@
       "detail": ""
     },
     {
+      "name": "Eli Heidenreich",
+      "position": "RB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Mason Rudolph",
       "position": "QB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Cooper Rush",
+      "position": "QB",
+      "status": "Active",
+      "detail": ""
+    },
+    {
+      "name": "Kaden Wetjen",
+      "position": "WR",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Dean Lowry",
+      "position": "DE",
       "status": "Out",
       "detail": ""
     },
