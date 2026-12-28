@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:41:46.417484-05:00",
+  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "GB",
@@ -1822,30 +1822,6 @@
     "elimRival": "CHI"
   },
   "injuries": [
-    {
-      "name": "Jager Burton",
-      "position": "C",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Travis Glover",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Donovan Jennings",
-      "position": "G",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Kaleb Johnson",
-      "position": "RB",
-      "status": "Out",
-      "detail": ""
-    },
     {
       "name": "Kevin Zeitler",
       "position": "G",

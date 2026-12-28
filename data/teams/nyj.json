@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:41:46.417484-05:00",
+  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYJ",
@@ -1823,14 +1823,14 @@
   },
   "injuries": [
     {
-      "name": "Dylan Parham",
-      "position": "G",
-      "status": "Out",
+      "name": "Jordan Meredith",
+      "position": "C",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {
-      "name": "Tim Patrick",
-      "position": "WR",
+      "name": "Dylan Parham",
+      "position": "G",
       "status": "Out",
       "detail": ""
     },
@@ -1841,33 +1841,9 @@
       "detail": ""
     },
     {
-      "name": "Jelani Woods",
-      "position": "TE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jack Heflin",
-      "position": "DT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jaden Keller",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Kiko Mauigoa",
       "position": "LB",
       "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Trevin Wallace",
-      "position": "LB",
-      "status": "Out",
       "detail": ""
     },
     {
@@ -1879,7 +1855,7 @@
     {
       "name": "Anez Cooper",
       "position": "G",
-      "status": "Injured Reserve",
+      "status": "Questionable",
       "detail": ""
     },
     {

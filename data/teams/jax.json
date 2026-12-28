@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:41:46.417484-05:00",
+  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1862,30 +1862,6 @@
       "name": "Dennis Gardeck",
       "position": "LB",
       "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jalen Huskey",
-      "position": "S",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Kaevon Merriweather",
-      "position": "S",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Albert Regis",
-      "position": "DT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Bryan Thomas Jr.",
-      "position": "DE",
-      "status": "Out",
       "detail": ""
     },
     {

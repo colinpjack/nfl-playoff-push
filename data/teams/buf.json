@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:41:46.417484-05:00",
+  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -1823,18 +1823,6 @@
   },
   "injuries": [
     {
-      "name": "Skyler Bell",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jude Bowry",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Dalton Kincaid",
       "position": "TE",
       "status": "Questionable",
@@ -1853,12 +1841,6 @@
       "detail": ""
     },
     {
-      "name": "Mike Danna",
-      "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Greg Gaines",
       "position": "DT",
       "status": "Injured Reserve",
@@ -1867,12 +1849,6 @@
     {
       "name": "Landon Jackson",
       "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Jalon Kilgore",
-      "position": "S",
       "status": "Out",
       "detail": ""
     },

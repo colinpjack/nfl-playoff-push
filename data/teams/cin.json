@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:41:46.417484-05:00",
+  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CIN",
@@ -1823,20 +1823,8 @@
   },
   "injuries": [
     {
-      "name": "Jacob Bayer",
-      "position": "C",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Chase Brown",
       "position": "RB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Brian Parker II",
-      "position": "OT",
       "status": "Out",
       "detail": ""
     },
@@ -1861,12 +1849,6 @@
     {
       "name": "Cedric Johnson",
       "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Landon Robinson",
-      "position": "DT",
       "status": "Out",
       "detail": ""
     },

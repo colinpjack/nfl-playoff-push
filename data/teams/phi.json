@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:41:46.417484-05:00",
+  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1823,20 +1823,8 @@
   },
   "injuries": [
     {
-      "name": "Grant Calcaterra",
-      "position": "TE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Darius Cooper",
       "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Ajani Cornelius",
-      "position": "OT",
       "status": "Out",
       "detail": ""
     },
@@ -1861,7 +1849,7 @@
     {
       "name": "Jeremiah Trotter Jr.",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {

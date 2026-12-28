@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:41:46.417484-05:00",
+  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NO",
@@ -1829,18 +1829,6 @@
       "detail": ""
     },
     {
-      "name": "Bryce Lance",
-      "position": "WR",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Asim Richards",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Tyler Shough",
       "position": "QB",
       "status": "Out",
@@ -1849,12 +1837,6 @@
     {
       "name": "Anfernee Jennings",
       "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Nathan Shepherd",
-      "position": "DT",
       "status": "Out",
       "detail": ""
     },

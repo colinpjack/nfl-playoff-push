@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T04:41:46.417484-05:00",
+  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1823,18 +1823,6 @@
   },
   "injuries": [
     {
-      "name": "Brady Cook",
-      "position": "QB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Alan Herron",
-      "position": "OT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Jarrett Kingston",
       "position": "OT",
       "status": "Questionable",
@@ -1853,9 +1841,9 @@
       "detail": ""
     },
     {
-      "name": "Carlos Washington Jr.",
-      "position": "RB",
-      "status": "Out",
+      "name": "Malik Willis",
+      "position": "QB",
+      "status": "Questionable",
       "detail": ""
     },
     {
