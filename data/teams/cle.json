@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:21:58.546513-05:00",
+  "generatedAt": "2026-12-29T15:26:07.450992-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CLE",
@@ -1829,12 +1829,6 @@
       "detail": ""
     },
     {
-      "name": "Maliek Collins",
-      "position": "DT",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Mike Hall Jr.",
       "position": "DT",
       "status": "Questionable",
@@ -1843,6 +1837,12 @@
     {
       "name": "Michael Burton",
       "position": "FB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Maliek Collins",
+      "position": "DT",
       "status": "Injured Reserve",
       "detail": ""
     },
