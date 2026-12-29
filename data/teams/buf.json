@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:38:03.456008-05:00",
+  "generatedAt": "2026-12-29T07:21:58.546513-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -381,7 +381,7 @@
       "ypg": 372.1,
       "yapg": 374.5,
       "to": 8,
-      "playoffPct": 99.28,
+      "playoffPct": 99.18,
       "powerRank": 11,
       "gb": "+2",
       "gbValue": -2.0,
@@ -417,7 +417,7 @@
       "ypg": 373.1,
       "yapg": 308.7,
       "to": 7,
-      "playoffPct": 99.96,
+      "playoffPct": 99.98,
       "powerRank": 8,
       "gb": "+2",
       "gbValue": -2.0,
@@ -453,7 +453,7 @@
       "ypg": 318.1,
       "yapg": 317.6,
       "to": 6,
-      "playoffPct": 56.94,
+      "playoffPct": 57.34,
       "powerRank": 23,
       "gb": "+0.5",
       "gbValue": -0.5,
@@ -489,7 +489,7 @@
       "ypg": 338.1,
       "yapg": 358.9,
       "to": -7,
-      "playoffPct": 86.32,
+      "playoffPct": 86.28,
       "powerRank": 27,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -525,7 +525,7 @@
       "ypg": 343.1,
       "yapg": 335.1,
       "to": -1,
-      "playoffPct": 55.78,
+      "playoffPct": 55.54,
       "powerRank": 18,
       "gb": "\u2014",
       "gbValue": 0.0,
@@ -561,7 +561,7 @@
       "ypg": 352.3,
       "yapg": 326.8,
       "to": 5,
-      "playoffPct": 0.5,
+      "playoffPct": 0.46,
       "powerRank": 4,
       "gb": "2",
       "gbValue": 2.0,
@@ -888,7 +888,7 @@
       "ypg": 338.1,
       "yapg": 358.9,
       "to": -7,
-      "playoffPct": 86.32,
+      "playoffPct": 86.28,
       "powerRank": 27,
       "gb": "5",
       "gbValue": 5.0,
@@ -925,7 +925,7 @@
       "ypg": 352.3,
       "yapg": 326.8,
       "to": 5,
-      "playoffPct": 0.5,
+      "playoffPct": 0.46,
       "powerRank": 4,
       "gb": "7",
       "gbValue": 7.0,
@@ -1031,7 +1031,7 @@
       "ypg": 372.1,
       "yapg": 374.5,
       "to": 8,
-      "playoffPct": 99.28,
+      "playoffPct": 99.18,
       "powerRank": 11
     },
     {
@@ -1154,7 +1154,7 @@
       "ypg": 338.1,
       "yapg": 358.9,
       "to": -7,
-      "playoffPct": 86.32,
+      "playoffPct": 86.28,
       "powerRank": 27
     },
     {
@@ -1184,7 +1184,7 @@
       "ypg": 352.3,
       "yapg": 326.8,
       "to": 5,
-      "playoffPct": 0.5,
+      "playoffPct": 0.46,
       "powerRank": 4
     },
     {
@@ -1414,8 +1414,8 @@
         "name": "Detroit Lions",
         "nickname": "Lions",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-        "record": "11-3",
-        "pct": 0.7857142857142857
+        "record": "12-3",
+        "pct": 0.8
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1831,7 +1831,7 @@
     {
       "name": "Keleki Latu",
       "position": "TE",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1849,7 +1849,7 @@
     {
       "name": "Landon Jackson",
       "position": "DE",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
