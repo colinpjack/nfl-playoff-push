@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
+  "generatedAt": "2026-12-28T22:38:03.456008-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Ford Field",
       "broadcast": "ESPN, ABC",
-      "detail": "12/28 - 8:15 PM EST",
-      "live": false,
+      "detail": "14:53 - 4th",
+      "live": true,
       "final": false,
       "winPct": 36,
       "homeAbbr": "DET",
@@ -1322,7 +1322,7 @@
       "interest": "Giants game",
       "tagClass": "jays",
       "note": "The Giants are on the road against the Lions.",
-      "live": false
+      "live": true
     },
     {
       "date": "2027-01-02T21:30Z",
@@ -1822,6 +1822,24 @@
   },
   "injuries": [
     {
+      "name": "J.C. Davis",
+      "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Thomas Fidone II",
+      "position": "TE",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Bryan Hudson",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
       "name": "Darnell Mooney",
       "position": "WR",
       "status": "Out",
@@ -1842,6 +1860,18 @@
     {
       "name": "Deonte Banks",
       "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Chauncey Golston",
+      "position": "DE",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Dominic Zvada",
+      "position": "PK",
       "status": "Out",
       "detail": ""
     },
@@ -1884,18 +1914,6 @@
     {
       "name": "Tremaine Edmunds",
       "position": "LB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Chauncey Golston",
-      "position": "DE",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Bryan Hudson",
-      "position": "C",
       "status": "Injured Reserve",
       "detail": ""
     },

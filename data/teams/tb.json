@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
+  "generatedAt": "2026-12-28T22:38:03.456008-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -1294,7 +1294,7 @@
       "interest": "Need a loss",
       "tagClass": "need",
       "note": "The Giants hold the No. 3 seed. A loss helps the cut line. The Lions hold the No. 5 seed. A loss helps the cut line.",
-      "live": false
+      "live": true
     },
     {
       "date": "2027-01-02T21:30Z",
@@ -1837,7 +1837,7 @@
     {
       "name": "Josiah Trotter",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

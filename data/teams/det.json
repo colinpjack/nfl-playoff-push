@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
+  "generatedAt": "2026-12-28T22:38:03.456008-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DET",
@@ -1244,8 +1244,8 @@
       "conferenceGame": true,
       "venue": "Ford Field",
       "broadcast": "ESPN, ABC",
-      "detail": "12/28 - 8:15 PM EST",
-      "live": false,
+      "detail": "14:53 - 4th",
+      "live": true,
       "final": false,
       "winPct": 64,
       "homeAbbr": "DET",
@@ -1322,7 +1322,7 @@
       "interest": "Lions game",
       "tagClass": "jays",
       "note": "The Lions are at home against the Giants.",
-      "live": false
+      "live": true
     },
     {
       "date": "2027-01-02T21:30Z",
@@ -1824,6 +1824,12 @@
     {
       "name": "Devin Cochran",
       "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Chris Hubbard",
+      "position": "G",
       "status": "Questionable",
       "detail": ""
     },
@@ -1836,13 +1842,25 @@
     {
       "name": "Isiah Pacheco",
       "position": "RB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
-      "name": "Amon-Ra St. Brown",
+      "name": "Isaac TeSlaa",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Keith Abney II",
+      "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Brian Branch",
+      "position": "S",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1852,21 +1870,21 @@
       "detail": ""
     },
     {
-      "name": "Christian Izien",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Tyler Lacy",
       "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Trevor Nowaske",
+      "name": "Ennis Rakestraw Jr.",
+      "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Tyrus Wheat",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1950,12 +1968,6 @@
     {
       "name": "Penei Sewell",
       "position": "OT",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Payton Turner",
-      "position": "DE",
       "status": "Injured Reserve",
       "detail": ""
     },

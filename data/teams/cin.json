@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
+  "generatedAt": "2026-12-28T22:38:03.456008-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CIN",
@@ -1823,21 +1823,27 @@
   },
   "injuries": [
     {
-      "name": "Chase Brown",
+      "name": "Samaje Perine",
       "position": "RB",
-      "status": "Out",
+      "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Colbie Young",
-      "position": "WR",
-      "status": "Out",
+      "name": "Dalton Risner",
+      "position": "G",
+      "status": "Questionable",
       "detail": ""
     },
     {
       "name": "Swayze Bozeman",
       "position": "LB",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Joe Giles-Harris",
+      "position": "LB",
+      "status": "Questionable",
       "detail": ""
     },
     {

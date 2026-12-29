@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:45:57.606466-05:00",
+  "generatedAt": "2026-12-28T22:38:03.456008-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1843,7 +1843,7 @@
     {
       "name": "Malik Willis",
       "position": "QB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1856,12 +1856,6 @@
       "name": "JuJu Brents",
       "position": "CB",
       "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Major Burns",
-      "position": "S",
-      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1952,6 +1946,12 @@
       "name": "Malik Washington",
       "position": "WR",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Major Burns",
+      "position": "S",
+      "status": "Questionable",
       "detail": ""
     }
   ],
