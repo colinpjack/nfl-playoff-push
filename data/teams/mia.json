@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:26:07.450992-05:00",
+  "generatedAt": "2026-12-29T20:33:46.429376-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIA",
@@ -1841,12 +1841,6 @@
       "detail": ""
     },
     {
-      "name": "Malik Willis",
-      "position": "QB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
       "name": "Zayne Anderson",
       "position": "S",
       "status": "Questionable",
@@ -1861,12 +1855,6 @@
     {
       "name": "Jacob Rodriguez",
       "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jaylin Simpson",
-      "position": "S",
       "status": "Questionable",
       "detail": ""
     },
@@ -1931,6 +1919,12 @@
       "detail": ""
     },
     {
+      "name": "Jaylin Simpson",
+      "position": "S",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
       "name": "Seydou Traore",
       "position": "TE",
       "status": "Injured Reserve",
@@ -1945,6 +1939,12 @@
     {
       "name": "Malik Washington",
       "position": "WR",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Malik Willis",
+      "position": "QB",
       "status": "Injured Reserve",
       "detail": ""
     },

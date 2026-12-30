@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:26:07.450992-05:00",
+  "generatedAt": "2026-12-29T20:33:46.429376-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "WSH",
@@ -1829,9 +1829,33 @@
       "detail": ""
     },
     {
+      "name": "Brandon Coleman",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Sam Cosmi",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Stefon Diggs",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jaylin Lane",
       "position": "WR",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Lucas Patrick",
+      "position": "G",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1841,9 +1865,21 @@
       "detail": ""
     },
     {
+      "name": "K'Lavon Chaisson",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Javontae Jean-Baptiste",
       "position": "LB",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Austin Keys",
+      "position": "LB",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1855,6 +1891,18 @@
     {
       "name": "Charles Omenihu",
       "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Amik Robertson",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Tim Settle",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },

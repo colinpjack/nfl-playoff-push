@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:26:07.450992-05:00",
+  "generatedAt": "2026-12-29T20:33:46.429376-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1847,12 +1847,6 @@
       "detail": ""
     },
     {
-      "name": "Jeremiah Trotter Jr.",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Riq Woolen",
       "position": "CB",
       "status": "Questionable",
@@ -1903,6 +1897,12 @@
     {
       "name": "Andre' Sam",
       "position": "S",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Jeremiah Trotter Jr.",
+      "position": "LB",
       "status": "Injured Reserve",
       "detail": ""
     },

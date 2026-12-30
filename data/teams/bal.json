@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:26:07.450992-05:00",
+  "generatedAt": "2026-12-29T20:33:46.429376-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BAL",
@@ -1865,32 +1865,14 @@
       "detail": ""
     },
     {
-      "name": "Jaylinn Hawkins",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Marlon Humphrey",
       "position": "CB",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Keondre Jackson",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Keyon Martin",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Kaimon Rucker",
-      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1903,6 +1885,12 @@
     {
       "name": "Mike Green",
       "position": "LB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Jaylinn Hawkins",
+      "position": "S",
       "status": "Injured Reserve",
       "detail": ""
     },
