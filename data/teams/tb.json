@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:37:00.718553-05:00",
+  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -1829,26 +1829,14 @@
       "detail": ""
     },
     {
+      "name": "Al-Quadin Muhammad",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jacob Parrish",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Josiah Trotter",
-      "position": "LB",
-      "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "David Walker",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Antoine Winfield Jr.",
-      "position": "S",
       "status": "Questionable",
       "detail": ""
     },
@@ -1871,8 +1859,20 @@
       "detail": ""
     },
     {
+      "name": "Josiah Trotter",
+      "position": "LB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
       "name": "Vita Vea",
       "position": "DT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Antoine Winfield Jr.",
+      "position": "S",
       "status": "Injured Reserve",
       "detail": ""
     },

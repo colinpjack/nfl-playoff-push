@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:37:00.718553-05:00",
+  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1823,25 +1823,37 @@
   },
   "injuries": [
     {
+      "name": "Corey Levin",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Drake London",
       "position": "WR",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Bijan Robinson",
-      "position": "RB",
+      "name": "Kyle Pitts Sr.",
+      "position": "TE",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "C.J. Henderson",
-      "position": "CB",
+      "name": "Gervon Dexter Sr.",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Jammie Robinson",
+      "name": "Zach Harrison",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DeMarcco Hellams",
       "position": "S",
       "status": "Questionable",
       "detail": ""

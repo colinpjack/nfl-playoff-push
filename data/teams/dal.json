@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:37:00.718553-05:00",
+  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DAL",
@@ -1823,9 +1823,27 @@
   },
   "injuries": [
     {
+      "name": "Tyler Goodson",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Tyler Guyton",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "CeeDee Lamb",
       "position": "WR",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jonathan Mingo",
+      "position": "WR",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1841,6 +1859,18 @@
       "detail": ""
     },
     {
+      "name": "James Houston",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Marist Liufau",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Otito Ogbonnia",
       "position": "DT",
       "status": "Questionable",
@@ -1850,6 +1880,12 @@
       "name": "Shavon Revel Jr.",
       "position": "CB",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Quinnen Williams",
+      "position": "DT",
+      "status": "Questionable",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:37:00.718553-05:00",
+  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -1826,6 +1826,12 @@
       "name": "Drake Maye",
       "position": "QB",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Rhamondre Stevenson",
+      "position": "RB",
+      "status": "Questionable",
       "detail": ""
     },
     {

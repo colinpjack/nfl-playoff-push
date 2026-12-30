@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:37:00.718553-05:00",
+  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -1829,6 +1829,12 @@
       "detail": ""
     },
     {
+      "name": "Dawson Knox",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Keleki Latu",
       "position": "TE",
       "status": "Questionable",
@@ -1841,6 +1847,12 @@
       "detail": ""
     },
     {
+      "name": "Terrel Bernard",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Greg Gaines",
       "position": "DT",
       "status": "Injured Reserve",
@@ -1849,6 +1861,18 @@
     {
       "name": "Landon Jackson",
       "position": "DE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Greg Rousseau",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Javon Solomon",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

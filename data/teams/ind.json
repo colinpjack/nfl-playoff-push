@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:37:00.718553-05:00",
+  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1823,6 +1823,12 @@
   },
   "injuries": [
     {
+      "name": "Tanor Bortolini",
+      "position": "C",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Will Mallory",
       "position": "TE",
       "status": "Injured Reserve",
@@ -1831,6 +1837,12 @@
     {
       "name": "Bernhard Raimann",
       "position": "OT",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jaylahn Tuimoloau",
+      "position": "DE",
       "status": "Questionable",
       "detail": ""
     },

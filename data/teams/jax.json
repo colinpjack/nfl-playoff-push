@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:37:00.718553-05:00",
+  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "JAX",
@@ -1829,6 +1829,12 @@
       "detail": ""
     },
     {
+      "name": "Nate Boerkircher",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Josh Cameron",
       "position": "WR",
       "status": "Questionable",
@@ -1849,12 +1855,6 @@
     {
       "name": "Wyatt Milum",
       "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB",
       "status": "Questionable",
       "detail": ""
     },

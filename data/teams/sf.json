@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:37:00.718553-05:00",
+  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SF",
@@ -1847,12 +1847,6 @@
       "detail": ""
     },
     {
-      "name": "Romello Height",
-      "position": "DE",
-      "status": "Out",
-      "detail": ""
-    },
-    {
       "name": "Deommodore Lenoir",
       "position": "CB",
       "status": "Questionable",
@@ -1891,6 +1885,12 @@
     {
       "name": "Gracen Halton",
       "position": "DT",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Romello Height",
+      "position": "DE",
       "status": "Injured Reserve",
       "detail": ""
     },
