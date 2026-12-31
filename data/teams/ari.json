@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
+  "generatedAt": "2026-12-30T22:01:45.777145-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ARI",
@@ -1829,13 +1829,37 @@
       "detail": ""
     },
     {
+      "name": "Trey McBride",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Kedon Slovis",
       "position": "QB",
       "status": "Questionable",
       "detail": ""
     },
     {
+      "name": "Jedrick Wills Jr.",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Denzel Burke",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Karson Sharar",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Cody Simon",
       "position": "LB",
       "status": "Questionable",
       "detail": ""
@@ -1848,6 +1872,12 @@
     },
     {
       "name": "Wydett Williams Jr.",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Andrew Wingard",
       "position": "S",
       "status": "Questionable",
       "detail": ""

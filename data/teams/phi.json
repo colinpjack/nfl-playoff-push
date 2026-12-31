@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
+  "generatedAt": "2026-12-30T22:01:45.777145-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1829,9 +1829,21 @@
       "detail": ""
     },
     {
+      "name": "Landon Dickerson",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Lane Johnson",
       "position": "OT",
       "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Jordan Mailata",
+      "position": "OT",
+      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1841,8 +1853,62 @@
       "detail": ""
     },
     {
+      "name": "DeVonta Smith",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Tyler Steen",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jihaad Campbell",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Jalen Carter",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Marcus Epps",
+      "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jonathan Jones",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Quinyon Mitchell",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Kenny Moore II",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Moro Ojomo",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Nolan Smith Jr.",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

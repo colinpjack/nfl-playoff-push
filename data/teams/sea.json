@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
+  "generatedAt": "2026-12-30T22:01:45.777145-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -1835,14 +1835,44 @@
       "detail": ""
     },
     {
+      "name": "Abraham Lucas",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Quenton Nelson",
+      "position": "G",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Emanuel Wilson",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Terrion Arnold",
       "position": "CB",
       "status": "Out",
       "detail": ""
     },
     {
+      "name": "Derick Hall",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Josh Jobe",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DeMarcus Lawrence",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

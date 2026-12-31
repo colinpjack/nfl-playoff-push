@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
+  "generatedAt": "2026-12-30T22:01:45.777145-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "MIN",
@@ -1823,6 +1823,12 @@
   },
   "injuries": [
     {
+      "name": "DeeJay Dallas",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Ryan Van Demark",
       "position": "OT",
       "status": "Questionable",
@@ -1831,6 +1837,12 @@
     {
       "name": "Caleb Banks",
       "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Tyrion Ingram-Dawkins",
+      "position": "DE",
       "status": "Questionable",
       "detail": ""
     },

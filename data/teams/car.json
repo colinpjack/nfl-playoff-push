@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
+  "generatedAt": "2026-12-30T22:01:45.777145-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CAR",
@@ -1823,15 +1823,15 @@
   },
   "injuries": [
     {
-      "name": "Ikem Ekwonu",
-      "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Damien Lewis",
       "position": "G",
       "status": "Doubtful",
+      "detail": ""
+    },
+    {
+      "name": "Torricelli Simpkins III",
+      "position": "G",
+      "status": "Questionable",
       "detail": ""
     },
     {

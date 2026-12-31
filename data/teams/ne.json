@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
+  "generatedAt": "2026-12-30T22:01:45.777145-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NE",
@@ -1823,20 +1823,26 @@
   },
   "injuries": [
     {
+      "name": "Tommy DeVito",
+      "position": "QB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Drake Maye",
       "position": "QB",
       "status": "Out",
       "detail": ""
     },
     {
-      "name": "Rhamondre Stevenson",
-      "position": "RB",
+      "name": "Morgan Moses",
+      "position": "OT",
       "status": "Questionable",
       "detail": ""
     },
     {
-      "name": "Cory Durden",
-      "position": "DT",
+      "name": "Rhamondre Stevenson",
+      "position": "RB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1847,7 +1853,19 @@
       "detail": ""
     },
     {
+      "name": "Erick Hunter",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Darius Muasau",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Namdi Obiazor",
       "position": "LB",
       "status": "Questionable",
       "detail": ""

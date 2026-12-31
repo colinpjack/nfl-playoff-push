@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:26:43.557596-05:00",
+  "generatedAt": "2026-12-30T22:01:45.777145-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1829,21 +1829,15 @@
       "detail": ""
     },
     {
+      "name": "Francis Mauigoa",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "J.J. McCarthy",
       "position": "QB",
       "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Darnell Mooney",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jon Runyan",
-      "position": "G",
-      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1862,6 +1856,12 @@
       "name": "Chauncey Golston",
       "position": "DE",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Dawuane Smoot",
+      "position": "LB",
+      "status": "Questionable",
       "detail": ""
     },
     {
