@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:21:58.756664-05:00",
+  "generatedAt": "2027-01-01T02:36:15.939248-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -381,7 +381,7 @@
       "ypg": 333.1,
       "yapg": 342.1,
       "to": 1,
-      "playoffPct": 80.02,
+      "playoffPct": 79.1,
       "powerRank": 26,
       "gb": "1.5",
       "gbValue": 1.5,
@@ -597,7 +597,7 @@
       "ypg": 339.7,
       "yapg": 362.2,
       "to": 13,
-      "playoffPct": 19.98,
+      "playoffPct": 20.9,
       "powerRank": 15,
       "gb": "2.5",
       "gbValue": 2.5,
@@ -1001,7 +1001,7 @@
       "ypg": 333.1,
       "yapg": 342.1,
       "to": 1,
-      "playoffPct": 80.02,
+      "playoffPct": 79.1,
       "powerRank": 26
     },
     {
@@ -1385,8 +1385,8 @@
         "name": "Cincinnati Bengals",
         "nickname": "Bengals",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-        "record": "10-5",
-        "pct": 0.6666666666666666
+        "record": "11-5",
+        "pct": 0.6875
       },
       "divisionGame": false,
       "conferenceGame": false,
@@ -1733,8 +1733,8 @@
         "name": "Baltimore Ravens",
         "nickname": "Ravens",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
-        "record": "5-9-1",
-        "pct": 0.36666666666666664
+        "record": "5-10-1",
+        "pct": 0.34375
       },
       "divisionGame": false,
       "conferenceGame": false,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:21:58.756664-05:00",
+  "generatedAt": "2027-01-01T02:36:15.939248-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LAR",
@@ -381,7 +381,7 @@
       "ypg": 333.1,
       "yapg": 342.1,
       "to": 1,
-      "playoffPct": 80.02,
+      "playoffPct": 79.1,
       "powerRank": 26,
       "gb": "1.5",
       "gbValue": 1.5,
@@ -597,7 +597,7 @@
       "ypg": 339.7,
       "yapg": 362.2,
       "to": 13,
-      "playoffPct": 19.98,
+      "playoffPct": 20.9,
       "powerRank": 15,
       "gb": "2.5",
       "gbValue": 2.5,
@@ -1001,7 +1001,7 @@
       "ypg": 333.1,
       "yapg": 342.1,
       "to": 1,
-      "playoffPct": 80.02,
+      "playoffPct": 79.1,
       "powerRank": 26
     },
     {
