@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:04:10.256647-05:00",
+  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TEN",
@@ -1831,19 +1831,13 @@
     {
       "name": "Carnell Tate",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Cor'Dale Flott",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "John Franklin-Myers",
-      "position": "DE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:04:10.256647-05:00",
+  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "LV",
@@ -1829,15 +1829,27 @@
       "detail": ""
     },
     {
+      "name": "Jalen Nailor",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Ian Thomas",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "Dont'e Thornton Jr.",
+      "position": "WR",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Mike Washington Jr.",
       "position": "RB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1859,18 +1871,6 @@
       "detail": ""
     },
     {
-      "name": "Folorunso Fatukasi",
-      "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Taron Johnson",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Chigozie Anusiem",
       "position": "CB",
       "status": "Injured Reserve",
@@ -1885,6 +1885,12 @@
     {
       "name": "Brennan Jackson",
       "position": "LB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Taron Johnson",
+      "position": "CB",
       "status": "Injured Reserve",
       "detail": ""
     },

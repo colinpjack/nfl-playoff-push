@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:04:10.256647-05:00",
+  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -1831,19 +1831,19 @@
     {
       "name": "Dawson Knox",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Keleki Latu",
       "position": "TE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "DJ Moore",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1861,12 +1861,6 @@
     {
       "name": "Landon Jackson",
       "position": "DE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Greg Rousseau",
-      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

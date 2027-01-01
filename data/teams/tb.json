@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:04:10.256647-05:00",
+  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "TB",
@@ -1823,6 +1823,12 @@
   },
   "injuries": [
     {
+      "name": "Graham Barton",
+      "position": "C",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Bucky Irving",
       "position": "RB",
       "status": "Out",
@@ -1837,6 +1843,18 @@
     {
       "name": "Jacob Parrish",
       "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
+      "name": "A'Shawn Robinson",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Elijah Simmons",
+      "position": "DT",
       "status": "Questionable",
       "detail": ""
     },

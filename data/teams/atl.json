@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:04:10.256647-05:00",
+  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ATL",
@@ -1829,24 +1829,6 @@
       "detail": ""
     },
     {
-      "name": "Drake London",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Kyle Pitts Sr.",
-      "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Kendal Daniels",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Gervon Dexter Sr.",
       "position": "DT",
       "status": "Questionable",
@@ -1855,25 +1837,7 @@
     {
       "name": "Zach Harrison",
       "position": "DE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "DeMarcco Hellams",
-      "position": "S",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Za'Darius Smith",
-      "position": "DE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Cameron Thomas",
-      "position": "DE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

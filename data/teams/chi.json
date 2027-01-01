@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:04:10.256647-05:00",
+  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CHI",
@@ -1823,27 +1823,9 @@
   },
   "injuries": [
     {
-      "name": "Garrett Bradbury",
-      "position": "C",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jonah Jackson",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Kyle Monangai",
       "position": "RB",
       "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Sam Roush",
-      "position": "TE",
-      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1855,31 +1837,13 @@
     {
       "name": "Kyler Gordon",
       "position": "CB",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Buddy Johnson",
       "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Cam Lewis",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Clark Phillips III",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Dillon Thieneman",
-      "position": "S",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1958,6 +1922,12 @@
       "name": "Dayo Odeyingbo",
       "position": "DE",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Sam Roush",
+      "position": "TE",
+      "status": "Out",
       "detail": ""
     },
     {

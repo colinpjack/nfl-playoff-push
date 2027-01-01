@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:04:10.256647-05:00",
+  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DET",
@@ -1825,7 +1825,7 @@
     {
       "name": "Kelvin Beachum",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1855,13 +1855,19 @@
     {
       "name": "Brian Branch",
       "position": "S",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Thomas Harper",
       "position": "S",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Kerby Joseph",
+      "position": "S",
+      "status": "Out",
       "detail": ""
     },
     {

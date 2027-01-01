@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:04:10.256647-05:00",
+  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "KC",
@@ -1841,7 +1841,7 @@
       "detail": ""
     },
     {
-      "name": "Omarr Norman-Lott",
+      "name": "Bryson Eason",
       "position": "DT",
       "status": "Out",
       "detail": ""
@@ -1856,6 +1856,12 @@
       "name": "R Mason Thomas",
       "position": "DE",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Harrison Butker",
+      "position": "PK",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1879,6 +1885,12 @@
     {
       "name": "Jimmy Holiday",
       "position": "WR",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Omarr Norman-Lott",
+      "position": "DT",
       "status": "Injured Reserve",
       "detail": ""
     },
