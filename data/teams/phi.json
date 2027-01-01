@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:38:21.131259-05:00",
+  "generatedAt": "2026-12-31T19:21:58.756664-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1859,26 +1859,8 @@
       "detail": ""
     },
     {
-      "name": "Tyler Steen",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jihaad Campbell",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Jalen Carter",
       "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Marcus Epps",
-      "position": "S",
       "status": "Questionable",
       "detail": ""
     },
@@ -1913,12 +1895,6 @@
       "detail": ""
     },
     {
-      "name": "Riq Woolen",
-      "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Saquon Barkley",
       "position": "RB",
       "status": "Injured Reserve",
@@ -1927,6 +1903,12 @@
     {
       "name": "Zack Baun",
       "position": "LB",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Marcus Epps",
+      "position": "S",
       "status": "Injured Reserve",
       "detail": ""
     },

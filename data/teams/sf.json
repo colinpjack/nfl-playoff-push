@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:38:21.131259-05:00",
+  "generatedAt": "2026-12-31T19:21:58.756664-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SF",
@@ -1829,6 +1829,12 @@
       "detail": ""
     },
     {
+      "name": "Christian McCaffrey",
+      "position": "RB",
+      "status": "Doubtful",
+      "detail": ""
+    },
+    {
       "name": "Dominick Puni",
       "position": "G",
       "status": "Questionable",
@@ -1843,6 +1849,12 @@
     {
       "name": "Ji'Ayir Brown",
       "position": "S",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Renardo Green",
+      "position": "CB",
       "status": "Questionable",
       "detail": ""
     },

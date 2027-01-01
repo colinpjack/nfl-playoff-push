@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:38:21.131259-05:00",
+  "generatedAt": "2026-12-31T19:21:58.756664-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "HOU",
@@ -1841,9 +1841,33 @@
       "detail": ""
     },
     {
+      "name": "Woody Marks",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
       "name": "Jaylin Noel",
       "position": "WR",
       "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Nikko Remigio",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Christian Barmore",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "Logan Hall",
+      "position": "DE",
+      "status": "Questionable",
       "detail": ""
     },
     {

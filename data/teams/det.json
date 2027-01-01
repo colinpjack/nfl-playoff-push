@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:38:21.131259-05:00",
+  "generatedAt": "2026-12-31T19:21:58.756664-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "DET",
@@ -1835,8 +1835,8 @@
       "detail": ""
     },
     {
-      "name": "Devin Cochran",
-      "position": "OT",
+      "name": "Jahmyr Gibbs",
+      "position": "RB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1844,12 +1844,6 @@
       "name": "Chris Hubbard",
       "position": "G",
       "status": "Out",
-      "detail": ""
-    },
-    {
-      "name": "Blake Miller",
-      "position": "OT",
-      "status": "Questionable",
       "detail": ""
     },
     {
@@ -1873,6 +1867,12 @@
     {
       "name": "Tyler Lacy",
       "position": "DT",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "DJ Wonnum",
+      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

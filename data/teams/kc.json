@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:38:21.131259-05:00",
+  "generatedAt": "2026-12-31T19:21:58.756664-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "KC",
@@ -1825,30 +1825,36 @@
     {
       "name": "Xavier Worthy",
       "position": "WR",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Felix Anudike-Uzomah",
       "position": "DE",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Jadon Canady",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Omarr Norman-Lott",
       "position": "DT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "L'Jarius Sneed",
       "position": "CB",
+      "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "R Mason Thomas",
+      "position": "DE",
       "status": "Questionable",
       "detail": ""
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:38:21.131259-05:00",
+  "generatedAt": "2026-12-31T19:21:58.756664-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "BUF",
@@ -1843,12 +1843,6 @@
     {
       "name": "DJ Moore",
       "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Terrel Bernard",
-      "position": "LB",
       "status": "Questionable",
       "detail": ""
     },

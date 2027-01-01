@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:38:21.131259-05:00",
+  "generatedAt": "2026-12-31T19:21:58.756664-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "IND",
@@ -1835,18 +1835,6 @@
       "detail": ""
     },
     {
-      "name": "Bernhard Raimann",
-      "position": "OT",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Jaylahn Tuimoloau",
-      "position": "DE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Justin Walley",
       "position": "CB",
       "status": "Questionable",
@@ -1891,6 +1879,12 @@
     {
       "name": "Alec Pierce",
       "position": "WR",
+      "status": "Injured Reserve",
+      "detail": ""
+    },
+    {
+      "name": "Bernhard Raimann",
+      "position": "OT",
       "status": "Injured Reserve",
       "detail": ""
     },
