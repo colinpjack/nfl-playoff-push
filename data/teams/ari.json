@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
+  "generatedAt": "2027-01-01T21:54:32.539994-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "ARI",
@@ -1831,42 +1831,24 @@
     {
       "name": "Kedon Slovis",
       "position": "QB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Jedrick Wills Jr.",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Denzel Burke",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Karson Sharar",
-      "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Cody Simon",
-      "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Josh Sweat",
       "position": "LB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Wydett Williams Jr.",
-      "position": "S",
       "status": "Questionable",
       "detail": ""
     },

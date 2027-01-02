@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
+  "generatedAt": "2027-01-01T21:54:32.539994-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "CAR",
@@ -1825,25 +1825,19 @@
     {
       "name": "Damien Lewis",
       "position": "G",
-      "status": "Doubtful",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Torricelli Simpkins III",
       "position": "G",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Darren Waller",
       "position": "TE",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Patrick Jones II",
-      "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

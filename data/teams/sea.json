@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
+  "generatedAt": "2027-01-01T21:54:32.539994-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "SEA",
@@ -1829,14 +1829,8 @@
       "detail": ""
     },
     {
-      "name": "Abraham Lucas",
-      "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Quenton Nelson",
-      "position": "G",
+      "name": "Jalen Milroe",
+      "position": "QB",
       "status": "Questionable",
       "detail": ""
     },
@@ -1849,13 +1843,13 @@
     {
       "name": "Josh Jobe",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "DeMarcus Lawrence",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {

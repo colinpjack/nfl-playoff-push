@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
+  "generatedAt": "2027-01-01T21:54:32.539994-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "NYG",
@@ -1831,31 +1831,7 @@
     {
       "name": "Francis Mauigoa",
       "position": "OT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "J.J. McCarthy",
-      "position": "QB",
-      "status": "Injured Reserve",
-      "detail": ""
-    },
-    {
-      "name": "Darnell Mooney",
-      "position": "WR",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Jon Runyan",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Paulson Adebo",
-      "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1865,9 +1841,15 @@
       "detail": ""
     },
     {
+      "name": "Korie Black",
+      "position": "CB",
+      "status": "Out",
+      "detail": ""
+    },
+    {
       "name": "Elijah Campbell",
       "position": "S",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {
@@ -1879,7 +1861,7 @@
     {
       "name": "Dawuane Smoot",
       "position": "LB",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {
@@ -1928,6 +1910,12 @@
       "name": "DJ James",
       "position": "CB",
       "status": "Questionable",
+      "detail": ""
+    },
+    {
+      "name": "J.J. McCarthy",
+      "position": "QB",
+      "status": "Injured Reserve",
       "detail": ""
     },
     {

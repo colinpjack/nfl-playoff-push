@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:12:36.270959-05:00",
+  "generatedAt": "2027-01-01T21:54:32.539994-05:00",
   "season": 2026,
   "seasonGames": 17,
   "team": "PHI",
@@ -1829,12 +1829,6 @@
       "detail": ""
     },
     {
-      "name": "Landon Dickerson",
-      "position": "G",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
       "name": "Lane Johnson",
       "position": "OT",
       "status": "Out",
@@ -1843,13 +1837,13 @@
     {
       "name": "Jordan Mailata",
       "position": "OT",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Will Shipley",
       "position": "RB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
@@ -1861,7 +1855,7 @@
     {
       "name": "Jalen Carter",
       "position": "DT",
-      "status": "Questionable",
+      "status": "Doubtful",
       "detail": ""
     },
     {
@@ -1873,25 +1867,13 @@
     {
       "name": "Quinyon Mitchell",
       "position": "CB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
       "name": "Kenny Moore II",
       "position": "CB",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Moro Ojomo",
-      "position": "DT",
-      "status": "Questionable",
-      "detail": ""
-    },
-    {
-      "name": "Nolan Smith Jr.",
-      "position": "LB",
-      "status": "Questionable",
+      "status": "Out",
       "detail": ""
     },
     {
